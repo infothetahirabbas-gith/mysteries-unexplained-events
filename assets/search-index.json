@@ -1,0 +1,3323 @@
+{
+ "generated": "2026-12-26",
+ "categories": [
+  {
+   "slug": "historical-mysteries",
+   "name": "Historical Mysteries",
+   "description": "Lost colonies, vanished expeditions and events the record never fully closed.",
+   "count": 11
+  },
+  {
+   "slug": "unsolved-disappearances",
+   "name": "Unsolved Disappearances",
+   "description": "People, ships and aircraft that vanished, examined through records and evidence.",
+   "count": 5
+  },
+  {
+   "slug": "paranormal-ghost-mysteries",
+   "name": "Paranormal & Ghost Mysteries",
+   "description": "Hauntings and poltergeist claims, with personal accounts separated from verified evidence.",
+   "count": 6
+  },
+  {
+   "slug": "ufo-alien-mysteries",
+   "name": "UFO & Alien Mysteries",
+   "description": "Sightings, signals and official reports, checked against sensors, records and science.",
+   "count": 6
+  },
+  {
+   "slug": "strange-places",
+   "name": "Strange Places Around the World",
+   "description": "Locations with unusual histories, from secret bases to houses built like puzzles.",
+   "count": 8
+  },
+  {
+   "slug": "scientific-phenomena",
+   "name": "Unexplained Scientific Phenomena",
+   "description": "Natural events science is still measuring, from ball lightning to glowing valleys.",
+   "count": 10
+  },
+  {
+   "slug": "ancient-technology",
+   "name": "Ancient Technology Mysteries",
+   "description": "Devices and materials from the ancient world that still surprise engineers.",
+   "count": 7
+  },
+  {
+   "slug": "ocean-mysteries",
+   "name": "Ocean Mysteries",
+   "description": "Ghost ships, deep sounds and disappearances in the world's oceans.",
+   "count": 8
+  },
+  {
+   "slug": "archaeological-mysteries",
+   "name": "Archaeological Mysteries",
+   "description": "Sites and artefacts that changed what we thought ancient people could do.",
+   "count": 10
+  },
+  {
+   "slug": "codes-secret-messages",
+   "name": "Unsolved Codes & Secret Messages",
+   "description": "Ciphers, manuscripts and messages that resisted codebreakers for decades.",
+   "count": 4
+  },
+  {
+   "slug": "mysterious-deaths",
+   "name": "Mysterious Deaths & Unsolved Cases",
+   "description": "Deaths that remain contested, covered respectfully and without gore.",
+   "count": 4
+  },
+  {
+   "slug": "time-anomalies",
+   "name": "Time Travel & Time Anomalies",
+   "description": "Time slip reports, calendar puzzles and what physics actually allows.",
+   "count": 4
+  },
+  {
+   "slug": "mysterious-creatures",
+   "name": "Mysterious Creatures",
+   "description": "Legendary animals beside real species once thought extinct or imaginary.",
+   "count": 3
+  },
+  {
+   "slug": "secret-societies",
+   "name": "Secret Societies & Hidden History",
+   "description": "Real societies, their documented history, and the myths built around them.",
+   "count": 2
+  },
+  {
+   "slug": "mysterious-structures",
+   "name": "Mysterious Buildings & Structures",
+   "description": "Pyramids, stone circles and megaliths, and how builders really raised them.",
+   "count": 6
+  },
+  {
+   "slug": "human-phenomena",
+   "name": "Strange Human Phenomena",
+   "description": "Memory, perception and behaviour that feel impossible until studied.",
+   "count": 3
+  },
+  {
+   "slug": "lost-treasures",
+   "name": "Lost Treasures & Hidden Discoveries",
+   "description": "Stolen rooms, buried hoards and searches that continue today.",
+   "count": 2
+  },
+  {
+   "slug": "nature-mysteries",
+   "name": "Mysterious Events in Nature",
+   "description": "Red waterfalls, desert patterns and natural events with surprising causes.",
+   "count": 4
+  },
+  {
+   "slug": "historical-documents",
+   "name": "Mysterious Historical Documents",
+   "description": "Maps, scrolls and manuscripts whose meaning is still argued over.",
+   "count": 7
+  },
+  {
+   "slug": "modern-unexplained-events",
+   "name": "Modern-Day Unexplained Events",
+   "description": "Recent cases with sensors, records and unanswered questions.",
+   "count": 6
+  }
+ ],
+ "articles": [
+  {
+   "slug": "bermuda-triangle",
+   "title": "The Bermuda Triangle: Myth, Weather and Missing Ships",
+   "dek": "Ships and aircraft have vanished in this busy part of the Atlantic, but records show weather, navigation errors and human mistakes explain far more than any mysterious force.",
+   "category": "ocean-mysteries",
+   "categoryName": "Ocean Mysteries",
+   "secondary": [
+    "strange-places"
+   ],
+   "country": "Atlantic Ocean",
+   "year": 1945,
+   "era": "20th century to today",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "bermuda triangle",
+    "atlantic ocean",
+    "missing ships",
+    "flight 19",
+    "sea mysteries"
+   ],
+   "reading": 5,
+   "url": "/articles/bermuda-triangle/",
+   "image": "/assets/img/bermuda-triangle.svg",
+   "alt": "Illustrated cover art for The Bermuda Triangle: Myth, Weather and Missing Ships",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Official investigations of famous cases, including Flight 19, point to disorientation, fuel exhaustion, bad weather and mechanical problems. Radio transcripts and service records support these ordinary explanations far better than any unknown force."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "The region has hurricanes, sudden thunderstorms, waterspouts and the fast moving Gulf Stream. These conditions can sink small craft quickly, scatter wreckage over a wide area and make searches very difficult."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Researchers who checked the popular lists found errors, including ships lost outside the triangle, storms left out of the story, and vessels that later arrived safely. The legend grew through selective retelling."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Stories of glowing water, time distortions and alien abduction come from later books and television, not from official records. No verified instrument reading has shown a physical anomaly unique to this area."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Severe weather and sea conditions",
+     "assessment": "Strongly supported by records."
+    },
+    {
+     "title": "Navigation error and human failure",
+     "assessment": "Strongly supported in key cases."
+    },
+    {
+     "title": "A supernatural or alien force",
+     "assessment": "No credible evidence."
+    }
+   ],
+   "text": "The Bermuda Triangle is the popular name for a loosely defined area of the western Atlantic Ocean, often drawn between Florida, Bermuda and Puerto Rico. Writers have linked it to missing ships and aircraft for decades, and the name alone can make an ordinary sea accident sound supernatural. Yet the "
+  },
+  {
+   "slug": "roanoke-colony",
+   "title": "The Lost Colony of Roanoke: What Happened to the Settlers?",
+   "dek": "More than one hundred English settlers vanished from Roanoke Island, leaving only a carved word behind. Historians think many may have joined Native communities, but no single fate is proven.",
+   "category": "historical-mysteries",
+   "categoryName": "Historical Mysteries",
+   "secondary": [
+    "unsolved-disappearances"
+   ],
+   "country": "United States",
+   "year": 1587,
+   "era": "1587 to 1590",
+   "trust": "Still Unexplained",
+   "tags": [
+    "roanoke",
+    "lost colony",
+    "virginia dare",
+    "croatoan",
+    "early america"
+   ],
+   "reading": 5,
+   "url": "/articles/roanoke-colony/",
+   "image": "/assets/img/roanoke-colony.svg",
+   "alt": "Illustrated cover art for The Lost Colony of Roanoke: What Happened to the Settlers?",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "John White own account records the empty settlement, dismantled houses and the carved word Croatoan with no distress cross. That is the strongest first hand evidence, and it points to a planned move."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Archaeologists have found English style objects at Native sites in the region, including on Hatteras Island and inland. These finds suggest contact or settlement, though they do not yet prove the colonists fate."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Relations with some local groups were strained after earlier English violence, while the Croatoan people had been comparatively friendly. Hunger and drought, shown in tree ring studies, added severe pressure to survive."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Later stories of grey eyed Native descendants or a massacre rest on second hand claims collected years afterwards. None has produced identified remains or a contemporary record that settles the question."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "They joined the Croatoan people",
+     "assessment": "Best fit, not yet proven."
+    },
+    {
+     "title": "They moved inland and split up",
+     "assessment": "Plausible and partly supported."
+    },
+    {
+     "title": "They were killed or starved",
+     "assessment": "Possible for some, weak for all."
+    }
+   ],
+   "text": "In 1587, English settlers founded a colony on Roanoke Island, off the coast of present day North Carolina. When their governor returned three years later, the settlement was empty and the people were gone. The only clear clue was the word Croatoan carved into a post. No bodies, no battle damage and "
+  },
+  {
+   "slug": "voynich-manuscript",
+   "title": "The Voynich Manuscript: The Book Nobody Can Read",
+   "dek": "A richly illustrated book from the early 1400s is written in a script no one can read. Experts still debate whether it hides a language, a code, or an elaborate hoax.",
+   "category": "codes-secret-messages",
+   "categoryName": "Unsolved Codes & Secret Messages",
+   "secondary": [
+    "historical-documents"
+   ],
+   "country": "United States",
+   "year": 1912,
+   "era": "Early 1400s, rediscovered 1912",
+   "trust": "Still Unexplained",
+   "tags": [
+    "voynich manuscript",
+    "unread book",
+    "cipher",
+    "medieval manuscript",
+    "codes"
+   ],
+   "reading": 5,
+   "url": "/articles/voynich-manuscript/",
+   "image": "/assets/img/voynich-manuscript.svg",
+   "alt": "Illustrated cover art for The Voynich Manuscript: The Book Nobody Can Read",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Radiocarbon testing dates the parchment to the early 1400s, and the inks and materials fit that period. The book is genuinely medieval, not a modern forgery, whatever its text may mean."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The manuscript contains organised sections of plant, star, figure and recipe like pages. This structure suggests a planned reference work, or a convincing imitation of one, rather than random doodling."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Statistical analysis finds language like patterns, including repeated words and predictable letter combinations. That argues against pure nonsense, but the patterns also differ from known languages in ways no theory fully explains."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Repeated claims of a full translation have not survived independent checking. A real solution should translate new pages consistently and predictably, and no published claim has yet met that standard."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A cipher hiding a real language",
+     "assessment": "Possible, no working key found."
+    },
+    {
+     "title": "An unknown or invented language",
+     "assessment": "Plausible, hard to test."
+    },
+    {
+     "title": "An elaborate medieval hoax",
+     "assessment": "Possible, not proven."
+    }
+   ],
+   "text": "The Voynich Manuscript is a hand written book filled with drawings of plants, stars, human figures and strange diagrams, all labelled in an unknown script. Carbon dating places its parchment in the early fifteenth century, yet no reader has convincingly translated a single sentence. Codebreakers, li"
+  },
+  {
+   "slug": "dyatlov-pass",
+   "title": "Dyatlov Pass: The Night Nine Hikers Died in the Urals",
+   "dek": "Nine experienced Soviet hikers died after leaving their tent in severe cold in 1959. Modern research supports a slab avalanche, while some details will never be known exactly.",
+   "category": "mysterious-deaths",
+   "categoryName": "Mysterious Deaths & Unsolved Cases",
+   "secondary": [
+    "historical-mysteries"
+   ],
+   "country": "Russia",
+   "year": 1959,
+   "era": "February 1959",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "dyatlov pass",
+    "ural mountains",
+    "avalanche",
+    "1959",
+    "winter hiking"
+   ],
+   "reading": 5,
+   "url": "/articles/dyatlov-pass/",
+   "image": "/assets/img/dyatlov-pass.svg",
+   "alt": "Illustrated cover art for Dyatlov Pass: The Night Nine Hikers Died in the Urals",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Search records, photographs and the group diaries document the cut tent, footprints, scattered bodies and severe weather. These primary records are the foundation for every serious reconstruction of that night."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Research published in 2021 modelled how a slab avalanche could strike the tent on that slope under the recorded conditions. A block of snow collapsing onto the tent would force a fast escape in the dark."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Medical findings showed most of the group died from hypothermia, while the ravine injuries fit a fall onto rocks under snow or heavy snow pressure. No wounds showed a fight with attackers."
+    },
+    {
+     "label": "Historical Record",
+     "text": "A renewed Russian investigation concluded in 2020 that an avalanche, poor visibility and extreme cold caused the deaths. It found no evidence of a crime, military test or other people at the scene."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Slab avalanche and hypothermia",
+     "assessment": "Best supported by modern research."
+    },
+    {
+     "title": "Military tests or an attack",
+     "assessment": "No supporting evidence found."
+    },
+    {
+     "title": "Panic from an unknown threat",
+     "assessment": "Speculation, not supported."
+    }
+   ],
+   "text": "In February 1959, nine young Soviet hikers died in the northern Ural Mountains during a ski expedition led by Igor Dyatlov. Searchers found their tent cut open from inside, with the group scattered down a snowy slope, many inadequately dressed for extreme cold. The strange scene, plus injuries on so"
+  },
+  {
+   "slug": "mary-celeste",
+   "title": "Mary Celeste: The Ship Found Sailing With Nobody Aboard",
+   "dek": "A merchant ship was found drifting in the Atlantic with cargo intact and crew gone. A temporary evacuation that went wrong is the leading idea, but the crew fate is unknown.",
+   "category": "ocean-mysteries",
+   "categoryName": "Ocean Mysteries",
+   "secondary": [
+    "historical-mysteries"
+   ],
+   "country": "Atlantic Ocean",
+   "year": 1872,
+   "era": "December 1872",
+   "trust": "Still Unexplained",
+   "tags": [
+    "mary celeste",
+    "ghost ship",
+    "atlantic ocean",
+    "1872",
+    "missing crew"
+   ],
+   "reading": 5,
+   "url": "/articles/mary-celeste/",
+   "image": "/assets/img/mary-celeste.svg",
+   "alt": "Illustrated cover art for Mary Celeste: The Ship Found Sailing With Nobody Aboard",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "The Gibraltar court inquiry recorded the ships condition, missing lifeboat, intact cargo and last log entry of 25 November 1872. These documents are the core evidence and limit what theories can claim."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Several alcohol barrels were found empty, and industrial alcohol can leak fumes that build up in a hold. A fear of explosion would explain a hurried but temporary evacuation into the lifeboat."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "There were no clear signs of struggle, blood or robbery, and valuables and provisions remained aboard. Piracy or mutiny theories must explain why a seaworthy ship and its cargo were abandoned untouched."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Later fiction added warm meals on the table, a cat, and other vivid details that do not appear in the inquiry record. Those inventions still shape popular versions of the story today."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Fear of explosion, then separation",
+     "assessment": "Leading explanation, unproven."
+    },
+    {
+     "title": "A seaquake or waterspout panic",
+     "assessment": "Possible, no direct support."
+    },
+    {
+     "title": "Piracy, mutiny or foul play",
+     "assessment": "Investigated, not supported."
+    }
+   ],
+   "text": "In December 1872, the merchant ship Mary Celeste was found sailing in the Atlantic with nobody aboard. Her cargo was largely intact, food and water remained, and there were no clear signs of violence. The captain, his wife, their young daughter and seven crew members had simply gone. Because the shi"
+  },
+  {
+   "slug": "area-51",
+   "title": "Area 51: Secret Aircraft, Declassified History and UFO Claims",
+   "dek": "Area 51 is a real secret test site for advanced aircraft. Declassified records explain many UFO sightings, while claims of alien craft remain unsupported by evidence.",
+   "category": "strange-places",
+   "categoryName": "Strange Places Around the World",
+   "secondary": [
+    "ufo-alien-mysteries"
+   ],
+   "country": "United States",
+   "year": 1955,
+   "era": "1955 to today",
+   "trust": "Documented Fact",
+   "tags": [
+    "area 51",
+    "groom lake",
+    "spy planes",
+    "stealth aircraft",
+    "ufo claims"
+   ],
+   "reading": 5,
+   "url": "/articles/area-51/",
+   "image": "/assets/img/area-51.svg",
+   "alt": "Illustrated cover art for Area 51: Secret Aircraft, Declassified History and UFO Claims",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Declassified Central Intelligence Agency history confirms Area 51 was built for U-2 testing and later used for other reconnaissance and stealth programmes. The government acknowledged the base existence in 2013."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Aircraft such as the U-2, A-12, SR-71 and F-117 were tested in secrecy at or from the site. Their unusual shapes, altitude and speed explain many historical UFO reports from the region."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Officials have stated that U-2 flights accounted for more than half of UFO reports in the late 1950s and 1960s. Secrecy prevented them from explaining sightings at the time, which fed public suspicion."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Claims of alien craft and bodies, most famously from 1989 onward, have produced no material evidence, documents or witnesses that independent investigators can verify. They remain claims, not established facts."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Secret aircraft testing",
+     "assessment": "Confirmed by declassified records."
+    },
+    {
+     "title": "Alien technology stored on site",
+     "assessment": "No credible evidence."
+    },
+    {
+     "title": "A cover story for something else",
+     "assessment": "Secrecy is real, aliens unproven."
+    }
+   ],
+   "text": "Area 51 is a restricted military airfield in the Nevada desert, long used to test secret aircraft. For decades the United States government would not even confirm it existed, which made it a magnet for UFO stories. Declassified documents now show a clear history: spy planes and stealth aircraft were"
+  },
+  {
+   "slug": "easter-island-moai",
+   "title": "Easter Island Moai: How the Great Statues Were Moved",
+   "dek": "The Rapa Nui people carved and moved hundreds of giant stone statues across Easter Island. Experiments show the moai could be walked upright with ropes, matching island tradition.",
+   "category": "archaeological-mysteries",
+   "categoryName": "Archaeological Mysteries",
+   "secondary": [
+    "mysterious-structures"
+   ],
+   "country": "Chile",
+   "year": 1250,
+   "era": "About 1250 to 1500",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "easter island",
+    "moai",
+    "rapa nui",
+    "stone statues",
+    "polynesia"
+   ],
+   "reading": 5,
+   "url": "/articles/easter-island-moai/",
+   "image": "/assets/img/easter-island-moai.svg",
+   "alt": "Illustrated cover art for Easter Island Moai: How the Great Statues Were Moved",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The Rano Raraku quarry still holds moai in every stage of carving, with stone tools nearby. This proves the statues were made on the island by its people, not delivered from elsewhere."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Experiments with a replica statue showed that rope teams could walk a moai upright by rocking it side to side. The statue shape, with forward lean and rounded base, suits this method."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Rapa Nui oral tradition recorded that the statues walked to their platforms. What outsiders treated as myth now matches the engineering evidence from statue design and prepared roads. That point matters when judging the wider story."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Excavated transport roads run from the quarry across the island, and fallen moai lie along them. Their positions and breakage patterns fit statues toppling during upright transport. That point matters when judging the wider story."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Walking the statues upright with ropes",
+     "assessment": "Best supported by evidence."
+    },
+    {
+     "title": "Rollers and sledges on logs",
+     "assessment": "Possible, less well supported."
+    },
+    {
+     "title": "Outside or alien builders",
+     "assessment": "Contradicted by evidence."
+    }
+   ],
+   "text": "Easter Island, known to its people as Rapa Nui, is famous for the moai, giant stone statues with long faces that stand on ceremonial platforms around the coast. Hundreds were carved from volcanic rock and moved across the island without wheels, cranes or draft animals. That achievement puzzled outsi"
+  },
+  {
+   "slug": "tunguska-event",
+   "title": "The Tunguska Event: The Explosion That Flattened a Forest",
+   "dek": "A huge explosion over Siberia in 1908 flattened forest for miles and lit night skies across Europe. Scientists identify it as a space rock exploding in the atmosphere.",
+   "category": "scientific-phenomena",
+   "categoryName": "Unexplained Scientific Phenomena",
+   "secondary": [
+    "historical-mysteries"
+   ],
+   "country": "Russia",
+   "year": 1908,
+   "era": "30 June 1908",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "tunguska",
+    "siberia",
+    "airburst",
+    "asteroid",
+    "1908"
+   ],
+   "reading": 5,
+   "url": "/articles/tunguska-event/",
+   "image": "/assets/img/tunguska-event.svg",
+   "alt": "Illustrated cover art for The Tunguska Event: The Explosion That Flattened a Forest",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Expeditions mapped trees flattened in a radial pattern across a huge forest area, with a central zone of standing stripped trunks. That pattern matches an airburst above the ground, not a ground impact."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Seismic stations and barometers worldwide recorded the blast waves in 1908. Bright night skies reported across Europe fit fine dust spread through the upper atmosphere after the explosion. That point matters when judging the wider story."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Computer models show a rocky asteroid tens of metres across can explode in the atmosphere and produce the observed damage. The 2013 Chelyabinsk meteor, though far smaller, demonstrated the same airburst process."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Witness accounts collected from Evenki herders and settlers describe a fireball, heat and violent noise. Their testimony, gathered years later, agrees with the physical evidence of a sky explosion. That point matters when judging the wider story."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Asteroid or meteoroid airburst",
+     "assessment": "Strong scientific consensus."
+    },
+    {
+     "title": "A comet fragment",
+     "assessment": "Possible variant of airburst."
+    },
+    {
+     "title": "Alien craft or secret weapon",
+     "assessment": "No credible evidence."
+    }
+   ],
+   "text": "On the morning of 30 June 1908, a fireball crossed the sky over remote Siberia and exploded with enormous force near the Tunguska River. The blast flattened forest over a vast area, shook the ground, and produced glowing night skies far away in Europe. No crater was found, which puzzled early invest"
+  },
+  {
+   "slug": "nazca-lines",
+   "title": "The Nazca Lines: Giant Drawings Best Seen From the Sky",
+   "dek": "Ancient people in Peru drew huge animals and geometric shapes across a desert plain. They made them by clearing stones, likely for ritual purposes connected to water and sky.",
+   "category": "archaeological-mysteries",
+   "categoryName": "Archaeological Mysteries",
+   "secondary": [
+    "ancient-technology"
+   ],
+   "country": "Peru",
+   "year": -200,
+   "era": "About 200 BCE to 600 CE",
+   "trust": "Historical Record",
+   "tags": [
+    "nazca lines",
+    "peru",
+    "desert drawings",
+    "ancient art",
+    "geoglyphs"
+   ],
+   "reading": 5,
+   "url": "/articles/nazca-lines/",
+   "image": "/assets/img/nazca-lines.svg",
+   "alt": "Illustrated cover art for The Nazca Lines: Giant Drawings Best Seen From the Sky",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The lines were made by clearing dark surface stones to reveal pale earth beneath. This simple technique, visible on the ground, needs no advanced technology, only organisation, surveying skill and many hands."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The same animals and motifs appear on Nazca pottery and textiles from the region. This ties the giant drawings to the local culture and its art, not to outside visitors."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Wooden stakes and pottery found with the lines helped date their construction to the Nazca period. Associated offerings suggest the lines were used in ritual gatherings, not as runways or messages."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "The desert climate, with almost no rain or wind erosion, preserves shallow surface marks for centuries. That natural preservation explains how such simple drawings survived so clearly to the present day."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Ritual pathways and water ceremonies",
+     "assessment": "Best supported explanation."
+    },
+    {
+     "title": "Astronomical calendar",
+     "assessment": "Partly possible, unproven overall."
+    },
+    {
+     "title": "Landing strips for visitors from space",
+     "assessment": "Contradicted by evidence."
+    }
+   ],
+   "text": "Across the dry coastal plain of southern Peru, enormous drawings of a hummingbird, a spider, a monkey and hundreds of straight lines stretch over the desert. These are the Nazca Lines, created by the Nazca culture roughly two thousand years ago. They are so large that their full shapes are best seen"
+  },
+  {
+   "slug": "antikythera-mechanism",
+   "title": "The Antikythera Mechanism: An Ancient Greek Computer",
+   "dek": "A corroded bronze device from a Greek shipwreck turned out to be a geared astronomical calculator. It predicted eclipses and tracked the Moon and planets with astonishing precision.",
+   "category": "ancient-technology",
+   "categoryName": "Ancient Technology Mysteries",
+   "secondary": [
+    "archaeological-mysteries"
+   ],
+   "country": "Greece",
+   "year": -100,
+   "era": "About 200 to 100 BCE",
+   "trust": "Documented Fact",
+   "tags": [
+    "antikythera mechanism",
+    "ancient greece",
+    "astronomy",
+    "gears",
+    "shipwreck"
+   ],
+   "reading": 5,
+   "url": "/articles/antikythera-mechanism/",
+   "image": "/assets/img/antikythera-mechanism.svg",
+   "alt": "Illustrated cover art for The Antikythera Mechanism: An Ancient Greek Computer",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "X ray and tomographic imaging revealed dozens of interlocking bronze gears inside the corroded fragments. Their tooth counts encode precise astronomical ratios, proving deliberate mechanical calculation, not decoration. That point matters when judging the wider story."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Inscriptions on the fragments name months, eclipses and planetary phenomena in ancient Greek. They function as labels and instructions, confirming the device purpose as an astronomical calculator. That point matters when judging the wider story."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Gear ratios match known Greek astronomical cycles, including the Moon varying motion and eclipse prediction cycles. Reconstructions built from the evidence work as calendars and eclipse predictors when cranked. That point matters when judging the wider story."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Greek and Roman writers described mechanical spheres and planetaria, suggesting a tradition of geared astronomy. The mechanism is the surviving physical proof that such descriptions rested on real craft. That point matters when judging the wider story."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "An astronomical calculator and calendar",
+     "assessment": "Confirmed by imaging and inscriptions."
+    },
+    {
+     "title": "A unique invention by one genius",
+     "assessment": "Workshop tradition more likely."
+    },
+    {
+     "title": "Evidence of lost advanced civilisation",
+     "assessment": "Not supported, Greek craft suffices."
+    }
+   ],
+   "text": "In 1901, divers recovering treasure from an ancient shipwreck near the Greek island of Antikythera brought up a lump of corroded bronze. Decades later, X rays revealed gears inside: a complex mechanical device from roughly two thousand years ago. Known as the Antikythera Mechanism, it modelled the m"
+  },
+  {
+   "slug": "oak-island-money-pit",
+   "title": "Oak Island and the Money Pit: Two Centuries of Treasure Hunting",
+   "dek": "A mysterious pit on a Nova Scotia island has drawn treasure hunters for over two centuries. Despite huge digging, no verified treasure has ever been found there.",
+   "category": "lost-treasures",
+   "categoryName": "Lost Treasures & Hidden Discoveries",
+   "secondary": [
+    "strange-places"
+   ],
+   "country": "Canada",
+   "year": 1795,
+   "era": "1795 to today",
+   "trust": "Popular Theory",
+   "tags": [
+    "oak island",
+    "money pit",
+    "treasure hunting",
+    "nova scotia",
+    "canada"
+   ],
+   "reading": 5,
+   "url": "/articles/oak-island-money-pit/",
+   "image": "/assets/img/oak-island-money-pit.svg",
+   "alt": "Illustrated cover art for Oak Island and the Money Pit: Two Centuries of Treasure Hunting",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "The earliest accounts are brief and were written down years after the reported 1795 discovery. Later versions added dramatic details, so separating original observation from embellishment is genuinely difficult for historians."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Despite extensive excavation and drilling over two centuries, no verified treasure, vault or hoard has been recovered from Oak Island. Small finds have not added up to a buried treasure."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "The island geology includes soluble limestone, sinkholes and tidal groundwater. Natural cavities and flooding can explain water rushing into shafts without engineered flood tunnels protecting a chamber. That point matters when judging the wider story."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Famous finds such as an inscribed stone, gold chain links and parchment fragments were never verified by modern methods and are lost. They cannot carry the weight later theories place on them."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A real buried treasure with flood defences",
+     "assessment": "Popular, but unverified."
+    },
+    {
+     "title": "A natural sinkhole enlarged by digging",
+     "assessment": "Well supported by geology."
+    },
+    {
+     "title": "An old industrial or storage site",
+     "assessment": "Plausible for some features."
+    }
+   ],
+   "text": "Oak Island, off the coast of Nova Scotia in Canada, is famous for the Money Pit, a deep shaft said to hide buried treasure. Since the late eighteenth century, searchers have dug, drilled, flooded and tunnelled into the island, spending fortunes and, sadly, several lives. Theories name pirate gold, T"
+  },
+  {
+   "slug": "wow-signal",
+   "title": "The Wow! Signal: 72 Seconds From Deep Space",
+   "dek": "A radio telescope in Ohio recorded a strong, narrowband signal from deep space for 72 seconds in 1977. It never repeated, and its source remains unknown.",
+   "category": "ufo-alien-mysteries",
+   "categoryName": "UFO & Alien Mysteries",
+   "secondary": [
+    "scientific-phenomena"
+   ],
+   "country": "United States",
+   "year": 1977,
+   "era": "15 August 1977",
+   "trust": "Still Unexplained",
+   "tags": [
+    "wow signal",
+    "seti",
+    "radio telescope",
+    "deep space",
+    "1977"
+   ],
+   "reading": 5,
+   "url": "/articles/wow-signal/",
+   "image": "/assets/img/wow-signal.svg",
+   "alt": "Illustrated cover art for The Wow! Signal: 72 Seconds From Deep Space",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The Big Ear printout recorded a strong narrowband signal lasting 72 seconds on 15 August 1977, with intensity encoded as 6EQUJ5. The record is preserved and has been studied by astronomers for decades."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The signal frequency lay close to the hydrogen line, and its rise and fall matched a source passing through the telescope beam. Those features are consistent with a distant sky source, not local noise."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Proposed natural causes include hydrogen emission from comets or an unusual astrophysical source. A comet explanation was published in 2017 but criticised, because comets do not normally produce such strong narrowband signals."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Claims that the signal was a message with decoded content go beyond the data. The recording captured intensity over time, not a readable message, and no repetition has allowed confirmation."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A transmission from another civilisation",
+     "assessment": "Intriguing, not proven."
+    },
+    {
+     "title": "A rare natural astrophysical source",
+     "assessment": "Plausible, source unidentified."
+    },
+    {
+     "title": "Human interference or instrument effect",
+     "assessment": "Possible, no match found."
+    }
+   ],
+   "text": "On 15 August 1977, a radio telescope at Ohio State University recorded something that made an astronomer write Wow! in the margin of the printout. For 72 seconds, a strong narrowband signal arrived from the direction of the constellation Sagittarius, near the frequency of hydrogen, the most common e"
+  },
+  {
+   "slug": "mh370-disappearance",
+   "title": "Flight MH370: What the Evidence Shows and What It Does Not",
+   "dek": "Malaysia Airlines Flight MH370 vanished in 2014 with 239 people aboard. Verified debris and satellite data confirm the aircraft ended in the southern Indian Ocean, but the wreckage and the reason remain unfound.",
+   "category": "modern-unexplained-events",
+   "categoryName": "Modern-Day Unexplained Events",
+   "secondary": [
+    "unsolved-disappearances",
+    "ocean-mysteries"
+   ],
+   "country": "Malaysia",
+   "year": 2014,
+   "era": "2014 to present",
+   "trust": "Still Unexplained",
+   "tags": [
+    "MH370",
+    "aviation",
+    "Indian Ocean",
+    "missing aircraft",
+    "satellite data"
+   ],
+   "reading": 5,
+   "url": "/articles/mh370-disappearance/",
+   "image": "/assets/img/mh370-disappearance.svg",
+   "alt": "Illustrated cover art for Flight MH370: What the Evidence Shows and What It Does Not",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The aircraft left Kuala Lumpur on 8 March 2014 with 239 people aboard and lost contact less than an hour later. No distress call was received, and the aircraft never arrived in Beijing."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Inmarsat satellite handshake data showed the aircraft kept flying for hours after contact was lost. Analysis of the signal timing and frequency placed its final position along an arc in the southern Indian Ocean."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "A flaperon recovered on Reunion Island in 2015 was confirmed to be from MH370. Other debris found around the western Indian Ocean was assessed as almost certainly or likely from the same aircraft."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Despite extensive underwater searches, the main wreckage and flight recorders have not been recovered. Without them, investigators cannot determine the sequence of events in the cockpit or the reason for the diversion."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Deliberate diversion by someone on board",
+     "assessment": "Possible, but unproven."
+    },
+    {
+     "title": "Mechanical failure or emergency",
+     "assessment": "Not ruled out, not supported by wreckage."
+    },
+    {
+     "title": "External interference or extraordinary claims",
+     "assessment": "No credible supporting evidence."
+    }
+   ],
+   "text": "On 8 March 2014, Malaysia Airlines Flight MH370 left Kuala Lumpur for Beijing with 227 passengers and 12 crew aboard. Less than an hour into the flight, contact was lost over the South China Sea. The aircraft did not arrive, no distress call was received, and no confirmed radar track showed its fina"
+  },
+  {
+   "slug": "stonehenge-purpose",
+   "title": "Stonehenge: Who Built It and Why?",
+   "dek": "Stonehenge was built in stages by prehistoric communities in southern England over more than a thousand years. Its alignment with the solstices is real, but its full purpose is still debated.",
+   "category": "mysterious-structures",
+   "categoryName": "Mysterious Buildings & Structures",
+   "secondary": [
+    "archaeological-mysteries"
+   ],
+   "country": "United Kingdom",
+   "year": -3000,
+   "era": "About 3000 to 2000 BCE",
+   "trust": "Historical Record",
+   "tags": [
+    "Stonehenge",
+    "archaeology",
+    "prehistory",
+    "solstice",
+    "Wiltshire"
+   ],
+   "reading": 4,
+   "url": "/articles/stonehenge-purpose/",
+   "image": "/assets/img/stonehenge-purpose.svg",
+   "alt": "Illustrated cover art for Stonehenge: Who Built It and Why?",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "Radiocarbon dating shows Stonehenge was built in phases from about 3000 BCE over more than a thousand years. It is a prehistoric monument, far older than the druids later linked to it in popular imagination."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Geological studies link the bluestones to the Preseli Hills in Wales and the large sarsens to a source about 25 kilometres away. Moving them required planning, labour and organisation on a large scale."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The main axis aligns with sunrise at the summer solstice and sunset at the winter solstice. Cremation burials were placed at the site in its early phases, linking it with funerary practice."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "The idea that Stonehenge was mainly an astronomical calendar is popular, but many archaeologists see astronomy as one part of a wider ceremonial, social and funerary role rather than the whole explanation."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A ceremonial and funerary monument",
+     "assessment": "Best supported overall."
+    },
+    {
+     "title": "A calendar or observatory",
+     "assessment": "Partly supported, often overstated."
+    },
+    {
+     "title": "A healing or pilgrimage site",
+     "assessment": "Speculative."
+    }
+   ],
+   "text": "Stonehenge stands on Salisbury Plain in Wiltshire, a circle of massive stones that has puzzled visitors for centuries. It was not built in a single effort. Prehistoric communities raised, moved and rearranged its stones over many generations, beginning around 3000 BCE. Some stones travelled remarkab"
+  },
+  {
+   "slug": "blood-falls-antarctica",
+   "title": "Blood Falls: Antarctica's Red Waterfall, Explained",
+   "dek": "A red flow stains the white ice of Taylor Glacier in Antarctica. It looks like blood, but science shows it is iron rich salty water rusting as it meets the air.",
+   "category": "nature-mysteries",
+   "categoryName": "Mysterious Events in Nature",
+   "secondary": [
+    "scientific-phenomena"
+   ],
+   "country": "Antarctica",
+   "year": 1911,
+   "era": "1911 to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "Blood Falls",
+    "Antarctica",
+    "Taylor Glacier",
+    "brine",
+    "iron oxide"
+   ],
+   "reading": 4,
+   "url": "/articles/blood-falls-antarctica/",
+   "image": "/assets/img/blood-falls-antarctica.svg",
+   "alt": "Illustrated cover art for Blood Falls: Antarctica's Red Waterfall, Explained",
+   "evidence": [
+    {
+     "label": "Scientific Explanation",
+     "text": "Chemical analysis shows the flow is iron rich brine, not blood and not mainly algae. When dissolved iron in the water meets oxygen in the air, it oxidises and forms red iron oxide, like rust."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Blood Falls was described in 1911 by geologist Thomas Griffith Taylor during the Terra Nova expedition. It emerges from Taylor Glacier and stains the ice at the edge of Lake Bonney."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Radio echo sounding published in 2017 traced brine moving through channels inside the glacier. The salty water stays liquid below normal freezing temperatures, allowing it to reach the glacier face and emerge."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Microbes have been found living in the subglacial brine, surviving without sunlight by using chemical energy from iron and sulfur compounds. This makes the site valuable for studying life in extreme environments."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Iron rich brine oxidising in air",
+     "assessment": "Established."
+    },
+    {
+     "title": "Red algae",
+     "assessment": "Ruled out as main cause."
+    },
+    {
+     "title": "A sign of something paranormal",
+     "assessment": "No evidence, not needed."
+    }
+   ],
+   "text": "In the McMurdo Dry Valleys of Antarctica, a rusty red flow spills from the face of Taylor Glacier onto the ice of Lake Bonney. Explorers who saw it in 1911 named it Blood Falls, and the name stuck. For decades, people wondered whether algae or some living pigment caused the colour. The real answer i"
+  },
+  {
+   "slug": "atlantis-legend",
+   "title": "Atlantis: Plato's Story and the Search for a Lost City",
+   "dek": "Plato described Atlantis as a powerful island that sank in a day and a night. No evidence shows it existed as described, yet the story has inspired centuries of searching.",
+   "category": "historical-mysteries",
+   "categoryName": "Historical Mysteries",
+   "secondary": [
+    "ocean-mysteries"
+   ],
+   "country": "Greece",
+   "year": -360,
+   "era": "About 360 BCE to present",
+   "trust": "Popular Theory",
+   "tags": [
+    "Atlantis",
+    "Plato",
+    "lost city",
+    "Thera",
+    "legend"
+   ],
+   "reading": 4,
+   "url": "/articles/atlantis-legend/",
+   "image": "/assets/img/atlantis-legend.svg",
+   "alt": "Illustrated cover art for Atlantis: Plato's Story and the Search for a Lost City",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "Plato dialogues Timaeus and Critias, written about 360 BCE, are the only ancient sources for Atlantis. No earlier Greek writer mentions it, and Plato presents it within philosophical works, not histories."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The Bronze Age eruption of Thera destroyed the settlement at Akrotiri and affected the Aegean. It was a real disaster, but its date, size and setting do not match Plato account of Atlantis."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Claims placing Atlantis in the Atlantic, near Spain, or in the Caribbean rely on loose matches with Plato details. None has produced artefacts, inscriptions or structures that independent experts accept as Atlantis."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Whether Plato drew on any specific real event or place remains debated. Echoes of Thera, Egypt or other traditions are possible, but no source text or site has been proven to be his model."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Plato invented it as a moral story",
+     "assessment": "Best supported."
+    },
+    {
+     "title": "A distorted memory of Thera",
+     "assessment": "Possible influence, not Atlantis itself."
+    },
+    {
+     "title": "A real sunken civilisation awaits discovery",
+     "assessment": "Unsupported."
+    }
+   ],
+   "text": "Atlantis is the most famous lost city in the world, and its only ancient source is the Greek philosopher Plato. Writing around 360 BCE, he described a rich, powerful island beyond the Pillars of Heracles that was destroyed by earthquakes and floods in a single day and night. No earlier Greek text me"
+  },
+  {
+   "slug": "loch-ness-monster",
+   "title": "The Loch Ness Monster: Sightings, Sonar and DNA",
+   "dek": "For ninety years, witnesses have reported a large creature in Loch Ness in Scotland. Sonar surveys and DNA sampling have found no monster, but the legend endures.",
+   "category": "mysterious-creatures",
+   "categoryName": "Mysterious Creatures",
+   "secondary": [
+    "strange-places"
+   ],
+   "country": "United Kingdom",
+   "year": 1933,
+   "era": "1933 to present",
+   "trust": "Unverified Report",
+   "tags": [
+    "Loch Ness",
+    "Nessie",
+    "Scotland",
+    "sonar",
+    "environmental DNA"
+   ],
+   "reading": 5,
+   "url": "/articles/loch-ness-monster/",
+   "image": "/assets/img/loch-ness-monster.svg",
+   "alt": "Illustrated cover art for The Loch Ness Monster: Sightings, Sonar and DNA",
+   "evidence": [
+    {
+     "label": "Unverified Report",
+     "text": "Hundreds of sightings have been reported since 1933, describing humps, necks and wakes. Reports vary widely and none has been backed by clear, verifiable physical evidence of a large unknown animal in the loch."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The famous 1934 Surgeon photograph was admitted decades later to be a hoax, made with a toy submarine and a modelled head. It should not be used as evidence for a creature."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Environmental DNA sampling in 2018 and 2019 found many known species, including eels, but no DNA from a large unknown animal or from reptiles. This strongly counts against a resident monster population."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Boat wakes, logs, swimming animals and wind driven waves are known to produce shapes resembling humps or necks, especially in the loch dark water and changeable light. Many sightings match these ordinary causes."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Misidentification of known things",
+     "assessment": "Best supported."
+    },
+    {
+     "title": "A large unknown animal",
+     "assessment": "Unsupported by evidence."
+    },
+    {
+     "title": "Giant eels",
+     "assessment": "Possible in principle, unproven."
+    }
+   ],
+   "text": "Loch Ness is a long, deep, dark lake in the Scottish Highlands, and since 1933 it has been famous for reports of a large unknown animal, nicknamed Nessie. Sightings describe humps, a long neck, or a wake with no visible cause. Photographs have been taken, sonar has swept the water, and scientists ha"
+  },
+  {
+   "slug": "piri-reis-map",
+   "title": "The Piri Reis Map: Old Charts and Modern Claims",
+   "dek": "An Ottoman admiral drew a remarkable world map in 1513, using sources from many lands. Claims that it shows Antarctica before its discovery do not hold up.",
+   "category": "historical-documents",
+   "categoryName": "Mysterious Historical Documents",
+   "secondary": [
+    "codes-secret-messages"
+   ],
+   "country": "Turkey",
+   "year": 1513,
+   "era": "1513 to present",
+   "trust": "Historical Record",
+   "tags": [
+    "Piri Reis",
+    "maps",
+    "Ottoman",
+    "cartography",
+    "Antarctica claim"
+   ],
+   "reading": 4,
+   "url": "/articles/piri-reis-map/",
+   "image": "/assets/img/piri-reis-map.svg",
+   "alt": "Illustrated cover art for The Piri Reis Map: Old Charts and Modern Claims",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "Piri Reis dated his map to 1513 and wrote on it that he compiled it from many earlier charts, including one by Columbus. Only the western fragment survives, held in Istanbul since its rediscovery in 1929."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Notes and place names along the southern coast refer to South America and its peoples. The coastline matches period beliefs about South America, with typical distortions, rather than the real shape of Antarctica."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Antarctica was not sighted until 1820, and its coastline under ice was mapped only in the twentieth century. No sixteenth century source describes an ice free Antarctic coast matching the claims made for this map."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "The claim that the map proves an ancient advanced civilisation rests on selective matching of coastlines. Historians of cartography who read the Ottoman notes reject it, because the map own text explains its recent sources."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A skilled compilation of recent sources",
+     "assessment": "Established."
+    },
+    {
+     "title": "It shows ice free Antarctica",
+     "assessment": "Not supported."
+    },
+    {
+     "title": "Evidence of a lost civilisation",
+     "assessment": "Unsupported speculation."
+    }
+   ],
+   "text": "In 1513, the Ottoman admiral and cartographer Piri Reis drew a world map on gazelle skin, of which only a fragment survives. It shows the Atlantic coasts of Europe, Africa and South America with striking accuracy for its time. Piri Reis himself wrote that he compiled it from many earlier maps, inclu"
+  },
+  {
+   "slug": "sailing-stones-death-valley",
+   "title": "Sailing Stones: Rocks That Move Across Death Valley",
+   "dek": "Rocks in Death Valley leave long trails across a dry lake bed, as if they sailed on their own. In 2013 and 2014, researchers finally watched it happen.",
+   "category": "scientific-phenomena",
+   "categoryName": "Unexplained Scientific Phenomena",
+   "secondary": [
+    "nature-mysteries"
+   ],
+   "country": "United States",
+   "year": 2013,
+   "era": "2013 to 2014 observed",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "sailing stones",
+    "Death Valley",
+    "Racetrack Playa",
+    "ice",
+    "geology"
+   ],
+   "reading": 4,
+   "url": "/articles/sailing-stones-death-valley/",
+   "image": "/assets/img/sailing-stones-death-valley.svg",
+   "alt": "Illustrated cover art for Sailing Stones: Rocks That Move Across Death Valley",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Stones on Racetrack Playa sit at the ends of grooves in dried mud, some trails running for tens of metres. The phenomenon was documented for decades before anyone recorded a stone in motion."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "In December 2013, GPS tracked stones and time lapse cameras recorded movement. Thin ice panels, floating on shallow meltwater and pushed by light wind, carried stones slowly across the soft mud."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Earlier wind only theories required implausibly strong winds to slide heavy stones on mud. The ice panel mechanism needs only gentle wind, because the stones float within ice rather than dragging by friction alone."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Parallel trails are explained by stones sharing a single ice panel. Curved trails match panels turning as wind and melting change, exactly as the cameras observed during the 2013 and 2014 events."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Ice panels pushed by light wind",
+     "assessment": "Established by observation."
+    },
+    {
+     "title": "Wind alone on wet mud",
+     "assessment": "Insufficient alone."
+    },
+    {
+     "title": "People or animals moving the stones",
+     "assessment": "Ruled out."
+    }
+   ],
+   "text": "On the flat mud of Racetrack Playa in Death Valley, California, stones sit at the end of long grooves carved into the surface, as though each rock had slid across the playa by itself. Some weigh many kilograms, and for decades nobody had seen one move. Theories ranged from wind and ice to pranksters"
+  },
+  {
+   "slug": "dancing-plague-1518",
+   "title": "The Dancing Plague of 1518: When Strasbourg Could Not Stop Dancing",
+   "dek": "In the summer of 1518, people in Strasbourg danced in the streets for days, unable to stop. Records are real, deaths were reported, and the cause is still debated.",
+   "category": "human-phenomena",
+   "categoryName": "Strange Human Phenomena",
+   "secondary": [
+    "historical-mysteries"
+   ],
+   "country": "France",
+   "year": 1518,
+   "era": "July to September 1518",
+   "trust": "Historical Record",
+   "tags": [
+    "dancing plague",
+    "Strasbourg",
+    "1518",
+    "mass psychogenic illness",
+    "Saint Vitus"
+   ],
+   "reading": 4,
+   "url": "/articles/dancing-plague-1518/",
+   "image": "/assets/img/dancing-plague-1518.svg",
+   "alt": "Illustrated cover art for The Dancing Plague of 1518: When Strasbourg Could Not Stop Dancing",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "Contemporary chronicles and Strasbourg council records describe the dancing outbreak of July to September 1518, the authorities response, and the eventual ban on public music and dancing during the crisis."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Sources report the outbreak growing from one woman to dozens, then possibly hundreds of dancers. Numbers vary between accounts, so exact totals and death tolls should be treated with caution."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Mass psychogenic illness, where distress produces real symptoms that spread by suggestion in a stressed community, is the leading modern explanation. It fits the context of famine, disease and religious expectation in 1518."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Ergot poisoning from mouldy rye is often proposed, but sustained dancing for days does not match typical ergot effects, and the pattern of spread points more to social transmission than to a shared poison."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Mass psychogenic illness",
+     "assessment": "Leading explanation."
+    },
+    {
+     "title": "Ergot poisoning",
+     "assessment": "Unlikely main cause."
+    },
+    {
+     "title": "A religious ritual misunderstood",
+     "assessment": "Possible exaggeration, not full explanation."
+    }
+   ],
+   "text": "In July 1518, a woman in Strasbourg began dancing in the street and could not stop. Within days, dozens had joined her, and within weeks, reports spoke of hundreds dancing day and night, some collapsing from exhaustion. City authorities, believing the dancers needed to dance the affliction out, hire"
+  },
+  {
+   "slug": "green-children-of-woolpit",
+   "title": "The Green Children of Woolpit: A Medieval Puzzle",
+   "dek": "Two children with green skin reportedly appeared in the Suffolk village of Woolpit in the 12th century. Medieval chroniclers recorded the tale, but its truth is uncertain.",
+   "category": "historical-mysteries",
+   "categoryName": "Historical Mysteries",
+   "secondary": [
+    "paranormal-ghost-mysteries"
+   ],
+   "country": "United Kingdom",
+   "year": 1150,
+   "era": "12th century",
+   "trust": "Historical Record",
+   "tags": [
+    "Woolpit",
+    "green children",
+    "medieval",
+    "Suffolk",
+    "folklore"
+   ],
+   "reading": 4,
+   "url": "/articles/green-children-of-woolpit/",
+   "image": "/assets/img/green-children-of-woolpit.svg",
+   "alt": "Illustrated cover art for The Green Children of Woolpit: A Medieval Puzzle",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "William of Newburgh and Ralph of Coggeshall recorded the Woolpit story in the late 12th and early 13th centuries. These chronicles are the only sources, written decades after the event they describe."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "The green skin, unknown language and twilight homeland come from the chronicles alone. No independent document, grave, or record confirms the children or the girl later marriage described by Ralph of Coggeshall."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Historians have proposed the children were Flemish immigrants or refugees, lost and malnourished, whose language and clothes seemed alien to villagers. Green tint could reflect illness such as chlorosis, or exaggeration in retelling."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Medieval chroniclers routinely included wonders alongside verifiable events. The presence of the tale in serious chronicles proves the story circulated, not that every detail happened as described."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Lost immigrant children, embellished",
+     "assessment": "Plausible, unproven."
+    },
+    {
+     "title": "A folk tale recorded as history",
+     "assessment": "Plausible."
+    },
+    {
+     "title": "Visitors from another world",
+     "assessment": "Unsupported."
+    }
+   ],
+   "text": "In the 12th century, villagers in Woolpit, Suffolk, reportedly found two children, a brother and sister, with green tinted skin, speaking a language nobody understood and wearing unfamiliar clothes. They would eat only beans at first. The boy died, but the girl survived, lost her green colour, learn"
+  },
+  {
+   "slug": "franklin-expedition",
+   "title": "The Franklin Expedition: Lost in the Arctic, Found a Century Later",
+   "dek": "Sir John Franklin Arctic expedition vanished in 1845 with 129 men. Searchers found notes, graves and finally both ships, HMS Erebus in 2014 and HMS Terror in 2016.",
+   "category": "unsolved-disappearances",
+   "categoryName": "Unsolved Disappearances",
+   "secondary": [
+    "ocean-mysteries"
+   ],
+   "country": "Canada",
+   "year": 1845,
+   "era": "1845 to 2016",
+   "trust": "Documented Fact",
+   "tags": [
+    "Franklin expedition",
+    "Arctic",
+    "HMS Erebus",
+    "HMS Terror",
+    "Northwest Passage"
+   ],
+   "reading": 5,
+   "url": "/articles/franklin-expedition/",
+   "image": "/assets/img/franklin-expedition.svg",
+   "alt": "Illustrated cover art for The Franklin Expedition: Lost in the Arctic, Found a Century Later",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Franklin expedition sailed in 1845 with HMS Erebus, HMS Terror and 129 men. A cairn note found in 1859 recorded the ships beset by ice in 1846, Franklin death in 1847, and abandonment in 1848."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "HMS Erebus was located in Queen Maud Gulf in 2014 and HMS Terror in Terror Bay in 2016. Both wrecks were found with help from Inuit knowledge and are protected heritage sites."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Inuit oral histories described the ships, starving survivors and wreck locations. Modern researchers recognise these accounts as important evidence, and they contributed directly to finding HMS Erebus."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "The exact sequence of decisions after 1848, the precise causes of death for most men, and the full contents of the wrecks remain under study. Lead poisoning is debated as a contributing factor."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Ice, hunger and disease",
+     "assessment": "Established in outline."
+    },
+    {
+     "title": "Lead poisoning from provisions",
+     "assessment": "Possible contributor, debated."
+    },
+    {
+     "title": "Poor planning and overconfidence",
+     "assessment": "Contributing context."
+    }
+   ],
+   "text": "In 1845, Sir John Franklin sailed from England with two ships, HMS Erebus and HMS Terror, and 129 men, seeking the Northwest Passage through the Canadian Arctic. The expedition was well equipped and experienced. It was never seen alive again by Europeans. For decades, searchers found only traces: gr"
+  },
+  {
+   "slug": "the-bloop",
+   "title": "The Bloop: The Deep Ocean Sound That Was Not a Monster",
+   "dek": "In 1997, underwater microphones recorded a powerful low sound in the Pacific, nicknamed the Bloop. NOAA later identified it as the sound of an icequake, cracking ice.",
+   "category": "ocean-mysteries",
+   "categoryName": "Ocean Mysteries",
+   "secondary": [
+    "scientific-phenomena"
+   ],
+   "country": "Pacific Ocean",
+   "year": 1997,
+   "era": "1997",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "Bloop",
+    "ocean sounds",
+    "NOAA",
+    "icequake",
+    "hydrophones"
+   ],
+   "reading": 4,
+   "url": "/articles/the-bloop/",
+   "image": "/assets/img/the-bloop.svg",
+   "alt": "Illustrated cover art for The Bloop: The Deep Ocean Sound That Was Not a Monster",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Hydrophones recorded the Bloop in 1997 in the South Pacific, detected across thousands of kilometres. NOAA scientists catalogued it among unusual ocean sounds and initially listed its source as unknown."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "NOAA later identified the Bloop as consistent with an icequake, the sound of a large iceberg cracking or grounding. Recordings of known ice events match its rising frequency profile closely."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Sound travels vast distances in the deep ocean SOFAR channel, so detection across a huge area does not require a giant animal. Ice events release enough energy to be heard across an ocean basin."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Claims of a sea monster behind the Bloop rely on its loudness and animal like sweep. No creature has been observed, recorded visually, or sampled in connection with the sound."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "An icequake from a large iceberg",
+     "assessment": "Established."
+    },
+    {
+     "title": "A giant unknown sea animal",
+     "assessment": "Unsupported."
+    },
+    {
+     "title": "Submarine or secret technology",
+     "assessment": "No supporting evidence."
+    }
+   ],
+   "text": "In 1997, a network of underwater microphones in the Pacific Ocean recorded a strange, powerful sound that rose in frequency over about a minute. Scientists nicknamed it the Bloop. Because it was detected across a huge distance, some listeners imagined an enormous unknown animal. The recording became"
+  },
+  {
+   "slug": "nazca-mummies-claims",
+   "title": "Nazca Mummies Claims: What Scientists Actually Found",
+   "dek": "Claims of alien mummies from Nazca, Peru, spread worldwide from 2017. Scientific examination found assembled and altered remains, raising legal and ethical concerns.",
+   "category": "archaeological-mysteries",
+   "categoryName": "Archaeological Mysteries",
+   "secondary": [
+    "historical-documents"
+   ],
+   "country": "Peru",
+   "year": 2017,
+   "era": "2017 to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "Nazca",
+    "mummies claims",
+    "forensics",
+    "Peru",
+    "heritage crime"
+   ],
+   "reading": 4,
+   "url": "/articles/nazca-mummies-claims/",
+   "image": "/assets/img/nazca-mummies-claims.svg",
+   "alt": "Illustrated cover art for Nazca Mummies Claims: What Scientists Actually Found",
+   "evidence": [
+    {
+     "label": "Scientific Explanation",
+     "text": "Forensic examination in Peru of seized figures in 2024 found them assembled from human and animal bones and other materials. Specialists reported they were manufactured objects, not alien or non human beings."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The promoted bodies appeared without excavation records or peer reviewed publication. Claims were spread through videos and events, while Peruvian cultural authorities objected to the handling and export of remains."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Anatomists reviewing scans and images reported mismatched bones, unnatural joints and altered features consistent with assembly. Old carbon dates for bone material do not date the assembly or prove a non human species."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Peru law protects cultural heritage and human remains, and authorities have seized specimens and investigated trafficking. Treating real remains as props raises legal and ethical concerns beyond the scientific claims."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Assembled and altered remains",
+     "assessment": "Best supported."
+    },
+    {
+     "title": "Genuine ancient non human beings",
+     "assessment": "Unsupported."
+    },
+    {
+     "title": "Ancient ritual objects",
+     "assessment": "Unproven, does not support alien claim."
+    }
+   ],
+   "text": "From 2017, promoters presented small mummified bodies said to come from near Nazca in Peru, claiming they were alien or non human beings. Videos, conferences and hearings spread the claims globally. Scientists who examined the bodies and the published evidence reached a different conclusion: the fig"
+  },
+  {
+   "slug": "db-cooper",
+   "title": "D. B. Cooper: The Hijacker Who Vanished From a Plane",
+   "dek": "In 1971 a calm hijacker took ransom money, parachuted from a passenger jet over the Pacific Northwest, and was never identified. The FBI closed its active investigation in 2016, but the case remains unsolved.",
+   "category": "unsolved-disappearances",
+   "categoryName": "Unsolved Disappearances",
+   "secondary": [
+    "modern-unexplained-events"
+   ],
+   "country": "United States",
+   "year": 1971,
+   "era": "1971",
+   "trust": "Still Unexplained",
+   "tags": [
+    "D. B. Cooper",
+    "hijacking",
+    "FBI",
+    "parachute",
+    "unsolved case"
+   ],
+   "reading": 4,
+   "url": "/articles/db-cooper/",
+   "image": "/assets/img/db-cooper.svg",
+   "alt": "Illustrated cover art for D. B. Cooper: The Hijacker Who Vanished From a Plane",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Airline records, crew testimony, and FBI files confirm the hijacking, the ransom demand, the flight path, and the rear stairway opening during the flight south from Seattle on the night of 24 November 1971."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "In 1980, part of the ransom money was found on a bank of the Columbia River. Serial numbers matched the recorded ransom bills, proving that at least some of the money reached the ground there."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The FBI investigated for decades, interviewed many suspects, and kept physical evidence including a clip-on tie Cooper left behind. In 2016 the bureau ended active work but said tips would still be accepted."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "No body, parachute, or confirmed identity has been found. Investigators do not know whether Cooper survived the jump, where he landed, or what happened to most of the ransom money."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "He died in the jump",
+     "assessment": "Plausible and widely held, but unproven."
+    },
+    {
+     "title": "He survived and stayed hidden",
+     "assessment": "Possible, but no suspect has been confirmed."
+    },
+    {
+     "title": "A named suspect was Cooper",
+     "assessment": "Speculation until physical evidence matches."
+    }
+   ],
+   "text": "On 24 November 1971, a man using the name Dan Cooper boarded a Northwest Orient flight from Portland to Seattle. He quietly told a flight attendant that he had a bomb, asked for 200,000 dollars in cash and four parachutes, and stayed calm while the plane landed and passengers left. After the ransom "
+  },
+  {
+   "slug": "amelia-earhart",
+   "title": "Amelia Earhart: The Last Flight Over the Pacific",
+   "dek": "Amelia Earhart and navigator Fred Noonan vanished in 1937 while flying toward Howland Island. The mainstream view is that fuel, navigation, and communication problems ended in a crash at sea, but no wreck has been confirmed.",
+   "category": "unsolved-disappearances",
+   "categoryName": "Unsolved Disappearances",
+   "secondary": [
+    "historical-mysteries"
+   ],
+   "country": "Pacific Ocean",
+   "year": 1937,
+   "era": "1937",
+   "trust": "Still Unexplained",
+   "tags": [
+    "Amelia Earhart",
+    "Fred Noonan",
+    "aviation",
+    "Pacific",
+    "Howland Island"
+   ],
+   "reading": 4,
+   "url": "/articles/amelia-earhart/",
+   "image": "/assets/img/amelia-earhart.svg",
+   "alt": "Illustrated cover art for Amelia Earhart: The Last Flight Over the Pacific",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Radio logs from the Itasca record Earhart's final messages, including reports that she could not see Howland Island and that fuel was running low on the morning of 2 July 1937."
+    },
+    {
+     "label": "Historical Record",
+     "text": "United States Navy and Coast Guard records describe a large air and sea search after contact was lost. The search found no confirmed wreckage from the Lockheed Electra."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Aviation historians note that small navigation errors, uncertain winds, radio problems, and limited fuel could leave the Electra unable to find a tiny island, leading to a ditching or crash in the ocean."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "No wreck site has been confirmed by physical evidence accepted by mainstream historians. Claims about islands, bones, or underwater objects remain disputed without verified aircraft remains."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Crash near Howland Island",
+     "assessment": "Best supported by the record."
+    },
+    {
+     "title": "Landing on another island",
+     "assessment": "Interesting, but not proven."
+    },
+    {
+     "title": "Capture or secret mission claims",
+     "assessment": "Unsupported by credible evidence."
+    }
+   ],
+   "text": "Amelia Earhart was one of the most famous pilots in the world when she attempted to fly around the globe in 1937. With navigator Fred Noonan, she had completed most of the journey when she left Lae, in present day Papua New Guinea, for tiny Howland Island in the Pacific. The island was a difficult t"
+  },
+  {
+   "slug": "gobekli-tepe",
+   "title": "Gobekli Tepe: Temples Older Than Farming Villages",
+   "dek": "Gobekli Tepe in southeastern Turkey holds carved stone enclosures built by hunter gatherers more than 11,000 years ago. It changed how archaeologists think about the beginnings of settled life.",
+   "category": "archaeological-mysteries",
+   "categoryName": "Archaeological Mysteries",
+   "secondary": [
+    "mysterious-structures"
+   ],
+   "country": "Turkey",
+   "year": -9500,
+   "era": "About 9500 to 8000 BCE",
+   "trust": "Documented Fact",
+   "tags": [
+    "Gobekli Tepe",
+    "archaeology",
+    "Turkey",
+    "Neolithic",
+    "stone pillars"
+   ],
+   "reading": 4,
+   "url": "/articles/gobekli-tepe/",
+   "image": "/assets/img/gobekli-tepe.svg",
+   "alt": "Illustrated cover art for Gobekli Tepe: Temples Older Than Farming Villages",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Excavation and radiocarbon dating place the oldest enclosures at about 9500 BCE, before local farming villages. The carved pillars and stone circles are physical remains studied and published by archaeologists."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Animal bones and plant remains from the site are dominated by wild species, supporting the view that the builders were hunter gatherers rather than settled farmers living mainly from domesticated crops."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Klaus Schmidt and later teams documented the enclosures, pillar carvings, quarries, and layers in excavation reports. UNESCO listed Gobekli Tepe as a World Heritage site in 2018."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Archaeologists do not know the exact rituals, beliefs, or meanings of many carvings. They also debate why enclosures were deliberately filled in and how gatherings at the site were organized."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A ritual gathering center",
+     "assessment": "Strongly supported, details debated."
+    },
+    {
+     "title": "A place that encouraged farming",
+     "assessment": "Plausible influence, not proven cause."
+    },
+    {
+     "title": "An astronomical observatory",
+     "assessment": "Possible elements, overstated in popular claims."
+    }
+   ],
+   "text": "On a hill in southeastern Turkey, archaeologists uncovered circles of huge carved stone pillars that were built before farming villages, pottery, or metal tools. The site is called Gobekli Tepe, and its oldest enclosures date to about 9500 BCE, near the end of the last Ice Age. The pillars carry car"
+  },
+  {
+   "slug": "dead-sea-scrolls",
+   "title": "The Dead Sea Scrolls: Ancient Texts in Desert Caves",
+   "dek": "Between 1946 and 1956, ancient Jewish manuscripts were found in caves near Qumran by the Dead Sea. They include some of the oldest known biblical texts and transformed study of the period.",
+   "category": "historical-documents",
+   "categoryName": "Mysterious Historical Documents",
+   "secondary": [
+    "archaeological-mysteries"
+   ],
+   "country": "Israel",
+   "year": -250,
+   "era": "About 250 BCE to 68 CE",
+   "trust": "Documented Fact",
+   "tags": [
+    "Dead Sea Scrolls",
+    "Qumran",
+    "ancient manuscripts",
+    "archaeology",
+    "Hebrew Bible"
+   ],
+   "reading": 4,
+   "url": "/articles/dead-sea-scrolls/",
+   "image": "/assets/img/dead-sea-scrolls.svg",
+   "alt": "Illustrated cover art for The Dead Sea Scrolls: Ancient Texts in Desert Caves",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Manuscripts and fragments from eleven caves near Qumran have been catalogued, photographed, and studied. Radiocarbon tests and handwriting analysis support dates from about 250 BCE to 68 CE."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The collection includes biblical books, including a nearly complete Isaiah scroll, plus community rules, hymns, calendars, and commentaries that were previously unknown or known only in later forms."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Excavations at Qumran documented a settlement, cisterns, and pottery similar to jars in the caves. Scholars debate the community's exact identity, but the archaeological context is well recorded."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Researchers still debate who wrote and hid every scroll, why they were placed in caves, and how the Qumran community related to other Jewish groups of the time."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Library of a local community",
+     "assessment": "Leading view, with debate on details."
+    },
+    {
+     "title": "Refugees hid texts from Jerusalem",
+     "assessment": "Possible for some material."
+    },
+    {
+     "title": "A mixed collection over time",
+     "assessment": "Careful and increasingly considered."
+    }
+   ],
+   "text": "In the dry cliffs near the Dead Sea, Bedouin shepherds and later archaeologists found jars and fragments of ancient manuscripts hidden in caves. These became known as the Dead Sea Scrolls. Written mostly in Hebrew, with some Aramaic and Greek, they date from about 250 BCE to 68 CE. The collection in"
+  },
+  {
+   "slug": "zodiac-cipher",
+   "title": "The Zodiac Ciphers: One Solved, Others Still Silent",
+   "dek": "The Zodiac killer sent coded letters to California newspapers in 1969 and 1970. One cipher was solved quickly, and the famous 340 cipher was finally read in 2020, while the killer remains unidentified.",
+   "category": "codes-secret-messages",
+   "categoryName": "Unsolved Codes & Secret Messages",
+   "secondary": [
+    "mysterious-deaths"
+   ],
+   "country": "United States",
+   "year": 1969,
+   "era": "1969 to 2020",
+   "trust": "Documented Fact",
+   "tags": [
+    "Zodiac cipher",
+    "codebreaking",
+    "California",
+    "340 cipher",
+    "unsolved case"
+   ],
+   "reading": 4,
+   "url": "/articles/zodiac-cipher/",
+   "image": "/assets/img/zodiac-cipher.svg",
+   "alt": "Illustrated cover art for The Zodiac Ciphers: One Solved, Others Still Silent",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Newspaper archives and police records preserve the Zodiac letters and ciphers sent in 1969 and 1970, including the 408 cipher and the 340 cipher named for its symbol count."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The 408 cipher was solved in 1969 by Donald and Bettye Harden. Their reading was checked by investigators and became the first confirmed Zodiac cipher solution."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "In 2020, David Oranchak, Sam Blake, and Jarl Van Eycke solved the 340 cipher. The FBI confirmed the solution, ending a puzzle that had resisted solvers for over fifty years."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "The solved ciphers do not name the writer. Shorter ciphers remain unresolved, and the killer's identity has not been confirmed by police despite many proposed suspects."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Codes as a bid for attention",
+     "assessment": "Well supported by the letters."
+    },
+    {
+     "title": "A name hidden in a short cipher",
+     "assessment": "Unproven and methodologically weak."
+    },
+    {
+     "title": "A known suspect wrote the letters",
+     "assessment": "Speculation until evidence confirms."
+    }
+   ],
+   "text": "In 1969, a killer in Northern California began sending letters to newspapers, signing them with a crossed circle symbol and calling himself Zodiac. The letters claimed responsibility for attacks and included ciphers made of letters and strange symbols. This article focuses on the codes, not on graph"
+  },
+  {
+   "slug": "taman-shud-case",
+   "title": "The Taman Shud Case: A Man, a Beach and a Torn Page",
+   "dek": "In 1948 an unidentified man was found dead on Somerton Beach in Adelaide, with a torn page reading Taman Shud in his pocket. In 2022 researchers reported a DNA identification, not then officially confirmed.",
+   "category": "mysterious-deaths",
+   "categoryName": "Mysterious Deaths & Unsolved Cases",
+   "secondary": [
+    "codes-secret-messages"
+   ],
+   "country": "Australia",
+   "year": 1948,
+   "era": "1948 to 2022",
+   "trust": "Still Unexplained",
+   "tags": [
+    "Taman Shud",
+    "Somerton Man",
+    "Adelaide",
+    "Australia",
+    "unidentified man"
+   ],
+   "reading": 4,
+   "url": "/articles/taman-shud-case/",
+   "image": "/assets/img/taman-shud-case.svg",
+   "alt": "Illustrated cover art for The Taman Shud Case: A Man, a Beach and a Torn Page",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "Police and inquest records from 1948 and 1949 document the discovery on Somerton Beach, the missing clothing labels, the railway station suitcase, and the failure to establish a definite cause of death."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "A torn slip reading Taman Shud was found in a trouser pocket and matched to a copy of the Rubaiyat of Omar Khayyam, which also contained a phone number and handwritten letters resembling a code."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "In 2022, university researchers reported that DNA comparison identified the man as Carl Webb of Melbourne. At that time, South Australia Police had not officially confirmed the identification."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "The cause of death, the meaning of the handwritten letters, and the man's purpose in Adelaide remain unresolved in the official record, even if the reported identification is correct."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A private tragedy with a literary farewell",
+     "assessment": "Plausible, but cause unproven."
+    },
+    {
+     "title": "Espionage or a secret meeting",
+     "assessment": "Popular, but unsupported."
+    },
+    {
+     "title": "A relationship that stayed hidden",
+     "assessment": "Possible, needs official confirmation."
+    }
+   ],
+   "text": "On 1 December 1948, a well dressed man was found dead on Somerton Beach in Adelaide, Australia. He carried no identification, labels had been removed from his clothes, and an autopsy could not settle the cause of death. Months later, a small rolled piece of paper was found in a hidden pocket in his "
+  },
+  {
+   "slug": "lead-masks-case",
+   "title": "The Lead Masks Case: Two Men Found on a Brazilian Hill",
+   "dek": "In 1966 two electronics technicians were found dead on a hill near Rio de Janeiro, wearing suits and lead eye masks. A strange note and missing evidence left the case unsolved.",
+   "category": "mysterious-deaths",
+   "categoryName": "Mysterious Deaths & Unsolved Cases",
+   "secondary": [
+    "paranormal-ghost-mysteries"
+   ],
+   "country": "Brazil",
+   "year": 1966,
+   "era": "1966",
+   "trust": "Still Unexplained",
+   "tags": [
+    "Lead Masks Case",
+    "Brazil",
+    "Niteroi",
+    "unsolved deaths",
+    "Vintem Hill"
+   ],
+   "reading": 4,
+   "url": "/articles/lead-masks-case/",
+   "image": "/assets/img/lead-masks-case.svg",
+   "alt": "Illustrated cover art for The Lead Masks Case: Two Men Found on a Brazilian Hill",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "Brazilian police and press records from 1966 document the discovery of Manoel Pereira da Cruz and Miguel Jose Viana on Vintem Hill, wearing suits and lead eye masks, with a notebook nearby."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The notebook instructions referred to capsules, times, and protecting the face with metal. The exact meaning of the notes has never been established by investigators."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "A witness claim of a glowing object over the hill that night is often repeated in popular accounts. It was not verified as connected to the deaths and cannot explain the medical evidence."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Because examination was delayed and toxicology was limited, the cause of death was not firmly established. No theory has been proven with physical evidence that satisfies investigators."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Poison taken during an experiment",
+     "assessment": "Plausible, but medically unconfirmed."
+    },
+    {
+     "title": "Robbery or foul play",
+     "assessment": "Possible, with little supporting evidence."
+    },
+    {
+     "title": "Contact with extraterrestrials",
+     "assessment": "Speculation, not established fact."
+    }
+   ],
+   "text": "In August 1966, a boy flying a kite on Vintem Hill near Niteroi, Brazil, found the bodies of two men lying side by side in the grass. They wore suits and waterproof coats, and each had a lead mask over his eyes, the kind used for protection from radiation. Nearby were an empty water bottle, a packet"
+  },
+  {
+   "slug": "rendlesham-forest-incident",
+   "title": "Rendlesham Forest: Lights, Airmen and a Contested Record",
+   "dek": "Over several nights in December 1980, United States airmen near RAF Woodbridge reported strange lights in Rendlesham Forest. Documents exist, but explanations range from a lighthouse to misperception.",
+   "category": "ufo-alien-mysteries",
+   "categoryName": "UFO & Alien Mysteries",
+   "secondary": [
+    "modern-unexplained-events"
+   ],
+   "country": "United Kingdom",
+   "year": 1980,
+   "era": "December 1980",
+   "trust": "Unverified Report",
+   "tags": [
+    "Rendlesham Forest",
+    "RAF Woodbridge",
+    "UFO reports",
+    "Suffolk",
+    "Halt memo"
+   ],
+   "reading": 4,
+   "url": "/articles/rendlesham-forest-incident/",
+   "image": "/assets/img/rendlesham-forest-incident.svg",
+   "alt": "Illustrated cover art for Rendlesham Forest: Lights, Airmen and a Contested Record",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "Lieutenant Colonel Charles Halt wrote an official memo in January 1981 summarizing reported lights and ground marks. The memo is a real document held in British government records."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "An audio recording made by Halt during the forest investigation survives and records personnel reacting to lights. It proves reports were made, not what caused the lights."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Researchers have proposed the Orford Ness lighthouse beam, bright stars, farm lights, and misjudged distances in dark forest. The lighthouse is in the direction of some reported lights."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Claims of a landed craft, symbols, beams striking the ground, and high radiation rely on witness memory and disputed readings. No verified physical evidence of a craft has been produced."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Lighthouse and ordinary lights misjudged",
+     "assessment": "Explains much, though witnesses dispute it."
+    },
+    {
+     "title": "A secret military event",
+     "assessment": "Possible in principle, unproven."
+    },
+    {
+     "title": "An unknown craft landed",
+     "assessment": "Unverified claim, not fact."
+    }
+   ],
+   "text": "In late December 1980, United States Air Force personnel stationed at RAF Woodbridge in Suffolk, England, reported unusual lights in nearby Rendlesham Forest. Over two main nights, patrols entered the trees, described glowing objects and beams, and later found marks on the ground and trees. The depu"
+  },
+  {
+   "slug": "phoenix-lights",
+   "title": "The Phoenix Lights: Flares, Aircraft and a Night of Reports",
+   "dek": "On 13 March 1997, thousands in Arizona reported lights over Phoenix. The famous second display was military flares, while an earlier formation of lights remains disputed.",
+   "category": "ufo-alien-mysteries",
+   "categoryName": "UFO & Alien Mysteries",
+   "secondary": [
+    "strange-places"
+   ],
+   "country": "United States",
+   "year": 1997,
+   "era": "13 March 1997",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "Phoenix Lights",
+    "Arizona",
+    "military flares",
+    "UFO reports",
+    "1997"
+   ],
+   "reading": 4,
+   "url": "/articles/phoenix-lights/",
+   "image": "/assets/img/phoenix-lights.svg",
+   "alt": "Illustrated cover art for The Phoenix Lights: Flares, Aircraft and a Night of Reports",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The Maryland Air National Guard confirmed that A-10 aircraft dropped illumination flares during training on 13 March 1997. The timing and location match the famous later Phoenix videos."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Video analysis using mountain silhouettes shows the later lights descending behind terrain far from Phoenix, consistent with distant parachute flares rather than a craft hovering over the city."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Earlier reports describe a large V shaped formation or solid craft. Witness accounts differ, and no verified photograph or radar record proves a single huge object."
+    },
+    {
+     "label": "Historical Record",
+     "text": "News reports, witness calls, and later official statements document two phases that night. Confusing them into one event has caused much of the disagreement since 1997."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Military flares for the second event",
+     "assessment": "Strongly supported for the second event."
+    },
+    {
+     "title": "Aircraft in formation for the first event",
+     "assessment": "Plausible, not conclusively proven."
+    },
+    {
+     "title": "A huge unknown craft",
+     "assessment": "Unverified, not established."
+    }
+   ],
+   "text": "On the evening of 13 March 1997, people across Arizona looked up and reported strange lights moving slowly across the sky. Over Phoenix, witnesses described a large V shaped formation, and later a row of bright lights that hung in the air before fading. The event became known as the Phoenix Lights a"
+  },
+  {
+   "slug": "deja-vu-science",
+   "title": "Deja Vu: Why a New Moment Can Feel Familiar",
+   "dek": "Deja vu is the brief feeling that a new scene has happened before. Brain research links it to memory systems misfiring, not to time travel or past lives.",
+   "category": "human-phenomena",
+   "categoryName": "Strange Human Phenomena",
+   "secondary": [
+    "time-anomalies"
+   ],
+   "country": "Global",
+   "year": 1876,
+   "era": "1876 to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "deja vu",
+    "memory",
+    "brain science",
+    "psychology",
+    "familiarity"
+   ],
+   "reading": 4,
+   "url": "/articles/deja-vu-science/",
+   "image": "/assets/img/deja-vu-science.svg",
+   "alt": "Illustrated cover art for Deja Vu: Why a New Moment Can Feel Familiar",
+   "evidence": [
+    {
+     "label": "Scientific Explanation",
+     "text": "Memory research shows familiarity and recollection are separate brain processes. Deja vu is thought to occur when familiarity fires strongly for a new scene while recollection correctly finds no past episode."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Laboratory tasks using similar scenes, hidden primes, and memory tests can produce deja vu like feelings, showing the experience can be triggered by normal memory mechanisms."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "In temporal lobe epilepsy, deja vu can occur as part of seizure activity. This clinical evidence helped scientists link the feeling to medial temporal lobe memory circuits."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Claims that deja vu proves past lives, prophecy, or time slips have no reliable experimental support. People cannot predict what happens next during deja vu better than chance in tests."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A familiarity signal misfires",
+     "assessment": "Best supported by research."
+    },
+    {
+     "title": "A split in perception timing",
+     "assessment": "Possible factor, not the main account."
+    },
+    {
+     "title": "A memory of a forgotten similar scene",
+     "assessment": "Explains some everyday episodes."
+    }
+   ],
+   "text": "You walk into a room you have never visited, and for a few seconds you feel certain you have stood there before. The conversation, the light, even your own thoughts seem like a replay. Then the feeling fades, leaving a strange certainty that you cannot justify. This is deja vu, French for already se"
+  },
+  {
+   "slug": "ball-lightning",
+   "title": "Ball Lightning: The Glowing Sphere Science Is Still Chasing",
+   "dek": "Witnesses have reported glowing spheres during thunderstorms for centuries. Ball lightning is rare and hard to capture, but a 2014 spectrum gave scientists real data to study.",
+   "category": "scientific-phenomena",
+   "categoryName": "Unexplained Scientific Phenomena",
+   "secondary": [
+    "nature-mysteries"
+   ],
+   "country": "Global",
+   "year": 2014,
+   "era": "Reported for centuries, spectra 2014",
+   "trust": "Unverified Report",
+   "tags": [
+    "ball lightning",
+    "thunderstorms",
+    "plasma",
+    "atmospheric science",
+    "rare weather"
+   ],
+   "reading": 4,
+   "url": "/articles/ball-lightning/",
+   "image": "/assets/img/ball-lightning.svg",
+   "alt": "Illustrated cover art for Ball Lightning: The Glowing Sphere Science Is Still Chasing",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "In 2014, Chinese researchers recorded ball lightning with video and a spectrometer during a thunderstorm. The spectrum showed silicon, iron, and calcium, elements found in soil."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "A leading theory holds that lightning vaporizes soil minerals, creating a glowing aerosol that burns slowly in air. The 2014 spectrum is consistent with vaporized ground material."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Many historical reports describe balls passing through walls or windows and behaving intelligently. These details are unverified and may reflect fear, misperception, or retelling over time."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Scientists do not yet know how often ball lightning occurs, why it holds a sphere shape, or whether all reports describe one phenomenon or several different electrical effects."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Burning vaporized soil",
+     "assessment": "Currently the leading explanation."
+    },
+    {
+     "title": "A plasma or microwave bubble",
+     "assessment": "Possible, with limited evidence."
+    },
+    {
+     "title": "Misidentified ordinary effects",
+     "assessment": "True for some reports, not all."
+    }
+   ],
+   "text": "During a thunderstorm, witnesses sometimes report a glowing ball, often the size of a grapefruit or a basketball, drifting through the air for several seconds. It may hiss, bounce, pass near windows, and vanish with a pop or quietly fade. This is ball lightning, one of the oldest weather mysteries. "
+  },
+  {
+   "slug": "hessdalen-lights",
+   "title": "Hessdalen Lights: Norway's Valley of Unexplained Glows",
+   "dek": "Since the early 1980s, glowing lights have been reported and recorded in Norway's Hessdalen valley. Instruments have captured real data, but no single explanation fits every observation.",
+   "category": "scientific-phenomena",
+   "categoryName": "Unexplained Scientific Phenomena",
+   "secondary": [
+    "paranormal-ghost-mysteries"
+   ],
+   "country": "Norway",
+   "year": 1981,
+   "era": "1981 to present",
+   "trust": "Still Unexplained",
+   "tags": [
+    "Hessdalen lights",
+    "Norway",
+    "plasma",
+    "unexplained lights",
+    "atmospheric science"
+   ],
+   "reading": 4,
+   "url": "/articles/hessdalen-lights/",
+   "image": "/assets/img/hessdalen-lights.svg",
+   "alt": "Illustrated cover art for Hessdalen Lights: Norway's Valley of Unexplained Glows",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Project Hessdalen and later monitoring stations have photographed and filmed lights in the valley since the 1980s, creating an instrument record beyond witness reports alone."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Residents reported frequent lights in 1981 to 1984, prompting scientific fieldwork. The valley is rural and dark, reducing but not removing ordinary light sources as explanations."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Proposed natural mechanisms include glowing plasma, ionized dust, gas release, and electrical effects from metal rich geology. None has been confirmed as the cause of all recorded events."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "After decades of monitoring, researchers have not settled on one mechanism. Some events may be mundane, while others remain unexplained luminous phenomena needing better measurements."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Natural plasma or dust glow",
+     "assessment": "Leading direction, mechanism unproven."
+    },
+    {
+     "title": "Geological electrical effects",
+     "assessment": "Plausible, needs stronger data."
+    },
+    {
+     "title": "Ordinary lights and misidentification",
+     "assessment": "Explains some cases, not the core record."
+    }
+   ],
+   "text": "Hessdalen is a quiet rural valley in central Norway, with farms, hills, and long dark winters. In the early 1980s, residents began reporting bright lights that hovered, moved slowly, and changed color over the valley. Reports were so frequent that scientists set up cameras and instruments to watch t"
+  },
+  {
+   "slug": "amber-room",
+   "title": "The Amber Room: A Stolen Treasure Still Missing",
+   "dek": "A room lined with amber panels was taken from a Russian palace during the Second World War. Its original panels have never been found, despite decades of searching.",
+   "category": "lost-treasures",
+   "categoryName": "Lost Treasures & Hidden Discoveries",
+   "secondary": [
+    "historical-mysteries"
+   ],
+   "country": "Russia",
+   "year": 1941,
+   "era": "1716 to 1945",
+   "trust": "Still Unexplained",
+   "tags": [
+    "amber room",
+    "lost treasure",
+    "second world war",
+    "russia",
+    "stolen art"
+   ],
+   "reading": 5,
+   "url": "/articles/amber-room/",
+   "image": "/assets/img/amber-room.svg",
+   "alt": "Illustrated cover art for The Amber Room: A Stolen Treasure Still Missing",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "Palace records, photographs and descriptions from before the war document the room in detail. They show the layout, colours and craftsmanship of the panels, which later made an accurate replica possible."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "German records and photographs confirm the panels were removed in 1941 and displayed in Konigsberg Castle in 1942. Their presence there during the war is not in dispute among historians."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Over the years, witnesses and treasure hunters have claimed the crates were buried in mines, bunkers or tunnels. None of these claims has produced a single verified original panel."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "A few smaller items, including a mosaic panel, resurfaced in Germany in 1997 and were returned to Russia. The main amber wall panels, however, have never been located or confirmed destroyed."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Destroyed in Konigsberg",
+     "assessment": "Plausible and widely held, but not proven."
+    },
+    {
+     "title": "Hidden and never recovered",
+     "assessment": "Possible, but supported by no verified find."
+    },
+    {
+     "title": "Lost at sea",
+     "assessment": "Speculative, with no direct evidence."
+    }
+   ],
+   "text": "The Amber Room was a chamber in the Catherine Palace near Saint Petersburg, its walls covered with carved amber panels backed with gold leaf and mirrors. Visitors described a warm golden glow unlike any other room in Europe. In 1941 German forces occupied the palace and removed the panels. They were"
+  },
+  {
+   "slug": "freemasons-history-and-myths",
+   "title": "Freemasons: Documented History Versus Popular Myths",
+   "dek": "Freemasonry is a real fraternal organisation with lodges, rituals and charity work. Popular claims that it secretly controls governments go far beyond the documented record.",
+   "category": "secret-societies",
+   "categoryName": "Secret Societies & Hidden History",
+   "secondary": [
+    "historical-mysteries"
+   ],
+   "country": "United Kingdom",
+   "year": 1717,
+   "era": "1717 to present",
+   "trust": "Documented Fact",
+   "tags": [
+    "freemasons",
+    "secret societies",
+    "lodges",
+    "history",
+    "myths"
+   ],
+   "reading": 4,
+   "url": "/articles/freemasons-history-and-myths/",
+   "image": "/assets/img/freemasons-history-and-myths.svg",
+   "alt": "Illustrated cover art for Freemasons: Documented History Versus Popular Myths",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Grand Lodge records, lodge buildings and charity accounts are public in many countries. They show meetings, officers, donations and membership numbers, giving historians a solid record to study."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Governments have sometimes banned or persecuted Freemasons, including under Nazi rule. That record fits a society that dictators distrusted, not one that secretly directed those same regimes."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Claims that Freemasons control banks, wars or world government circulate widely online. They usually rely on symbols on buildings or currency, read as coded proof, rather than documents showing orders or decisions."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Membership has declined in many Western countries since the mid twentieth century, and lodges have sold buildings and merged. This is hard to square with claims of growing secret power."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A fraternal and charitable society",
+     "assessment": "Best supported by records and observation."
+    },
+    {
+     "title": "A network of influence",
+     "assessment": "A reasonable concern in specific cases, not a global plot."
+    },
+    {
+     "title": "A secret world government",
+     "assessment": "Unsupported by evidence."
+    }
+   ],
+   "text": "Freemasons are members of one of the world's oldest fraternal organisations. Lodges meet in many countries, use symbolic rituals based on stonemasonry, and raise money for charity. Because some meetings are private and members use handshakes and symbols, Freemasonry has attracted suspicion for centu"
+  },
+  {
+   "slug": "illuminati-history-and-myths",
+   "title": "The Illuminati: A Short-Lived Society With a Long Shadow",
+   "dek": "The Bavarian Illuminati existed for less than a decade in the 1700s. Their brief history spawned two centuries of claims about a hidden power that historians cannot find.",
+   "category": "secret-societies",
+   "categoryName": "Secret Societies & Hidden History",
+   "secondary": [
+    "historical-documents"
+   ],
+   "country": "Germany",
+   "year": 1776,
+   "era": "1776 to 1780s",
+   "trust": "Historical Record",
+   "tags": [
+    "illuminati",
+    "bavaria",
+    "secret societies",
+    "enlightenment",
+    "conspiracy myths"
+   ],
+   "reading": 4,
+   "url": "/articles/illuminati-history-and-myths/",
+   "image": "/assets/img/illuminati-history-and-myths.svg",
+   "alt": "Illustrated cover art for The Illuminati: A Short-Lived Society With a Long Shadow",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "Bavarian government publications from the 1780s printed seized Illuminati letters and membership material. These documents let historians study the real order's aims, ranks and internal quarrels in detail."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The order was founded in 1776 and suppressed in the mid 1780s, with Weishaupt fleeing Bavaria. No credible record shows it operating as an organisation after that suppression."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Modern claims point to eye symbols, pyramids and celebrity gestures as proof of Illuminati control. These symbols have many older and ordinary uses, and no documents link them to a surviving society."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Writers blamed the Illuminati for the French Revolution soon after it began in 1789, even though the order had been crushed years earlier. This shows how quickly the myth outgrew the facts."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A real but brief Enlightenment society",
+     "assessment": "Supported by the seized documents."
+    },
+    {
+     "title": "A scapegoat for revolution",
+     "assessment": "Well documented in the literature of the time."
+    },
+    {
+     "title": "A surviving world conspiracy",
+     "assessment": "Unsupported by evidence."
+    }
+   ],
+   "text": "The Illuminati of popular imagination are a shadowy group said to control governments, banks and entertainment. The historical Illuminati were something smaller and shorter lived: a secret society founded in Bavaria in 1776 by a law professor named Adam Weishaupt. It promoted Enlightenment ideas, re"
+  },
+  {
+   "slug": "time-slips-reports",
+   "title": "Time Slips: Reports of Stepping Into Another Century",
+   "dek": "Some people report briefly seeing a place as it was in another century, with people in period dress who seem unaware of them. No case has been verified under controlled conditions.",
+   "category": "time-anomalies",
+   "categoryName": "Time Travel & Time Anomalies",
+   "secondary": [
+    "paranormal-ghost-mysteries"
+   ],
+   "country": "United Kingdom",
+   "year": 1901,
+   "era": "1901 to present",
+   "trust": "Unverified Report",
+   "tags": [
+    "time slips",
+    "versailles",
+    "memory",
+    "paranormal reports",
+    "psychology"
+   ],
+   "reading": 4,
+   "url": "/articles/time-slips-reports/",
+   "image": "/assets/img/time-slips-reports.svg",
+   "alt": "Illustrated cover art for Time Slips: Reports of Stepping Into Another Century",
+   "evidence": [
+    {
+     "label": "Unverified Report",
+     "text": "The Moberly and Jourdain account of Versailles in 1901 is detailed and was published in 1911. It rests on their later recollections, written after research into the period they believed they had seen."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Later checking of the Versailles story found a mix: some features matched the 1780s, others were present in 1901, and some claims, such as a particular bridge, did not match records."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Psychologists point to false memory, suggestion and the brain's habit of filling gaps. A tired traveller in an evocative place can misread costumes, signs and people, then remember a coherent scene."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "A small number of reports include details witnesses say they could not have known. Without records made at the time, these details cannot be separated from later learning or coincidence."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Memory and misperception",
+     "assessment": "Best supported by memory research."
+    },
+    {
+     "title": "A replay of the past",
+     "assessment": "Speculative and untested."
+    },
+    {
+     "title": "Actual travel through time",
+     "assessment": "No supporting evidence."
+    }
+   ],
+   "text": "A time slip is a report of briefly experiencing another period: a street appears as it did a century ago, people wear old-fashioned clothes, and then the present returns. The most famous case came from Versailles in 1901, where two British academics said they wandered into the France of Marie Antoin"
+  },
+  {
+   "slug": "mandela-effect",
+   "title": "The Mandela Effect: False Memories Shared by Thousands",
+   "dek": "Large numbers of people confidently remember events and details that never happened. Memory science explains this shared error without parallel universes.",
+   "category": "human-phenomena",
+   "categoryName": "Strange Human Phenomena",
+   "secondary": [
+    "time-anomalies"
+   ],
+   "country": "Global",
+   "year": 2009,
+   "era": "2009 to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "mandela effect",
+    "false memory",
+    "psychology",
+    "memory science",
+    "popular culture"
+   ],
+   "reading": 4,
+   "url": "/articles/mandela-effect/",
+   "image": "/assets/img/mandela-effect.svg",
+   "alt": "Illustrated cover art for The Mandela Effect: False Memories Shared by Thousands",
+   "evidence": [
+    {
+     "label": "Scientific Explanation",
+     "text": "Laboratory studies of false memory show people confidently recall suggested or imagined details. The same processes, applied to shared media, predict that many people will make the same mistakes."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Nelson Mandela was released from prison in 1990, served as president of South Africa, and died in 2013. Records of his life are extensive, so memories of an earlier death are demonstrably false."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Film scripts, product packaging and logos can be checked directly. In famous Mandela Effect examples, the surviving record consistently shows the version people do not remember."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Some online writers claim false memories are traces of parallel universes merging. This idea makes no testable predictions and is not needed to explain errors that memory science already predicts."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Reconstructive memory",
+     "assessment": "Strongly supported by research."
+    },
+    {
+     "title": "Social sharing and suggestion",
+     "assessment": "Well documented online and in experiments."
+    },
+    {
+     "title": "Parallel universes",
+     "assessment": "Unsupported speculation."
+    }
+   ],
+   "text": "Many people remember the South African leader Nelson Mandela dying in prison in the 1980s. In fact he was released in 1990, became president, and died in 2013. When writer Fiona Broome coined the term Mandela Effect in 2009, she found thousands of people shared similar false memories: film lines nev"
+  },
+  {
+   "slug": "enfield-poltergeist",
+   "title": "The Enfield Poltergeist: Recordings, Claims and Doubt",
+   "dek": "A London family reported knocking, moving furniture and a strange voice in the late 1970s. Investigators recorded dramatic claims, but trickery was also caught on the record.",
+   "category": "paranormal-ghost-mysteries",
+   "categoryName": "Paranormal & Ghost Mysteries",
+   "secondary": [
+    "modern-unexplained-events"
+   ],
+   "country": "United Kingdom",
+   "year": 1977,
+   "era": "1977 to 1979",
+   "trust": "Unverified Report",
+   "tags": [
+    "enfield poltergeist",
+    "hauntings",
+    "london",
+    "paranormal claims",
+    "1970s"
+   ],
+   "reading": 4,
+   "url": "/articles/enfield-poltergeist/",
+   "image": "/assets/img/enfield-poltergeist.svg",
+   "alt": "Illustrated cover art for The Enfield Poltergeist: Recordings, Claims and Doubt",
+   "evidence": [
+    {
+     "label": "Unverified Report",
+     "text": "Family members, neighbours and investigators reported knocking, thrown objects and moving furniture over many months. These reports were not made under controlled conditions and often relied on interested witnesses."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Audio recordings exist of knocking sounds and of a deep voice produced during sessions with Janet. The recordings prove sounds occurred; they do not by themselves prove a paranormal source."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Janet was caught faking some phenomena, and she later admitted to trickery on some occasions. This undermines trust in incidents that only the children could have produced unobserved."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Some witnesses, including a police officer, reported events they could not explain. Without controlled observation, these remain anecdotes that cannot settle whether anything paranormal occurred."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Trickery and suggestion",
+     "assessment": "Best supported for many incidents."
+    },
+    {
+     "title": "A genuine poltergeist",
+     "assessment": "Unproven."
+    },
+    {
+     "title": "Stress and social dynamics",
+     "assessment": "Plausible contributing explanation."
+    }
+   ],
+   "text": "In 1977 a family in Enfield, north London, reported terrifying disturbances: knocking on walls, furniture moving, toys thrown and a gruff voice apparently coming from a young girl. The case drew newspaper reporters, police visits and paranormal investigators, and it remains Britain's most famous pol"
+  },
+  {
+   "slug": "haunted-places-evidence",
+   "title": "Haunted Places: How Investigators Test Ghost Claims",
+   "dek": "Reports of haunted houses are common, but careful testing usually finds ordinary causes such as infrasound, carbon monoxide, drafts and suggestion. Honest methods matter more than gadgets.",
+   "category": "paranormal-ghost-mysteries",
+   "categoryName": "Paranormal & Ghost Mysteries",
+   "secondary": [
+    "strange-places"
+   ],
+   "country": "Global",
+   "year": 1882,
+   "era": "19th century to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "haunted places",
+    "ghost claims",
+    "infrasound",
+    "carbon monoxide",
+    "investigation methods"
+   ],
+   "reading": 4,
+   "url": "/articles/haunted-places-evidence/",
+   "image": "/assets/img/haunted-places-evidence.svg",
+   "alt": "Illustrated cover art for Haunted Places: How Investigators Test Ghost Claims",
+   "evidence": [
+    {
+     "label": "Scientific Explanation",
+     "text": "Infrasound from fans, traffic or wind can cause feelings of dread and, at certain frequencies, visual effects. Studies of supposedly haunted rooms have found such sound present during reported experiences."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Carbon monoxide poisoning can cause confusion, dread and hallucinations. Checking for it is a safety duty in any haunt investigation, and faulty appliances have explained some classic apparition reports."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Sleep paralysis, in which a waking person cannot move and may sense a presence, is a recognised sleep disorder. It accounts for many bedroom apparition and hag-riding reports across cultures."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Ghost-hunting television relies on edited footage, ambiguous recordings and instruments with no proven link to spirits. Such programmes entertain, but they do not constitute controlled evidence for hauntings."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Environmental causes",
+     "assessment": "Supported in many investigated cases."
+    },
+    {
+     "title": "Psychological causes",
+     "assessment": "Strongly supported by experiments."
+    },
+    {
+     "title": "Spirits of the dead",
+     "assessment": "Unproven."
+    }
+   ],
+   "text": "Almost every old town has a haunted house, and television ghost hunts have made night-vision cameras and electronic meters familiar. Behind the entertainment sits a serious question: how would we test a ghost claim fairly? Researchers who study haunt reports, including psychologists and building sci"
+  },
+  {
+   "slug": "winchester-mystery-house",
+   "title": "Winchester Mystery House: Stairs to Nowhere in California",
+   "dek": "Sarah Winchester built a sprawling California mansion with stairs to ceilings and doors to drops. Legend says she feared ghosts; the record shows an eccentric, wealthy widow who loved building.",
+   "category": "strange-places",
+   "categoryName": "Strange Places Around the World",
+   "secondary": [
+    "mysterious-structures"
+   ],
+   "country": "United States",
+   "year": 1884,
+   "era": "1884 to 1922",
+   "trust": "Historical Record",
+   "tags": [
+    "winchester mystery house",
+    "sarah winchester",
+    "california",
+    "strange houses",
+    "legend versus record"
+   ],
+   "reading": 4,
+   "url": "/articles/winchester-mystery-house/",
+   "image": "/assets/img/winchester-mystery-house.svg",
+   "alt": "Illustrated cover art for Winchester Mystery House: Stairs to Nowhere in California",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "Property records, company shares and building work document Sarah Winchester's wealth and decades of construction in San Jose from 1884 until her death in 1922. The house's growth is a matter of record."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The 1906 earthquake damaged the house and its upper floors were not fully rebuilt. Some odd stairs and sealed areas follow from damage and alteration rather than deliberate traps for spirits."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "The claim that a medium told Sarah Winchester to build forever or die comes from later storytelling. No contemporary document records such a warning, and she left few personal writings."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Historians note her interest in spiritualism, common among bereaved Victorians, and her hands-on design choices. Interest in the afterlife is documented; a building programme driven by terror is not."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Grief, wealth and a love of building",
+     "assessment": "Well supported by the building itself."
+    },
+    {
+     "title": "Earthquake damage and practical design",
+     "assessment": "Explains several specific features."
+    },
+    {
+     "title": "Building to escape ghosts",
+     "assessment": "Popular but unproven."
+    }
+   ],
+   "text": "In San Jose, California, stands a mansion with staircases that end at ceilings, doors that open onto drops, and windows set into floors. The Winchester Mystery House grew for nearly four decades under Sarah Winchester, widow of the rifle manufacturer William Wirt Winchester. Tour guides have long to"
+  },
+  {
+   "slug": "coral-castle",
+   "title": "Coral Castle: One Man, Heavy Stones and Tall Tales",
+   "dek": "Edward Leedskalnin built a Florida stone complex alone, moving blocks weighing many tons. His methods were secretive but consistent with levers, pulleys and patience, not levitation.",
+   "category": "strange-places",
+   "categoryName": "Strange Places Around the World",
+   "secondary": [
+    "ancient-technology"
+   ],
+   "country": "United States",
+   "year": 1923,
+   "era": "1923 to 1951",
+   "trust": "Popular Theory",
+   "tags": [
+    "coral castle",
+    "edward leedskalnin",
+    "florida",
+    "stone building",
+    "levitation claims"
+   ],
+   "reading": 4,
+   "url": "/articles/coral-castle/",
+   "image": "/assets/img/coral-castle.svg",
+   "alt": "Illustrated cover art for Coral Castle: One Man, Heavy Stones and Tall Tales",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Photographs from Leedskalnin's lifetime show tripods, pulleys, chains and winches at the site. These are ordinary stone-moving tools, capable in skilled hands of lifting very heavy blocks slowly."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Leedskalnin built first in Florida City from 1923 and later moved the complex to Homestead. He charged admission, sold pamphlets and cultivated mystery as part of the attraction."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The nine-ton revolving door was balanced on a bearing so precisely that it turned easily for decades. Engineers attribute this to careful machining and fitting, not to unknown forces."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Claims that he levitated stones using magnetic secrets or pyramid knowledge come from his own teasing remarks and later writers. No witness or record documents levitation taking place."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Skill, leverage and patience",
+     "assessment": "Best supported by evidence."
+    },
+    {
+     "title": "Deliberate showmanship",
+     "assessment": "Consistent with his own behaviour."
+    },
+    {
+     "title": "Levitation or lost technology",
+     "assessment": "Unsupported."
+    }
+   ],
+   "text": "In Homestead, Florida, a small man built a castle from coral rock blocks, some weighing many tons, working alone and mostly at night. Edward Leedskalnin, a Latvian immigrant, spent decades carving gates, tables, a telescope and a nine-ton revolving door that a child could push. He claimed to know th"
+  },
+  {
+   "slug": "giant-squid",
+   "title": "The Giant Squid: From Sea Monster Legend to Filmed Animal",
+   "dek": "Sailors told of a sea monster with huge tentacles for centuries. Science confirmed the giant squid from carcasses, then photographed and filmed it alive in the deep ocean.",
+   "category": "mysterious-creatures",
+   "categoryName": "Mysterious Creatures",
+   "secondary": [
+    "ocean-mysteries"
+   ],
+   "country": "Pacific Ocean",
+   "year": 2004,
+   "era": "Ancient reports to 2012",
+   "trust": "Documented Fact",
+   "tags": [
+    "giant squid",
+    "kraken",
+    "deep sea",
+    "ocean mysteries",
+    "sea monsters"
+   ],
+   "reading": 4,
+   "url": "/articles/giant-squid/",
+   "image": "/assets/img/giant-squid.svg",
+   "alt": "Illustrated cover art for The Giant Squid: From Sea Monster Legend to Filmed Animal",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Stranded carcasses and specimens caught in nets have been measured and dissected since the nineteenth century. They established the giant squid's anatomy, including its huge eyes and toothed suckers."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "In 2004 researchers photographed a living giant squid in deep water off Japan, and in 2012 one was filmed from a submersible. These records ended centuries of reliance on dead specimens."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Sailor tales of the kraken match some features of giant squid, such as huge tentacles and eyes. Exaggeration turned a deep-sea animal into a ship-sinking monster in retelling."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Much of the giant squid's life remains unknown, including exact population size, mating behaviour and how often it encounters sperm whales. Deep-sea observation is difficult and encounters are brief."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A real deep-sea predator",
+     "assessment": "Established by specimens and footage."
+    },
+    {
+     "title": "The kraken legend",
+     "assessment": "Plausible origin for the myth."
+    },
+    {
+     "title": "Even larger monsters",
+     "assessment": "Unsupported beyond measured records."
+    }
+   ],
+   "text": "For centuries sailors described a monster that could drag ships down: the kraken, with tentacles longer than masts. Behind the legend lay a real animal. The giant squid, Architeuthis dux, lives in deep ocean water, has eyes the size of dinner plates, and can reach lengths of around thirteen metres i"
+  },
+  {
+   "slug": "coelacanth-rediscovery",
+   "title": "The Coelacanth: The Fish That Came Back From Extinction",
+   "dek": "Coelacanths were known only as fossils and thought extinct for tens of millions of years. In 1938 a living one was caught off South Africa, rewriting the story.",
+   "category": "mysterious-creatures",
+   "categoryName": "Mysterious Creatures",
+   "secondary": [
+    "ocean-mysteries"
+   ],
+   "country": "South Africa",
+   "year": 1938,
+   "era": "1938 to present",
+   "trust": "Documented Fact",
+   "tags": [
+    "coelacanth",
+    "rediscovery",
+    "living fossil",
+    "deep sea",
+    "south africa"
+   ],
+   "reading": 4,
+   "url": "/articles/coelacanth-rediscovery/",
+   "image": "/assets/img/coelacanth-rediscovery.svg",
+   "alt": "Illustrated cover art for The Coelacanth: The Fish That Came Back From Extinction",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The 1938 specimen caught off South Africa was identified by J. L. B. Smith as a living coelacanth. The preserved fish and later specimens are held in museums and studied worldwide."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "A second living species, Latimeria menadoensis, was identified near Indonesia in the late 1990s. This showed coelacanths survived in more than one deep-water refuge."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Fossil coelacanths vanish from the record about sixty-six million years ago. Their absence led scientists to declare them extinct, a conclusion the living fish overturned."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Exact population sizes and the full range of coelacanths remain uncertain because they live deep and are rarely seen. Conservation assessments rely on limited sightings and catches."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Survival in deep refuges",
+     "assessment": "Established by specimens and observation."
+    },
+    {
+     "title": "A living fossil unchanged",
+     "assessment": "A misleading nickname, corrected by research."
+    },
+    {
+     "title": "Other extinct giants survive",
+     "assessment": "Does not follow from the evidence."
+    }
+   ],
+   "text": "In December 1938, a fishing trawler off the east coast of South Africa hauled up a strange blue fish with fleshy, limb-like fins. Marjorie Courtenay-Latimer, curator of a small museum in East London, recognised it might be important and preserved what she could. Ichthyologist J. L. B. Smith identifi"
+  },
+  {
+   "slug": "fairy-circles-namibia",
+   "title": "Fairy Circles of Namibia: Patterns in the Desert Grass",
+   "dek": "Bare circular patches pattern the Namib Desert grasslands in strikingly regular arrays. Research points to termites and plant self-organisation, with the debate still active.",
+   "category": "nature-mysteries",
+   "categoryName": "Mysterious Events in Nature",
+   "secondary": [
+    "scientific-phenomena"
+   ],
+   "country": "Namibia",
+   "year": 2013,
+   "era": "20th century to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "fairy circles",
+    "namibia",
+    "desert patterns",
+    "termites",
+    "plant ecology"
+   ],
+   "reading": 4,
+   "url": "/articles/fairy-circles-namibia/",
+   "image": "/assets/img/fairy-circles-namibia.svg",
+   "alt": "Illustrated cover art for Fairy Circles of Namibia: Patterns in the Desert Grass",
+   "evidence": [
+    {
+     "label": "Scientific Explanation",
+     "text": "Excavations in Namibian circles frequently find sand termites, and moisture measurements show bare centres store water. This supports a role for termites in creating or maintaining many circles."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Mathematical models of plants competing for water produce regular bare patches matching fairy circle spacing. Similar patterns in Australia, without the same termites, support plant self-organisation."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Satellite imagery maps fairy circles across large areas of Namibia and revealed comparable patterns in Western Australia. The regularity of spacing is measurable, not just an impression from the ground."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Researchers still debate which mechanism starts a circle and which maintains it, and why patterns differ between regions. Long-term experiments that exclude termites or plants are difficult in remote desert."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Termites as ecosystem engineers",
+     "assessment": "Supported for many Namibian circles."
+    },
+    {
+     "title": "Plant self-organisation",
+     "assessment": "Supported by models and Australian evidence."
+    },
+    {
+     "title": "Both mechanisms together",
+     "assessment": "Increasingly favoured synthesis."
+    }
+   ],
+   "text": "Across the dry grasslands of Namibia, bare circles of sand appear in the grass, each ringed by taller plants, spaced with uncanny regularity as far as the eye can see. Local folklore called them fairy circles, and for decades scientists argued over their cause. Were they made by termites, by plants "
+  },
+  {
+   "slug": "great-pyramid-construction",
+   "title": "The Great Pyramid: How Egyptians Raised a Mountain of Stone",
+   "dek": "The Great Pyramid was built by organised Egyptian labour with ramps, levers, boats and careful surveying. The exact ramp design is still debated, but the builders were human and highly skilled.",
+   "category": "mysterious-structures",
+   "categoryName": "Mysterious Buildings & Structures",
+   "secondary": [
+    "ancient-technology",
+    "archaeological-mysteries"
+   ],
+   "country": "Egypt",
+   "year": -2560,
+   "era": "About 2560 BCE",
+   "trust": "Historical Record",
+   "tags": [
+    "pyramid",
+    "egypt",
+    "engineering",
+    "giza",
+    "archaeology"
+   ],
+   "reading": 3,
+   "url": "/articles/great-pyramid-construction/",
+   "image": "/assets/img/great-pyramid-construction.svg",
+   "alt": "Illustrated cover art for The Great Pyramid: How Egyptians Raised a Mountain of Stone",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Quarries, ramps, workers' settlements and boat pits around Giza show the logistics of a state building project."
+    },
+    {
+     "label": "Historical Record",
+     "text": "A papyrus diary of an official named Merer describes transporting limestone to Khufu's pyramid by boat."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Experiments with sledges on wet sand show that hauling heavy blocks was practical with enough workers."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "The precise ramp system used for the highest courses is not preserved, so several designs remain under debate."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "External straight ramp",
+     "assessment": "Likely part of the method, probably not the whole method."
+    },
+    {
+     "title": "Internal ramp",
+     "assessment": "Plausible hypothesis, not proven."
+    },
+    {
+     "title": "Levers and counterweights",
+     "assessment": "Probably used alongside ramps."
+    }
+   ],
+   "text": "The Great Pyramid of Giza has stood for about 4,500 years, and its scale still invites a simple question: how did people without cranes, steel or wheels move millions of stone blocks into a near perfect pyramid? Archaeology gives a grounded answer. Egyptian workers quarried stone, floated fine limes"
+  },
+  {
+   "slug": "baalbek-stones",
+   "title": "Baalbek: The Largest Stones Ever Moved by Human Hands",
+   "dek": "At Baalbek in Lebanon, Roman builders placed foundation stones weighing hundreds of tonnes. The quarry, the road and the unfinished blocks still show how the work was done.",
+   "category": "mysterious-structures",
+   "categoryName": "Mysterious Buildings & Structures",
+   "secondary": [
+    "archaeological-mysteries",
+    "ancient-technology"
+   ],
+   "country": "Lebanon",
+   "year": 60,
+   "era": "Roman era, 1st century BCE to 3rd century CE",
+   "trust": "Historical Record",
+   "tags": [
+    "baalbek",
+    "roman",
+    "megalith",
+    "lebanon",
+    "engineering"
+   ],
+   "reading": 3,
+   "url": "/articles/baalbek-stones/",
+   "image": "/assets/img/baalbek-stones.svg",
+   "alt": "Illustrated cover art for Baalbek: The Largest Stones Ever Moved by Human Hands",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Unfinished megaliths remain in the Baalbek quarry, showing cutting trenches and the intended separation from bedrock."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Roman engineering writers describe cranes, pulleys, rollers and capstans capable of moving very heavy loads."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Studies of the route and stone weights show the move was feasible with rollers, levers and hundreds of workers."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "The exact rigging arrangement for the final placement of the Trilithon stones is not recorded."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Rollers and capstans",
+     "assessment": "Best supported explanation."
+    },
+    {
+     "title": "Cranes for placement",
+     "assessment": "Likely for upper courses, not the Trilithon."
+    },
+    {
+     "title": "Lost technology claims",
+     "assessment": "Not supported by site evidence."
+    }
+   ],
+   "text": "The temple platform at Baalbek rests on stones so large that visitors often assume modern machines, or something stranger, must have moved them. The largest placed blocks, part of the Trilithon wall, weigh roughly 800 tonnes each. Yet the site also preserves the evidence of ordinary, if extraordinar"
+  },
+  {
+   "slug": "roman-concrete",
+   "title": "Roman Concrete: The Building Material That Heals Itself",
+   "dek": "Roman harbour concrete survived two thousand years in seawater. Modern laboratory work shows its lime clasts can seal cracks, a trick engineers are now learning from.",
+   "category": "ancient-technology",
+   "categoryName": "Ancient Technology Mysteries",
+   "secondary": [
+    "scientific-phenomena",
+    "historical-documents"
+   ],
+   "country": "Italy",
+   "year": -100,
+   "era": "Roman Republic and Empire",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "roman",
+    "concrete",
+    "materials",
+    "engineering",
+    "italy"
+   ],
+   "reading": 3,
+   "url": "/articles/roman-concrete/",
+   "image": "/assets/img/roman-concrete.svg",
+   "alt": "Illustrated cover art for Roman Concrete: The Building Material That Heals Itself",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Ancient harbour structures in Italy still survive in seawater after about two thousand years."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Laboratory analysis shows lime clasts can seal cracks through calcite formation when water enters."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Vitruvius and Pliny describe lime, pozzolana and building practice in Roman construction."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Exact recipes varied, and not every Roman structure used the same mix or quality control."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Pozzolanic reaction",
+     "assessment": "Well established."
+    },
+    {
+     "title": "Self healing lime clasts",
+     "assessment": "Demonstrated in laboratory studies."
+    },
+    {
+     "title": "Seawater strengthening",
+     "assessment": "Supported for harbour concrete."
+    }
+   ],
+   "text": "Roman concrete piers still stand in the Mediterranean after two millennia of waves, while some modern concrete crumbles in decades. For years the recipe was treated as a lost secret. Materials science now gives a clearer picture: volcanic ash, lime and seawater reacted to form durable minerals, and "
+  },
+  {
+   "slug": "baghdad-battery",
+   "title": "The Baghdad Battery: Ancient Jar, Battery or Storage Vessel?",
+   "dek": "A clay jar with a copper cylinder and iron rod is often called an ancient battery. It can produce a small voltage in replicas, but its original purpose is unproven.",
+   "category": "ancient-technology",
+   "categoryName": "Ancient Technology Mysteries",
+   "secondary": [
+    "archaeological-mysteries"
+   ],
+   "country": "Iraq",
+   "year": 250,
+   "era": "Parthian or Sasanian era, date debated",
+   "trust": "Popular Theory",
+   "tags": [
+    "baghdad",
+    "battery",
+    "iraq",
+    "artefact",
+    "electrochemistry"
+   ],
+   "reading": 3,
+   "url": "/articles/baghdad-battery/",
+   "image": "/assets/img/baghdad-battery.svg",
+   "alt": "Illustrated cover art for The Baghdad Battery: Ancient Jar, Battery or Storage Vessel?",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The objects exist: clay jars with copper cylinders, iron rods and bitumen seals from Iraq."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Replica cells with acidic liquid produce a small voltage, as basic electrochemistry predicts."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Claims of ancient electroplating or lighting rely on the battery nickname rather than finds of connected devices."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "The original contents and purpose of the jars remain uncertain."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Storage vessel",
+     "assessment": "Plausible and archaeologically ordinary."
+    },
+    {
+     "title": "Galvanic cell",
+     "assessment": "Possible, but unproven."
+    },
+    {
+     "title": "Electroplating workshop",
+     "assessment": "Not supported."
+    }
+   ],
+   "text": "In a museum store in Baghdad, a small clay jar containing a copper cylinder and an iron rod became famous as the Baghdad Battery. The nickname suggests ancient electricians, but the evidence is thinner than the legend. Replicas can generate a weak current with an acidic liquid, yet no wires, lamps o"
+  },
+  {
+   "slug": "drone-sightings-airspace",
+   "title": "Drone Sightings and Airspace Reports: What Investigators Can Verify",
+   "dek": "Waves of reported drones over cities show how hard night sky identification can be. Most reports resolve to aircraft, lawful drones or lights, while a small residue stays unidentified.",
+   "category": "modern-unexplained-events",
+   "categoryName": "Modern-Day Unexplained Events",
+   "secondary": [
+    "ufo-alien-mysteries",
+    "scientific-phenomena"
+   ],
+   "country": "United States",
+   "year": 2024,
+   "era": "2024 to today",
+   "trust": "Documented Fact",
+   "tags": [
+    "drones",
+    "airspace",
+    "sightings",
+    "aviation",
+    "identification"
+   ],
+   "reading": 3,
+   "url": "/articles/drone-sightings-airspace/",
+   "image": "/assets/img/drone-sightings-airspace.svg",
+   "alt": "Illustrated cover art for Drone Sightings and Airspace Reports: What Investigators Can Verify",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Federal agencies stated most late 2024 New Jersey reports matched lawful aircraft, drones or misidentifications."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Night vision limits make size, distance and speed of lights in the sky easy to misjudge."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Many viral clips lack time, location or direction data needed to check them against flight records."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "A small number of reports in any wave cannot be matched, usually because data are too poor, not because they are proven exotic."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Ordinary air traffic",
+     "assessment": "Best supported for the majority of reports."
+    },
+    {
+     "title": "Copycat reporting",
+     "assessment": "Well documented in sighting waves."
+    },
+    {
+     "title": "Unauthorised drones",
+     "assessment": "Real, but separate from exotic claims."
+    }
+   ],
+   "text": "When residents report swarms of drones over a city, officials face a difficult mix: real drones exist, aircraft lights confuse even careful observers, and social media amplifies every blinking light. Recent sighting waves in the United States, including reports around New Jersey in late 2024, ended "
+  },
+  {
+   "slug": "unexplained-aerial-phenomena-reports",
+   "title": "UAP Reports: What Governments Have Actually Released",
+   "dek": "Official UAP reports confirm that pilots see things they cannot identify. They also state, clearly, that no verified evidence of extraterrestrial technology has been found.",
+   "category": "modern-unexplained-events",
+   "categoryName": "Modern-Day Unexplained Events",
+   "secondary": [
+    "ufo-alien-mysteries"
+   ],
+   "country": "United States",
+   "year": 2021,
+   "era": "2017 to today",
+   "trust": "Documented Fact",
+   "tags": [
+    "uap",
+    "ufo",
+    "pilots",
+    "sensors",
+    "government"
+   ],
+   "reading": 3,
+   "url": "/articles/unexplained-aerial-phenomena-reports/",
+   "image": "/assets/img/unexplained-aerial-phenomena-reports.svg",
+   "alt": "Illustrated cover art for UAP Reports: What Governments Have Actually Released",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The 2021 intelligence assessment reviewed 144 reports and explained one with high confidence, citing limited data."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "AARO's 2024 historical review reported no evidence of extraterrestrial technology in official records."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Sensor artefacts, parallax and infrared glare can make ordinary objects look extraordinary on video."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Some reports remain unidentified because the data are insufficient, which is not the same as proof of the exotic."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Ordinary objects, poor data",
+     "assessment": "Best supported overall."
+    },
+    {
+     "title": "Foreign surveillance",
+     "assessment": "Plausible for specific cases."
+    },
+    {
+     "title": "Extraterrestrial technology",
+     "assessment": "Unverified."
+    }
+   ],
+   "text": "Since 2017, videos and reports released by the United States government have moved unidentified aerial phenomena, or UAP, from late night television into congressional hearings. The documented facts are narrower than the headlines. Pilots and sensors record objects that analysts cannot always identi"
+  },
+  {
+   "slug": "calendar-reform-lost-days",
+   "title": "The Ten Days That Vanished: Calendar Reform and Lost Time",
+   "dek": "In October 1582, ten calendar days were skipped to fix the drift of the Julian calendar. Nobody lost ten days of life, but the change still fuels time anomaly legends.",
+   "category": "time-anomalies",
+   "categoryName": "Time Travel & Time Anomalies",
+   "secondary": [
+    "historical-documents",
+    "historical-mysteries"
+   ],
+   "country": "Italy",
+   "year": 1582,
+   "era": "1582",
+   "trust": "Documented Fact",
+   "tags": [
+    "calendar",
+    "time",
+    "gregorian",
+    "history",
+    "dates"
+   ],
+   "reading": 3,
+   "url": "/articles/calendar-reform-lost-days/",
+   "image": "/assets/img/calendar-reform-lost-days.svg",
+   "alt": "Illustrated cover art for The Ten Days That Vanished: Calendar Reform and Lost Time",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The papal bull Inter gravissimas ordered the October 1582 correction in adopting states."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "The Gregorian leap year rule tracks the solar year more accurately than the Julian rule."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Britain's 1752 switch skipped eleven days and changed the start of the legal year."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Claims that the skip hides invented centuries have no documentary support."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Seasonal drift correction",
+     "assessment": "Documented purpose of the reform."
+    },
+    {
+     "title": "Religious calculation",
+     "assessment": "Well documented."
+    },
+    {
+     "title": "Hidden history claims",
+     "assessment": "Not supported."
+    }
+   ],
+   "text": "People sometimes say that ten days were stolen from history in 1582, and the claim sounds like a time anomaly. The record is more ordinary and more interesting. The Julian calendar had drifted about ten days from the seasons, so Pope Gregory XIII ordered a correction: Thursday 4 October 1582 was fol"
+  }
+ ]
+}

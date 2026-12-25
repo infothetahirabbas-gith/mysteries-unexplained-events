@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editorial Studio | Mysteries and Unexplained Events</title>
+<meta name="description" content="Local editorial studio for Mysteries and Unexplained Events. Draft, preview, import and export investigations on this device.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="/"><img src="/assets/img/logo.svg" alt="" width="42" height="42"><span>Editorial Studio<small>Local only, no server account</small></span></a>
+<nav class="main" aria-label="Studio">
+<a href="/">View site</a><a href="/articles/">Investigations</a><a href="/discover/">Discover</a>
+</nav>
+<button class="icon-btn" type="button" data-theme-toggle aria-label="Switch reading mode">&#9684;</button>
+</div></header>
+<main id="main"><div class="wrap page-head">
+<div class="kicker">Content management, phase 1</div>
+<h1>Editorial Studio</h1>
+<p class="lede">A real working studio in your browser: dashboard counts come from the actual published library, and drafts you create, edit, preview, import and export are stored locally on this device.</p>
+<div class="notice"><strong>Honest status:</strong> this studio is local-only. There is no server login, database or public publishing yet. Publishing here means publish to local preview. Server CMS, PostgreSQL and authenticated admin activate when real credentials are supplied, as documented in <code>docs/SETUP.md</code> and <code>.env.example</code> in the repository. No analytics or subscriber numbers are invented: local counts below are this device only.</div>
+
+<div class="admin-grid" data-admin-stats>
+<div class="stat"><b data-stat-published>0</b><span>Published investigations</span></div>
+<div class="stat"><b data-stat-categories>0</b><span>Category hubs</span></div>
+<div class="stat"><b data-stat-local>0</b><span>Local drafts and edits</span></div>
+<div class="stat"><b data-stat-newsletter>0</b><span>Local newsletter saves, this device</span></div>
+</div>
+
+<section style="padding:26px 0">
+<div class="sec-head"><div><div class="kicker">Library</div><h2>Articles</h2></div>
+<p><button class="btn small" type="button" data-new-article>New article</button>
+<button class="btn small ghost" type="button" data-export>Export local JSON</button>
+<label class="btn small ghost" for="import-file" style="cursor:pointer">Import JSON</label>
+<input id="import-file" type="file" accept="application/json" data-import class="sr-only"></p></div>
+<p class="meta" data-admin-msg role="status" aria-live="polite"></p>
+<div style="overflow:auto"><table class="admin-table">
+<thead><tr><th>Title</th><th>Category</th><th>Status</th><th>Trust label</th><th>Actions</th></tr></thead>
+<tbody data-admin-table></tbody></table></div>
+</section>
+
+<section style="padding:26px 0" id="editor">
+<div class="kicker">Create and edit</div><h2>Article Editor</h2>
+<form class="admin-form" data-admin-form>
+<div><label for="f-title">Title</label><input id="f-title" name="title" required></div>
+<div><label for="f-slug">Slug (stable URL)</label><input id="f-slug" name="slug" required pattern="[a-z0-9-]+"></div>
+<div><label for="f-category">Primary category</label><select id="f-category" name="category" data-category-select></select></div>
+<div><label for="f-trust">Trust label</label><select id="f-trust" name="trust_label">
+<option>Documented Fact</option><option>Historical Record</option><option>Scientific Explanation</option>
+<option>Unverified Report</option><option>Popular Theory</option><option>Still Unexplained</option></select></div>
+<div><label for="f-country">Country or ocean</label><input id="f-country" name="country"></div>
+<div><label for="f-era">Era label</label><input id="f-era" name="era_label" placeholder="e.g. 1587 to 1590"></div>
+<div><label for="f-year">Event year (negative for BCE)</label><input id="f-year" name="year" type="number" value="2026"></div>
+<div><label for="f-status">Status</label><select id="f-status" name="status">
+<option value="draft">Draft</option><option value="in-review">In review</option>
+<option value="published-local">Published to local preview</option></select></div>
+<div class="full"><label for="f-dek">Summary (dek)</label><textarea id="f-dek" name="dek" rows="2"></textarea></div>
+<div class="full"><label for="f-intro">Introduction</label><textarea id="f-intro" name="intro" rows="4"></textarea></div>
+<div class="full"><label for="f-background">Background</label><textarea id="f-background" name="background" rows="4"></textarea></div>
+<div class="full"><label for="f-happened">What happened</label><textarea id="f-happened" name="what_happened" rows="5"></textarea></div>
+<div class="full"><label for="f-remains">What remains unexplained</label><textarea id="f-remains" name="remains" rows="3"></textarea></div>
+<div class="full"><label for="f-conclusion">Conclusion</label><textarea id="f-conclusion" name="conclusion" rows="3"></textarea></div>
+<div><label for="f-tags">Tags, comma separated</label><input id="f-tags" name="tags"></div>
+<div><label for="f-refs">References, one per line</label><textarea id="f-refs" name="references" rows="3"></textarea></div>
+<div><label for="f-seo-title">SEO title</label><input id="f-seo-title" name="seo_title" maxlength="90">
+<p class="meta"><span data-seo-title-count>0</span> characters, aim under 60</p></div>
+<div><label for="f-seo-desc">Meta description</label><textarea id="f-seo-desc" name="seo_description" rows="3" maxlength="320"></textarea>
+<p class="meta"><span data-seo-desc-count>0</span> characters, aim 140 to 160</p></div>
+<div class="full"><label><input type="checkbox" name="featured" style="width:auto"> Featured investigation</label></div>
+<div class="full"><h3>Search result preview</h3>
+<div class="serp"><div class="u" data-serp-url>mysteries-unexplained-events.vercel.app/articles/your-slug/</div>
+<div class="t" data-serp-title>Your SEO title</div><div class="d" data-serp-desc>Your meta description will appear here.</div></div></div>
+<div class="full" style="display:flex;gap:12px;flex-wrap:wrap">
+<button class="btn" type="submit">Save locally</button>
+<button class="btn ghost" type="button" data-preview>Preview</button>
+<button class="btn ghost" type="button" data-clear>Clear form</button>
+</div>
+</form>
+<div class="tool-panel" data-preview-panel hidden style="margin-top:26px">
+<div class="kicker">Local preview</div><div data-preview-body></div>
+</div>
+</section>
+
+<section style="padding:26px 0">
+<div class="kicker">Site settings, this device</div><h2>Settings</h2>
+<div class="tool-panel">
+<label style="display:flex;gap:12px;align-items:center;font-weight:700">
+<input type="checkbox" data-ads-toggle style="width:20px;height:20px"> Show reserved advertisement spaces on public pages</label>
+<p class="meta" style="margin-top:10px">Stored locally and applied on this device. Spaces are labelled and currently show no advertisements. A real ad account is connected only with owner supplied IDs.</p>
+</div>
+</section>
+</div></main>
+<footer class="site"><div class="wrap foot-bottom">
+<span>&copy; 2026 Mysteries &amp; Unexplained Events, Editorial Studio (local only).</span>
+<span><a href="/">Home</a> &middot; <a href="/privacy-policy/">Privacy</a> &middot; <a href="/editorial-policy/">Editorial policy</a></span>
+</div></footer>
+<script src="/assets/app.js" defer></script>
+<script src="/assets/admin.js" defer></script>
+</body>
+</html>

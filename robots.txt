@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://mysteries-unexplained-events.vercel.app/sitemap.xml
