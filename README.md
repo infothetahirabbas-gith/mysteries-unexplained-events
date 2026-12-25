@@ -5,6 +5,14 @@ paranormal claims, UFO reports, ancient technology, ocean mysteries, codes,
 creatures and unexplained science. Every investigation separates documented
 fact from popular theory with visible trust labels.
 
+## Live
+
+- Website: https://mysteries-unexplained-events.vercel.app/
+- GitHub: https://github.com/infothetahirabbas-gith/mysteries-unexplained-events
+- Hosting: Vercel project `mysteries-unexplained-events`, git-linked to the
+  GitHub repository, production branch `main`. Every push to `main`
+  deploys automatically.
+
 ## Phase 1 (live)
 
 Static publication, no build step required to serve:

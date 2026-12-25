@@ -100,6 +100,14 @@ Phase 1: premium static publication. Server CMS phase pending real credentials.
 
 ## Deployment
 
-Production URL, GitHub repository and commit are recorded in the delivery
-report after plain-URL verification. Canonicals and sitemap are generated
-for the real production domain.
+- GitHub: https://github.com/infothetahirabbas-gith/mysteries-unexplained-events
+  (public, branch `main`, 191 files published 26 December 2026).
+- Production: https://mysteries-unexplained-events.vercel.app/
+  (Vercel project `mysteries-unexplained-events`, git-linked, production
+  branch `main`, deployment READY, public with no login wall).
+- Canonicals, Open Graph URLs, sitemap (89 URLs) and robots all use the
+  real production domain above.
+- Plain-URL verification 26 December 2026: homepage HTTP 200 with hero
+  headline present, 84 homepage images, em dash count 0; article page,
+  category hub, sitemap.xml, robots.txt, search, discover and admin all
+  HTTP 200 on the plain production URL.
