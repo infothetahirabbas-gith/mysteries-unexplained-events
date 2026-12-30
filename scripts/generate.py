@@ -3,7 +3,7 @@
 Reads data-src/pack*.json, writes the full site into the project root.
 SITE_BASE env sets canonical domain (updated after first Vercel deploy if needed).
 """
-import json, os, html, hashlib, math, shutil, glob
+import json, os, html, hashlib, math, shutil, glob, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -38,6 +38,8 @@ CATEGORIES = [
 CAT = {c[0]: {"slug":c[0],"name":c[1],"desc":c[2],"motif":c[3],"subtopics":c[4]} for c in CATEGORIES}
 
 def esc(s): return html.escape(str(s), quote=True)
+def heading_id(text):
+    return re.sub(r"[^a-z0-9]+","-",str(text).lower()).strip("-") or "section"
 def words(a):
     txt = " ".join([a.get(k,"") for k in ("intro","background","what_happened","remains","conclusion")])
     txt += " " + " ".join(e["text"] for e in a["evidence"]) + " " + " ".join(e["text"] for e in a["explanations"])
@@ -115,13 +117,13 @@ def hero_svg():
 def mega_menu(counts):
     items=""
     for slug,name,desc,motif,subs in CATEGORIES:
-        items+=f'<a href="/mysteries/{slug}/"><img src="/assets/img/category-{slug}.svg" alt="" width="104" height="80" loading="lazy"><span><b>{esc(name)}</b><span>{esc(desc)} ({counts[slug]} investigations)</span></span></a>'
+        items+=f'<a href="/mysteries/{slug}/"><img src="/assets/img/category-{slug}.svg" alt="Illustrated cover art for {esc(name)}" width="104" height="80" loading="lazy"><span><b>{esc(name)}</b><span>{esc(desc)} ({counts[slug]} investigations)</span></span></a>'
     return items
 def header(counts):
     mobile_cats="".join(f'<a href="/mysteries/{s}/">{esc(n)}</a>' for s,n,d,m,sub in CATEGORIES)
     return f'''<a class="skip" href="#main">Skip to content</a><div class="progress" data-progress></div>
 <header class="site"><div class="wrap nav">
-<a class="logo" href="/"><img src="/assets/img/logo.svg" alt="" width="42" height="42"><span>Mysteries &amp; Unexplained<small>Evidence first magazine</small></span></a>
+<a class="logo" href="/"><img src="/assets/img/logo.svg" alt="Mysteries and Unexplained Events logo" width="42" height="42"><span>Mysteries &amp; Unexplained<small>Evidence first magazine</small></span></a>
 <nav class="main" aria-label="Primary">
 <a href="/">Home</a>
 <div class="drop"><button type="button" aria-haspopup="true" aria-expanded="false">Mysteries</button>
@@ -154,18 +156,18 @@ def header(counts):
 def footer():
     return f'''<footer class="site"><div class="wrap">
 <div class="foot-grid">
-<div><a class="logo" href="/"><img src="/assets/img/logo.svg" alt="" width="42" height="42"><span>Mysteries &amp; Unexplained<small>Evidence first magazine</small></span></a>
+<div><a class="logo" href="/"><img src="/assets/img/logo.svg" alt="Mysteries and Unexplained Events logo" width="42" height="42"><span>Mysteries &amp; Unexplained<small>Evidence first magazine</small></span></a>
 <p style="color:var(--muted);margin-top:16px">An investigative magazine separating documented fact from popular theory, across history, science, the oceans and the night sky.</p></div>
-<div><h4>Explore</h4><ul>
+<div><h3>Explore</h3><ul>
 <li><a href="/mysteries/">All 20 categories</a></li><li><a href="/articles/">All investigations</a></li>
 <li><a href="/mysteries/historical-mysteries/">Historical Mysteries</a></li>
 <li><a href="/mysteries/ufo-alien-mysteries/">UFO &amp; Alien Mysteries</a></li>
 <li><a href="/mysteries/ocean-mysteries/">Ocean Mysteries</a></li></ul></div>
-<div><h4>Discover</h4><ul>
+<div><h3>Discover</h3><ul>
 <li><a href="/discover/">Timeline and explorers</a></li><li><a href="/search/">Search</a></li>
 <li><a href="/saved/">My bookmarks</a></li><li><a href="/authors/">Authors and editorial desk</a></li>
 <li><a href="/editorial-policy/">Editorial policy</a></li></ul></div>
-<div><h4>Information</h4><ul>
+<div><h3>Information</h3><ul>
 <li><a href="/about-us/">About us</a></li><li><a href="/contact-us/">Contact us</a></li>
 <li><a href="/fact-checking-policy/">Fact-checking policy</a></li>
 <li><a href="/sources-policy/">Sources policy</a></li>
@@ -447,11 +449,17 @@ def article_page(a, arts, counts):
          ("explanations","Leading explanations"),("timeline","Timeline"),("remains","What remains unexplained"),
          ("conclusion","Conclusion"),("faqs","FAQs"),("references","References")]
     evidence="".join(f'<li><span class="chip trust">{esc(e["label"])}</span> {esc(e["text"])}</li>' for e in a["evidence"])
-    explains="".join(f'<div class="explain"><h3>{esc(e["title"])}</h3><p>{esc(e["text"])}</p><p class="verdict">Our assessment: {esc(e["assessment"])}</p></div>' for e in a["explanations"])
+    explains="".join(f'<div class="explain" id="{heading_id(e["title"])}"><h3>{esc(e["title"])}</h3><p>{esc(e["text"])}</p><p class="verdict">Our assessment: {esc(e["assessment"])}</p></div>' for e in a["explanations"])
     timeline="".join(f'<div><b>{esc(t["when"])}</b><p>{esc(t["what"])}</p></div>' for t in a["timeline"])
     faqs="".join(f'<details><summary>{esc(f["q"])}</summary><p>{esc(f["a"])}</p></details>' for f in a["faqs"])
     refs="".join((f'<li><a href="{esc(r["url"])}" rel="noopener" target="_blank" style="color:var(--gold)">{esc(r["name"])}</a></li>' if isinstance(r,dict) else f"<li>{esc(r)}</li>") for r in a["references"])
     tags=" ".join(f'<a class="chip trust" href="/search/?q={esc(t)}">{esc(t)}</a>' for t in a["tags"])
+    toc_items=""
+    for i,t in toc:
+        toc_items+=f'<li><a href="#{i}">{esc(t)}</a>'
+        if i=="explanations" and a["explanations"]:
+            toc_items+="<ul>"+"".join(f'<li><a href="#{heading_id(e["title"])}">{esc(e["title"])}</a></li>' for e in a["explanations"])+"</ul>"
+        toc_items+="</li>"
     pn=""
     if prev_a: pn+=f'<a href="/articles/{prev_a["slug"]}/"><small>Previous investigation</small><h3>{esc(prev_a["title"])}</h3></a>'
     if next_a: pn+=f'<a href="/articles/{next_a["slug"]}/"><small>Next investigation</small><h3>{esc(next_a["title"])}</h3></a>'
@@ -471,8 +479,9 @@ def article_page(a, arts, counts):
 </div>
 <figure class="featured-img"><img src="/assets/img/{a["slug"]}.svg" alt="Illustrated cover art for {esc(a["title"])}" width="1200" height="570" fetchpriority="high">
 <figcaption>Cover illustration created for {SITE}. Original artwork in gold on dark tones, not a photograph of the event. Trust label: {esc(a["trust_label"])}.</figcaption></figure>
-<details class="toc-mobile faq"><summary style="cursor:pointer;font-weight:700">Contents</summary>
-<div class="toc" style="position:static;margin-top:12px">{"".join(f'<a href="#{i}">{esc(t)}</a>' for i,t in toc)}</div></details>
+<nav aria-label="Table of Contents"><details class="toc-dropdown">
+<summary><span>Table of Contents</span><span class="toc-arrow" aria-hidden="true">&#9662;</span></summary>
+<ol>{toc_items}</ol></details></nav>
 </div>
 <div class="article-layout">
 <article class="article-body">
@@ -498,16 +507,13 @@ def article_page(a, arts, counts):
 <h2 id="references">References and Further Reading</h2>
 <p class="refs">Institutions and publications consulted for this investigation, linked where a verified source page exists. We never invent links or quotations, per our <a href="/sources-policy/" style="color:var(--gold)">sources policy</a>.</p>
 <ul class="refs">{refs}</ul>
-<div class="author-box"><img src="/assets/img/logo.svg" alt="" width="64" height="64">
+<div class="author-box"><img src="/assets/img/logo.svg" alt="Mysteries and Unexplained Events logo" width="64" height="64">
 <div><h3>About the author</h3>
 <p style="color:var(--muted)">Written and reviewed by the Mysteries Editorial Desk, our evidence-first research team. We label speculation, correct errors openly, and never present a popular theory as a documented fact. <a href="/authors/" style="color:var(--gold)">Meet the desk</a> &middot; <a href="/fact-checking-policy/" style="color:var(--gold)">How we fact-check</a></p></div></div>
 <div class="prev-next">{pn}</div>
 {ad_slot()}
 </article>
-<aside><nav class="toc" aria-label="Table of contents"><h4>Contents</h4>
-{"".join(f'<a href="#{i}">{esc(t)}</a>' for i,t in toc)}
-<div style="margin-top:18px">{ad_slot("Sidebar advertisement space")}</div>
-</nav></aside>
+<aside><div class="toc-side">{ad_slot("Sidebar advertisement space")}</div></aside>
 </div>
 <section style="padding-top:20px"><div class="sec-head"><div><div class="kicker">Keep investigating</div><h2>Related Investigations</h2></div></div>
 <div class="grid g3">{"".join(card(x) for x in related)}</div></section>
