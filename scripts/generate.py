@@ -43,6 +43,12 @@ def words(a):
     txt += " " + " ".join(e["text"] for e in a["evidence"]) + " " + " ".join(e["text"] for e in a["explanations"])
     return len(txt.split())
 def reading(a): return max(3, math.ceil(words(a)/200))
+def pub_of(a): return a.get("published", PUB)
+def pub_h(a):
+    import datetime
+    try: return datetime.date.fromisoformat(pub_of(a)).strftime("%d %B %Y").lstrip("0")
+    except Exception: return PUB_H
+def latest_sort(arts): return sorted(arts, key=lambda a:(pub_of(a), a["slug"]), reverse=True)
 
 # ---------- SVG cover art (original illustrations, no stock photos) ----------
 PALETTES = [("#0E1420","#1D2A3D","#C6A15B"),("#141118","#2A2133","#C6A15B"),("#0F1A1C","#1E3438","#D8B878"),
@@ -230,7 +236,7 @@ def card(a, more=False):
 <a class="thumb" href="/articles/{a["slug"]}/"><img src="/assets/img/{a["slug"]}.svg" alt="Illustrated cover art for {esc(a["title"])}" loading="lazy" width="640" height="400"></a>
 <div class="pad"><div><span class="chip">{esc(cat["name"])}</span> <span class="chip trust">{esc(a["trust_label"])}</span></div>
 <h3><a href="/articles/{a["slug"]}/">{esc(a["title"])}</a></h3><p>{esc(a["dek"])}</p>
-<div class="foot"><span class="meta">{reading(a)} min read &middot; {esc(a["era_label"])}</span>
+<div class="foot"><span class="meta">{pub_h(a)} &middot; {reading(a)} min read &middot; {esc(a["era_label"])}</span>
 <a class="read-link" href="/articles/{a["slug"]}/">Read investigation</a></div></div></article>'''
 def list_row(a, rank=None):
     num=f'<div class="rank-num" aria-hidden="true">{rank}</div>' if rank else ""
@@ -264,12 +270,12 @@ def in_cat(arts, slug):
 def homepage(arts, counts):
     featured=by_slug(arts,["dyatlov-pass","voynich-manuscript","antikythera-mechanism","wow-signal"])
     hero_feat=by_slug(arts,["bermuda-triangle"])[0]
-    latest=sorted(arts,key=lambda a:-a["year"])[:12]
+    latest=latest_sort(arts)[:12]
     popular=by_slug(arts,["bermuda-triangle","roanoke-colony","area-51","loch-ness-monster","db-cooper"])
     history=in_cat(arts,"historical-mysteries")[:4]
     paranormal=in_cat(arts,"paranormal-ghost-mysteries")[:3]
     ufo=in_cat(arts,"ufo-alien-mysteries")[:3]
-    research=sorted(arts,key=lambda a:-a["year"])[:5]
+    research=latest_sort(arts)[:5]
     picks=by_slug(arts,["sailing-stones-death-valley","gobekli-tepe","taman-shud-case","blood-falls-antarctica"])
     countries=sorted(set(a["country"] for a in arts))
     total_words=sum(words(a) for a in arts)
@@ -318,7 +324,7 @@ def homepage(arts, counts):
 
 <section><div class="wrap">
 <div class="sec-head"><div><div class="kicker">Fresh from the desk</div><h2>Latest Mysteries</h2></div>
-<p>Newest investigations by event date, with evidence labels on every card.</p></div>
+<p>Newest published investigations first, with evidence labels on every card.</p></div>
 <div class="grid g3" id="latest-grid">{"".join(card(a,more=True) for a in latest)}</div>
 <p style="text-align:center;margin-top:28px"><button class="btn ghost" type="button" data-load-more="latest-grid" data-step="6">Load more stories</button></p>
 <div style="margin-top:36px">{ad_slot()}</div>
@@ -358,7 +364,7 @@ def homepage(arts, counts):
 <section class="spotlight"><div class="wrap">
 <div class="grid g2" style="align-items:start">
 <div><div class="kicker">Updated research</div><h2>Latest Research &amp; Discoveries</h2>
-<p class="meta">Published {PUB_H} &middot; Last updated {PUB_H}</p>
+<p class="meta">Newest investigations, published {pub_h(research[0]) if research else PUB_H}</p>
 {"".join(list_row(a) for a in research)}</div>
 <div><div class="kicker">Hand picked</div><h2>Editorial Picks</h2>
 <p class="lede" style="font-size:1rem">Stories where a good explanation turned out stranger than the legend.</p>
@@ -377,7 +383,7 @@ def homepage(arts, counts):
 def hub_page(slug, arts, counts):
     cat=CAT[slug]; mine=in_cat(arts,slug)
     primary=[a for a in arts if a["category"]==slug]
-    featured=mine[:1]; latest=sorted(mine,key=lambda a:-a["year"])[:6]
+    featured=latest_sort(mine)[:1]; latest=latest_sort(mine)[:6]
     popular=mine[1:4] if len(mine)>1 else mine
     related=[c for c in CATEGORIES if c[0]!=slug][:4]
     faqs=[(f"What does the {cat['name']} hub cover?", cat["desc"]+" Every investigation labels documented fact, historical record, scientific explanation, unverified report, popular theory and what is still unexplained."),
@@ -444,7 +450,7 @@ def article_page(a, arts, counts):
     explains="".join(f'<div class="explain"><h3>{esc(e["title"])}</h3><p>{esc(e["text"])}</p><p class="verdict">Our assessment: {esc(e["assessment"])}</p></div>' for e in a["explanations"])
     timeline="".join(f'<div><b>{esc(t["when"])}</b><p>{esc(t["what"])}</p></div>' for t in a["timeline"])
     faqs="".join(f'<details><summary>{esc(f["q"])}</summary><p>{esc(f["a"])}</p></details>' for f in a["faqs"])
-    refs="".join(f"<li>{esc(r)}</li>" for r in a["references"])
+    refs="".join((f'<li><a href="{esc(r["url"])}" rel="noopener" target="_blank" style="color:var(--gold)">{esc(r["name"])}</a></li>' if isinstance(r,dict) else f"<li>{esc(r)}</li>") for r in a["references"])
     tags=" ".join(f'<a class="chip trust" href="/search/?q={esc(t)}">{esc(t)}</a>' for t in a["tags"])
     pn=""
     if prev_a: pn+=f'<a href="/articles/{prev_a["slug"]}/"><small>Previous investigation</small><h3>{esc(prev_a["title"])}</h3></a>'
@@ -455,7 +461,7 @@ def article_page(a, arts, counts):
 <h1 style="margin-top:16px">{esc(a["title"])}</h1>
 <p class="lede">{esc(a["dek"])}</p>
 <p class="meta"><span>By <a href="/authors/" style="color:var(--gold)">Mysteries Editorial Desk</a></span>
-<span>Published {PUB_H}</span><span>Updated {PUB_H}</span><span>{reading(a)} min read</span>
+<span>Published {pub_h(a)}</span><span>Updated {pub_h(a)}</span><span>{reading(a)} min read</span>
 <span>{esc(a["country"])} &middot; {esc(a["era_label"])}</span></p>
 <div class="article-tools">
 <button type="button" data-bookmark="{a["slug"]}" aria-pressed="false">Bookmark</button>
@@ -490,7 +496,7 @@ def article_page(a, arts, counts):
 <p>{tags}</p>
 <h2 id="faqs">Frequently Asked Questions</h2><div class="faq">{faqs}</div>
 <h2 id="references">References and Further Reading</h2>
-<p class="refs">Institutions and publications consulted for this investigation. We name sources without inventing links or quotations, per our <a href="/sources-policy/" style="color:var(--gold)">sources policy</a>.</p>
+<p class="refs">Institutions and publications consulted for this investigation, linked where a verified source page exists. We never invent links or quotations, per our <a href="/sources-policy/" style="color:var(--gold)">sources policy</a>.</p>
 <ul class="refs">{refs}</ul>
 <div class="author-box"><img src="/assets/img/logo.svg" alt="" width="64" height="64">
 <div><h3>About the author</h3>
@@ -513,7 +519,7 @@ def article_page(a, arts, counts):
        "image":{"@type":"ImageObject","url":BASE+f"/assets/img/{a['slug']}.svg","caption":"Original cover illustration, not a photograph."},
        "author":{"@type":"Organization","name":"Mysteries Editorial Desk","url":BASE+"/authors/"},
        "publisher":{"@type":"Organization","name":SITE_PLAIN,"logo":{"@type":"ImageObject","url":BASE+"/assets/img/logo.svg"}},
-       "datePublished":PUB,"dateModified":PUB,"mainEntityOfPage":BASE+f"/articles/{a['slug']}/",
+       "datePublished":pub_of(a),"dateModified":pub_of(a),"mainEntityOfPage":BASE+f"/articles/{a['slug']}/",
        "articleSection":cat["name"],"keywords":", ".join(a["tags"])},
       {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":f["q"],"acceptedAnswer":{"@type":"Answer","text":f["a"]}} for f in a["faqs"]]}]}
     return page(f"{a['title']} | {SITE_PLAIN}", a["dek"], f"/articles/{a['slug']}/", body, counts,
@@ -533,7 +539,7 @@ def articles_index(arts, counts):
 <label class="sr-only" for="f-trust">Trust label</label><select id="f-trust" data-filter-trust>{trust_opts}</select>
 </div>
 <p class="meta" data-filter-status role="status"></p>
-<div class="grid g3" data-filter-grid style="margin-top:18px">{"".join(card(a) for a in arts[:9])}</div>
+<div class="grid g3" data-filter-grid style="margin-top:18px">{"".join(card(a) for a in latest_sort(arts)[:9])}</div>
 </div></section>
 {newsletter_block()}'''
     return page(f"All Investigations | {SITE_PLAIN}",
@@ -711,6 +717,7 @@ def main():
         arts+=json.loads(Path(f).read_text(encoding="utf-8"))
     slugs=[a["slug"] for a in arts]
     assert len(slugs)==len(set(slugs)), "duplicate slugs"
+    titles=[a["title"] for a in arts]; assert len(titles)==len(set(titles)), "duplicate titles"
     for a in arts:
         assert a["category"] in CAT, a
         for s in a.get("secondary",[]): assert s in CAT, (a["slug"],s)
@@ -757,11 +764,11 @@ def main():
     emit("saved/index.html", saved_page(counts), indexable=False)
     write("404.html", not_found(counts))
     # search index + data export
-    index={"generated":PUB,"categories":[{"slug":s,"name":n,"description":d,"count":counts[s]} for s,n,d,m,sub in CATEGORIES],
+    index={"generated":max(pub_of(a) for a in arts),"categories":[{"slug":s,"name":n,"description":d,"count":counts[s]} for s,n,d,m,sub in CATEGORIES],
       "articles":[{"slug":a["slug"],"title":a["title"],"dek":a["dek"],"category":a["category"],
         "categoryName":CAT[a["category"]]["name"],"secondary":a.get("secondary",[]),
         "country":a["country"],"year":a["year"],"era":a["era_label"],"trust":a["trust_label"],
-        "tags":a["tags"],"reading":reading(a),"url":f"/articles/{a['slug']}/",
+        "tags":a["tags"],"published":pub_of(a),"reading":reading(a),"url":f"/articles/{a['slug']}/",
         "image":f"/assets/img/{a['slug']}.svg","alt":f"Illustrated cover art for {a['title']}",
         "evidence":a["evidence"],"explanations":[{"title":e["title"],"assessment":e["assessment"]} for e in a["explanations"]],
         "text":(a["intro"]+" "+a["background"])[:300]} for a in arts]}
@@ -769,9 +776,12 @@ def main():
     write("data/articles.json", json.dumps(arts, ensure_ascii=False, indent=1))
     # sitemap + robots
     sm=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    art_pub={f"/articles/{a['slug']}/":pub_of(a) for a in arts}
+    newest=max(pub_of(a) for a in arts)
     for u in urls:
         pr="1.0" if u=="/" else ("0.8" if u.count("/")<=2 else "0.7")
-        sm.append(f"<url><loc>{BASE}{u}</loc><lastmod>{PUB}</lastmod><priority>{pr}</priority></url>")
+        lm=art_pub.get(u, newest)
+        sm.append(f"<url><loc>{BASE}{u}</loc><lastmod>{lm}</lastmod><priority>{pr}</priority></url>")
     sm.append("</urlset>")
     write("sitemap.xml","\n".join(sm)+"\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {BASE}/sitemap.xml\n")

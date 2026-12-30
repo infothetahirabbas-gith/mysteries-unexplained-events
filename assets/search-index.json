@@ -1,65 +1,65 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-30",
  "categories": [
   {
    "slug": "historical-mysteries",
    "name": "Historical Mysteries",
    "description": "Lost colonies, vanished expeditions and events the record never fully closed.",
-   "count": 11
+   "count": 15
   },
   {
    "slug": "unsolved-disappearances",
    "name": "Unsolved Disappearances",
    "description": "People, ships and aircraft that vanished, examined through records and evidence.",
-   "count": 5
+   "count": 8
   },
   {
    "slug": "paranormal-ghost-mysteries",
    "name": "Paranormal & Ghost Mysteries",
    "description": "Hauntings and poltergeist claims, with personal accounts separated from verified evidence.",
-   "count": 6
+   "count": 7
   },
   {
    "slug": "ufo-alien-mysteries",
    "name": "UFO & Alien Mysteries",
    "description": "Sightings, signals and official reports, checked against sensors, records and science.",
-   "count": 6
+   "count": 8
   },
   {
    "slug": "strange-places",
    "name": "Strange Places Around the World",
    "description": "Locations with unusual histories, from secret bases to houses built like puzzles.",
-   "count": 8
+   "count": 10
   },
   {
    "slug": "scientific-phenomena",
    "name": "Unexplained Scientific Phenomena",
    "description": "Natural events science is still measuring, from ball lightning to glowing valleys.",
-   "count": 10
+   "count": 12
   },
   {
    "slug": "ancient-technology",
    "name": "Ancient Technology Mysteries",
    "description": "Devices and materials from the ancient world that still surprise engineers.",
-   "count": 7
+   "count": 8
   },
   {
    "slug": "ocean-mysteries",
    "name": "Ocean Mysteries",
    "description": "Ghost ships, deep sounds and disappearances in the world's oceans.",
-   "count": 8
+   "count": 9
   },
   {
    "slug": "archaeological-mysteries",
    "name": "Archaeological Mysteries",
    "description": "Sites and artefacts that changed what we thought ancient people could do.",
-   "count": 10
+   "count": 12
   },
   {
    "slug": "codes-secret-messages",
    "name": "Unsolved Codes & Secret Messages",
    "description": "Ciphers, manuscripts and messages that resisted codebreakers for decades.",
-   "count": 4
+   "count": 5
   },
   {
    "slug": "mysterious-deaths",
@@ -89,13 +89,13 @@
    "slug": "mysterious-structures",
    "name": "Mysterious Buildings & Structures",
    "description": "Pyramids, stone circles and megaliths, and how builders really raised them.",
-   "count": 6
+   "count": 8
   },
   {
    "slug": "human-phenomena",
    "name": "Strange Human Phenomena",
    "description": "Memory, perception and behaviour that feel impossible until studied.",
-   "count": 3
+   "count": 4
   },
   {
    "slug": "lost-treasures",
@@ -107,19 +107,19 @@
    "slug": "nature-mysteries",
    "name": "Mysterious Events in Nature",
    "description": "Red waterfalls, desert patterns and natural events with surprising causes.",
-   "count": 4
+   "count": 5
   },
   {
    "slug": "historical-documents",
    "name": "Mysterious Historical Documents",
    "description": "Maps, scrolls and manuscripts whose meaning is still argued over.",
-   "count": 7
+   "count": 8
   },
   {
    "slug": "modern-unexplained-events",
    "name": "Modern-Day Unexplained Events",
    "description": "Recent cases with sensors, records and unanswered questions.",
-   "count": 6
+   "count": 7
   }
  ],
  "articles": [
@@ -143,6 +143,7 @@
     "flight 19",
     "sea mysteries"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/bermuda-triangle/",
    "image": "/assets/img/bermuda-triangle.svg",
@@ -201,6 +202,7 @@
     "croatoan",
     "early america"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/roanoke-colony/",
    "image": "/assets/img/roanoke-colony.svg",
@@ -259,6 +261,7 @@
     "medieval manuscript",
     "codes"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/voynich-manuscript/",
    "image": "/assets/img/voynich-manuscript.svg",
@@ -317,6 +320,7 @@
     "1959",
     "winter hiking"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/dyatlov-pass/",
    "image": "/assets/img/dyatlov-pass.svg",
@@ -375,6 +379,7 @@
     "1872",
     "missing crew"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/mary-celeste/",
    "image": "/assets/img/mary-celeste.svg",
@@ -433,6 +438,7 @@
     "stealth aircraft",
     "ufo claims"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/area-51/",
    "image": "/assets/img/area-51.svg",
@@ -491,6 +497,7 @@
     "stone statues",
     "polynesia"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/easter-island-moai/",
    "image": "/assets/img/easter-island-moai.svg",
@@ -549,6 +556,7 @@
     "asteroid",
     "1908"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/tunguska-event/",
    "image": "/assets/img/tunguska-event.svg",
@@ -607,6 +615,7 @@
     "ancient art",
     "geoglyphs"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/nazca-lines/",
    "image": "/assets/img/nazca-lines.svg",
@@ -665,6 +674,7 @@
     "gears",
     "shipwreck"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/antikythera-mechanism/",
    "image": "/assets/img/antikythera-mechanism.svg",
@@ -723,6 +733,7 @@
     "nova scotia",
     "canada"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/oak-island-money-pit/",
    "image": "/assets/img/oak-island-money-pit.svg",
@@ -781,6 +792,7 @@
     "deep space",
     "1977"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/wow-signal/",
    "image": "/assets/img/wow-signal.svg",
@@ -840,6 +852,7 @@
     "missing aircraft",
     "satellite data"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/mh370-disappearance/",
    "image": "/assets/img/mh370-disappearance.svg",
@@ -898,6 +911,7 @@
     "solstice",
     "Wiltshire"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/stonehenge-purpose/",
    "image": "/assets/img/stonehenge-purpose.svg",
@@ -956,6 +970,7 @@
     "brine",
     "iron oxide"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/blood-falls-antarctica/",
    "image": "/assets/img/blood-falls-antarctica.svg",
@@ -1014,6 +1029,7 @@
     "Thera",
     "legend"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/atlantis-legend/",
    "image": "/assets/img/atlantis-legend.svg",
@@ -1072,6 +1088,7 @@
     "sonar",
     "environmental DNA"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/loch-ness-monster/",
    "image": "/assets/img/loch-ness-monster.svg",
@@ -1130,6 +1147,7 @@
     "cartography",
     "Antarctica claim"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/piri-reis-map/",
    "image": "/assets/img/piri-reis-map.svg",
@@ -1188,6 +1206,7 @@
     "ice",
     "geology"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/sailing-stones-death-valley/",
    "image": "/assets/img/sailing-stones-death-valley.svg",
@@ -1246,6 +1265,7 @@
     "mass psychogenic illness",
     "Saint Vitus"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/dancing-plague-1518/",
    "image": "/assets/img/dancing-plague-1518.svg",
@@ -1304,6 +1324,7 @@
     "Suffolk",
     "folklore"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/green-children-of-woolpit/",
    "image": "/assets/img/green-children-of-woolpit.svg",
@@ -1362,6 +1383,7 @@
     "HMS Terror",
     "Northwest Passage"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/franklin-expedition/",
    "image": "/assets/img/franklin-expedition.svg",
@@ -1420,6 +1442,7 @@
     "icequake",
     "hydrophones"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/the-bloop/",
    "image": "/assets/img/the-bloop.svg",
@@ -1478,6 +1501,7 @@
     "Peru",
     "heritage crime"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/nazca-mummies-claims/",
    "image": "/assets/img/nazca-mummies-claims.svg",
@@ -1536,6 +1560,7 @@
     "parachute",
     "unsolved case"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/db-cooper/",
    "image": "/assets/img/db-cooper.svg",
@@ -1594,6 +1619,7 @@
     "Pacific",
     "Howland Island"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/amelia-earhart/",
    "image": "/assets/img/amelia-earhart.svg",
@@ -1652,6 +1678,7 @@
     "Neolithic",
     "stone pillars"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/gobekli-tepe/",
    "image": "/assets/img/gobekli-tepe.svg",
@@ -1710,6 +1737,7 @@
     "archaeology",
     "Hebrew Bible"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/dead-sea-scrolls/",
    "image": "/assets/img/dead-sea-scrolls.svg",
@@ -1768,6 +1796,7 @@
     "340 cipher",
     "unsolved case"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/zodiac-cipher/",
    "image": "/assets/img/zodiac-cipher.svg",
@@ -1826,6 +1855,7 @@
     "Australia",
     "unidentified man"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/taman-shud-case/",
    "image": "/assets/img/taman-shud-case.svg",
@@ -1884,6 +1914,7 @@
     "unsolved deaths",
     "Vintem Hill"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/lead-masks-case/",
    "image": "/assets/img/lead-masks-case.svg",
@@ -1942,6 +1973,7 @@
     "Suffolk",
     "Halt memo"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/rendlesham-forest-incident/",
    "image": "/assets/img/rendlesham-forest-incident.svg",
@@ -2000,6 +2032,7 @@
     "UFO reports",
     "1997"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/phoenix-lights/",
    "image": "/assets/img/phoenix-lights.svg",
@@ -2058,6 +2091,7 @@
     "psychology",
     "familiarity"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/deja-vu-science/",
    "image": "/assets/img/deja-vu-science.svg",
@@ -2116,6 +2150,7 @@
     "atmospheric science",
     "rare weather"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/ball-lightning/",
    "image": "/assets/img/ball-lightning.svg",
@@ -2174,6 +2209,7 @@
     "unexplained lights",
     "atmospheric science"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/hessdalen-lights/",
    "image": "/assets/img/hessdalen-lights.svg",
@@ -2232,6 +2268,7 @@
     "russia",
     "stolen art"
    ],
+   "published": "2026-12-26",
    "reading": 5,
    "url": "/articles/amber-room/",
    "image": "/assets/img/amber-room.svg",
@@ -2290,6 +2327,7 @@
     "history",
     "myths"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/freemasons-history-and-myths/",
    "image": "/assets/img/freemasons-history-and-myths.svg",
@@ -2348,6 +2386,7 @@
     "enlightenment",
     "conspiracy myths"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/illuminati-history-and-myths/",
    "image": "/assets/img/illuminati-history-and-myths.svg",
@@ -2406,6 +2445,7 @@
     "paranormal reports",
     "psychology"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/time-slips-reports/",
    "image": "/assets/img/time-slips-reports.svg",
@@ -2464,6 +2504,7 @@
     "memory science",
     "popular culture"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/mandela-effect/",
    "image": "/assets/img/mandela-effect.svg",
@@ -2522,6 +2563,7 @@
     "paranormal claims",
     "1970s"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/enfield-poltergeist/",
    "image": "/assets/img/enfield-poltergeist.svg",
@@ -2580,6 +2622,7 @@
     "carbon monoxide",
     "investigation methods"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/haunted-places-evidence/",
    "image": "/assets/img/haunted-places-evidence.svg",
@@ -2638,6 +2681,7 @@
     "strange houses",
     "legend versus record"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/winchester-mystery-house/",
    "image": "/assets/img/winchester-mystery-house.svg",
@@ -2696,6 +2740,7 @@
     "stone building",
     "levitation claims"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/coral-castle/",
    "image": "/assets/img/coral-castle.svg",
@@ -2754,6 +2799,7 @@
     "ocean mysteries",
     "sea monsters"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/giant-squid/",
    "image": "/assets/img/giant-squid.svg",
@@ -2812,6 +2858,7 @@
     "deep sea",
     "south africa"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/coelacanth-rediscovery/",
    "image": "/assets/img/coelacanth-rediscovery.svg",
@@ -2870,6 +2917,7 @@
     "termites",
     "plant ecology"
    ],
+   "published": "2026-12-26",
    "reading": 4,
    "url": "/articles/fairy-circles-namibia/",
    "image": "/assets/img/fairy-circles-namibia.svg",
@@ -2929,6 +2977,7 @@
     "giza",
     "archaeology"
    ],
+   "published": "2026-12-26",
    "reading": 3,
    "url": "/articles/great-pyramid-construction/",
    "image": "/assets/img/great-pyramid-construction.svg",
@@ -2988,6 +3037,7 @@
     "lebanon",
     "engineering"
    ],
+   "published": "2026-12-26",
    "reading": 3,
    "url": "/articles/baalbek-stones/",
    "image": "/assets/img/baalbek-stones.svg",
@@ -3047,6 +3097,7 @@
     "engineering",
     "italy"
    ],
+   "published": "2026-12-26",
    "reading": 3,
    "url": "/articles/roman-concrete/",
    "image": "/assets/img/roman-concrete.svg",
@@ -3105,6 +3156,7 @@
     "artefact",
     "electrochemistry"
    ],
+   "published": "2026-12-26",
    "reading": 3,
    "url": "/articles/baghdad-battery/",
    "image": "/assets/img/baghdad-battery.svg",
@@ -3164,6 +3216,7 @@
     "aviation",
     "identification"
    ],
+   "published": "2026-12-26",
    "reading": 3,
    "url": "/articles/drone-sightings-airspace/",
    "image": "/assets/img/drone-sightings-airspace.svg",
@@ -3222,6 +3275,7 @@
     "sensors",
     "government"
    ],
+   "published": "2026-12-26",
    "reading": 3,
    "url": "/articles/unexplained-aerial-phenomena-reports/",
    "image": "/assets/img/unexplained-aerial-phenomena-reports.svg",
@@ -3281,6 +3335,7 @@
     "history",
     "dates"
    ],
+   "published": "2026-12-26",
    "reading": 3,
    "url": "/articles/calendar-reform-lost-days/",
    "image": "/assets/img/calendar-reform-lost-days.svg",
@@ -3318,6 +3373,641 @@
     }
    ],
    "text": "People sometimes say that ten days were stolen from history in 1582, and the claim sounds like a time anomaly. The record is more ordinary and more interesting. The Julian calendar had drifted about ten days from the seasons, so Pope Gregory XIII ordered a correction: Thursday 4 October 1582 was fol"
+  },
+  {
+   "slug": "princes-in-the-tower",
+   "title": "The Princes in the Tower: What Happened to Edward V and Richard?",
+   "dek": "Edward V and his brother vanished from the Tower of London in 1483. Records, bones and rival theories still leave their fate unproven today.",
+   "category": "historical-mysteries",
+   "categoryName": "Historical Mysteries",
+   "secondary": [
+    "unsolved-disappearances"
+   ],
+   "country": "United Kingdom",
+   "year": 1483,
+   "era": "1483",
+   "trust": "Still Unexplained",
+   "tags": [
+    "princes in the tower",
+    "edward v",
+    "richard iii",
+    "tower of london",
+    "wars of the roses",
+    "westminster abbey"
+   ],
+   "published": "2026-12-30",
+   "reading": 7,
+   "url": "/articles/princes-in-the-tower/",
+   "image": "/assets/img/princes-in-the-tower.svg",
+   "alt": "Illustrated cover art for The Princes in the Tower: What Happened to Edward V and Richard?",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "The succession crisis is well documented. Edward IV died on 9 April 1483, Edward V was taken into Gloucester's custody, both boys were lodged in the Tower, declared illegitimate, and Richard III was crowned on 6 July. Historic Royal Palaces and Britannica agree on this sequence, even where they differ on responsibility."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Sightings fade rather than end with a witnessed event. The Great Chronicle places the boys playing in the Tower garden in summer 1483. Mancini reported that they were seen less often behind windows and then not at all. That is evidence of disappearance from view, not direct evidence of death."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Thomas More, writing about thirty years later, said Richard ordered the boys killed, Sir James Tyrell arranged it, and two servants smothered them before burial near a stair. More was a child in 1483 and no surviving record of Tyrell's alleged confession has been found, so the detail remains unproven."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "In 1674 workmen found two children's skeletons under a staircase in the White Tower. Charles II had them placed in Westminster Abbey as the princes. A 1933 examination judged the bones to be from two young children, but identity, sex and date were not established, and no DNA test has followed."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Richard III ordered their deaths",
+     "assessment": "Plausible, not proven."
+    },
+    {
+     "title": "Another powerful figure acted",
+     "assessment": "Weakly supported."
+    },
+    {
+     "title": "One or both princes survived",
+     "assessment": "Weakly supported."
+    }
+   ],
+   "text": "No one knows for certain what happened to the Princes in the Tower. Edward V, aged twelve, and his brother Richard, Duke of York, aged nine, were lodged in the Tower of London in 1483 after their father Edward IV died. Within weeks they were declared illegitimate, their uncle was crowned Richard III"
+  },
+  {
+   "slug": "frederick-valentich-disappearance",
+   "title": "Frederick Valentich: The Pilot Who Vanished Over Bass Strait",
+   "dek": "Pilot Frederick Valentich reported strange lights over Bass Strait in 1978, then vanished. The official cause was never determined by investigators.",
+   "category": "unsolved-disappearances",
+   "categoryName": "Unsolved Disappearances",
+   "secondary": [
+    "historical-mysteries"
+   ],
+   "country": "Australia",
+   "year": 1978,
+   "era": "21 October 1978",
+   "trust": "Still Unexplained",
+   "tags": [
+    "frederick valentich",
+    "bass strait",
+    "cessna 182",
+    "missing pilot",
+    "australia",
+    "ufo report"
+   ],
+   "published": "2026-12-30",
+   "reading": 7,
+   "url": "/articles/frederick-valentich-disappearance/",
+   "image": "/assets/img/frederick-valentich-disappearance.svg",
+   "alt": "Illustrated cover art for Frederick Valentich: The Pilot Who Vanished Over Bass Strait",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The radio exchange is the core evidence. The Department of Transport transcript records Valentich asking about traffic, describing four bright lights and a metallic object with a green light, reporting rough engine running, and then losing contact after an open microphone period. It proves what he reported, not what the object was."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The official investigation did not solve the loss. The Department of Transport Aircraft Accident Investigation Summary Report, reference V116/783/1047 and dated 27 April 1982 in later citations, concluded that the reason for the disappearance had not been determined and classed the outcome as presumed fatal."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The search found no confirmed wreckage. Air, sea and land searching continued until 25 October 1978 without finding the aircraft. A tested oil slick matched ship fuel, not aviation fuel. The 1983 Flinders Island cowl flap was compatible with a Cessna 182 range including VH-DSJ, but never identified as his."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "After publicity, people along the coast reported lights that evening, and Valentich's known interest in UFOs shaped public discussion. Those later reports do not independently identify an object near VH-DSJ, and his beliefs cannot confirm or refute his final radio description. They are context, not corroboration."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Spatial disorientation and bright celestial objects",
+     "assessment": "Plausible, not proven."
+    },
+    {
+     "title": "A staged disappearance",
+     "assessment": "Weakly supported."
+    },
+    {
+     "title": "An unidentified craft caused the loss",
+     "assessment": "Weakly supported."
+    }
+   ],
+   "text": "Frederick Valentich disappeared on 21 October 1978 while flying a Cessna 182L over Bass Strait, Australia, after telling Melbourne Flight Service that an unidentified aircraft was near him and that his engine was running roughly. His final clear report said the object was hovering above him and was "
+  },
+  {
+   "slug": "borley-rectory-most-haunted-house-england",
+   "title": "Borley Rectory: Was It Really the Most Haunted House in England?",
+   "dek": "A Victorian rectory, a phantom nun and a famous investigator made Borley a legend. Later psychical researchers rejected most of the evidence behind it.",
+   "category": "paranormal-ghost-mysteries",
+   "categoryName": "Paranormal & Ghost Mysteries",
+   "secondary": [
+    "historical-mysteries",
+    "mysterious-structures"
+   ],
+   "country": "United Kingdom",
+   "year": 1929,
+   "era": "1862 to 1956",
+   "trust": "Unverified Report",
+   "tags": [
+    "Borley Rectory",
+    "Harry Price",
+    "haunted house",
+    "phantom nun",
+    "poltergeist",
+    "Essex",
+    "Society for Psychical Research"
+   ],
+   "published": "2026-12-30",
+   "reading": 7,
+   "url": "/articles/borley-rectory-most-haunted-house-england/",
+   "image": "/assets/img/borley-rectory-most-haunted-house-england.svg",
+   "alt": "Illustrated cover art for Borley Rectory: Was It Really the Most Haunted House in England?",
+   "evidence": [
+    {
+     "label": "Occupant accounts",
+     "text": "Successive households reported footsteps, bells, apparitions and thrown objects. These are first hand personal accounts, and some witnesses appear sincere. However, many accounts were recorded years later, after publicity, and details changed between tellings. Testimony alone cannot verify a paranormal cause, especially in a large, draughty house full of expectation and darkness."
+    },
+    {
+     "label": "Wall writing and objects",
+     "text": "During the Foyster years, messages appeared on walls and objects were said to be thrown. Photographs and descriptions survive in Price books and archives. The problem is control: nobody established who could access the walls, and later investigators argued the writing could have been produced normally by an occupant with easy access."
+    },
+    {
+     "label": "Price observer reports",
+     "text": "Price recruited forty eight observers in 1937 and issued instructions, an early attempt at organised ghost investigation. Yet no common official log was kept, observers were told what phenomena to expect, and Price selected what to publish. That design invited suggestion and selective reporting rather than clean, independent evidence of anything paranormal."
+    },
+    {
+     "label": "The 1956 SPR review",
+     "text": "Eric Dingwall, Kathleen Goldney and Trevor Hall reviewed Price files for the Society for Psychical Research and published their findings in 1956. They rejected most sightings as imagined or fabricated, cited rats, house acoustics and deception, and cast serious doubt on Price credibility and methods, judgement and honesty in this case."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A genuine haunting",
+     "assessment": "Unverified. The reports exist, but reliable evidence of a paranormal cause has not been established."
+    },
+    {
+     "title": "Fraud, pranks and publicity",
+     "assessment": "Well supported for at least some incidents, though it may not explain every single report."
+    },
+    {
+     "title": "Natural causes and suggestion",
+     "assessment": "Plausible and consistent with the physical setting and with how expectation shapes perception."
+    }
+   ],
+   "text": "Borley Rectory was called the most haunted house in England, but that famous label came from one investigator, Harry Price, and later researchers from his own field rejected most of his evidence. The large Victorian rectory in Borley, Essex, stood from 1862 until fire gutted it in 1939, and it was d"
+  },
+  {
+   "slug": "ariel-school-ufo-encounter-zimbabwe-1994",
+   "title": "The Ariel School UFO Encounter: 62 Children, One Morning in Zimbabwe",
+   "dek": "In 1994, dozens of pupils at Ariel School in Ruwa said a craft landed beside their playground. Their testimony endures, but no physical evidence was found.",
+   "category": "ufo-alien-mysteries",
+   "categoryName": "UFO & Alien Mysteries",
+   "secondary": [
+    "human-phenomena",
+    "modern-unexplained-events"
+   ],
+   "country": "Zimbabwe",
+   "year": 1994,
+   "era": "16 September 1994",
+   "trust": "Unverified Report",
+   "tags": [
+    "Ariel School",
+    "Ruwa Zimbabwe",
+    "UFO encounter",
+    "John Mack",
+    "Cynthia Hind",
+    "mass sighting",
+    "1994 UFO"
+   ],
+   "published": "2026-12-30",
+   "reading": 7,
+   "url": "/articles/ariel-school-ufo-encounter-zimbabwe-1994/",
+   "image": "/assets/img/ariel-school-ufo-encounter-zimbabwe-1994.svg",
+   "alt": "Illustrated cover art for The Ariel School UFO Encounter: 62 Children, One Morning in Zimbabwe",
+   "evidence": [
+    {
+     "label": "Child testimony and drawings",
+     "text": "The core evidence is what pupils told Leach, Hind and Mack within days and weeks, plus drawings made at the time showing discs and large eyed figures. Consistency across ages impressed investigators. The limit is equally clear: children had talked together, interviews were sometimes in groups, and accounts vary in detail between witnesses."
+    },
+    {
+     "label": "No adult witness or trace",
+     "text": "Teachers were in a meeting and saw nothing themselves. A site check reported no unusual instrument reading, and no landing marks, debris, photographs of the object or other physical evidence were verified. A mass report without any physical record is exactly why the case remains unverified rather than proven or explained."
+    },
+    {
+     "label": "The fireball two nights earlier",
+     "text": "A spectacular fireball on 14 September, followed by radio appeals and UFO reports, is documented context. Dunning identifies it as a rocket stage re-entry. Sceptics argue it primed children and interviewers alike. Supporters note the school report described a landed object and figures, not a streaking light in the sky."
+    },
+    {
+     "label": "Adult witnesses decades later",
+     "text": "Many former pupils interviewed for Ariel Phenomenon in 2022 and by WHYY in 2023 maintained that they saw something real and described lasting effects. Persistence shows sincerity and memory strength. It does not by itself prove what the object was, since sincere memories can still be mistaken or reshaped by later retelling."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "An unknown craft and beings",
+     "assessment": "Unverified. Possible as a report, not established as an extraterrestrial event."
+    },
+    {
+     "title": "Suggestion and social contagion",
+     "assessment": "Plausible mechanism, especially for how details converged, but not proven as the full cause."
+    },
+    {
+     "title": "Misidentification or a prank",
+     "assessment": "Speculative. Each explains part of the story, none is confirmed."
+    }
+   ],
+   "text": "On 16 September 1994, about sixty two pupils at Ariel School near Ruwa, Zimbabwe, reported that silver objects came down in bush beside their playing field and that small figures in black appeared near them. No teacher saw the event, and no physical trace was verified, so the case rests entirely on "
+  },
+  {
+   "slug": "darvaza-gas-crater-door-to-hell",
+   "title": "Darvaza Gas Crater: Why Turkmenistan's Door to Hell Burned for Decades",
+   "dek": "A collapsed gas crater in the Karakum Desert burned for decades. The fire is explained, but when it started, and who lit it, is still disputed.",
+   "category": "strange-places",
+   "categoryName": "Strange Places Around the World",
+   "secondary": [
+    "nature-mysteries"
+   ],
+   "country": "Turkmenistan",
+   "year": 1971,
+   "era": "Soviet era to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "darvaza gas crater",
+    "door to hell",
+    "turkmenistan",
+    "karakum desert",
+    "methane",
+    "strange places",
+    "burning crater"
+   ],
+   "published": "2026-12-30",
+   "reading": 6,
+   "url": "/articles/darvaza-gas-crater-door-to-hell/",
+   "image": "/assets/img/darvaza-gas-crater-door-to-hell.svg",
+   "alt": "Illustrated cover art for Darvaza Gas Crater: Why Turkmenistan's Door to Hell Burned for Decades",
+   "evidence": [
+    {
+     "label": "The crater itself",
+     "text": "A pit 60 to 70 metres across near Darvaza, 260 kilometres north of Ashgabat, with many small gas flames."
+    },
+    {
+     "label": "Satellite record",
+     "text": "A 2026 study of Landsat images reported the crater present on 25 October 1972, with no combustion visible until between September 1987 and February 1988."
+    },
+    {
+     "label": "Conflicting official dates",
+     "text": "A Turkmengaz institute account in 2022 dated the exploration well and collapse to 1963, while the popular account and a 2022 state newspaper version give 1971."
+    },
+    {
+     "label": "The 2013 descent",
+     "text": "Explorer George Kourounis descended to the floor in November 2013 and reported local geologists placing collapse in the 1960s, ignition in the 1980s."
+    },
+    {
+     "label": "The shrinking fire",
+     "text": "In June 2025 Turkmengaz said burning had fallen about threefold after nearby wells captured gas."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "The 1971 drilling accident",
+     "assessment": "Popular Theory. Widely repeated, including by NASA in 2011, but undocumented, and the 2026 satellite record does not support a 1971 ignition."
+    },
+    {
+     "title": "Collapse in the 1960s, ignition in the 1980s",
+     "assessment": "Best fit with the reported Landsat evidence and with what local geologists told Kourounis, but who lit it and why remains undocumented."
+    },
+    {
+     "title": "A natural gas vent",
+     "assessment": "Scientific Explanation for the fire itself. This explains the decades of burning and why capturing gas through nearby wells has shrunk the flames."
+    }
+   ],
+   "text": "The Darvaza gas crater is not a volcano and nothing supernatural feeds it. It is a collapsed pit in Turkmenistan's Karakum Desert where natural gas, mostly methane, escapes through cracks in the rock and burns where it meets air. That part is settled. What is not settled is the famous origin story. "
+  },
+  {
+   "slug": "tabbys-star-kic-8462852-dimming",
+   "title": "Tabby's Star: The Star That Dimmed by 22 Percent",
+   "dek": "Tabby's Star faded in deep, irregular dips that no planet could explain. The colour of the missing light pointed to dust, not an alien megastructure.",
+   "category": "scientific-phenomena",
+   "categoryName": "Unexplained Scientific Phenomena",
+   "secondary": [
+    "ufo-alien-mysteries"
+   ],
+   "country": "Cygnus constellation",
+   "year": 2015,
+   "era": "Kepler era, 2009 to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "tabbys star",
+    "kic 8462852",
+    "boyajians star",
+    "kepler telescope",
+    "alien megastructure",
+    "circumstellar dust",
+    "space mysteries"
+   ],
+   "published": "2026-12-30",
+   "reading": 6,
+   "url": "/articles/tabbys-star-kic-8462852-dimming/",
+   "image": "/assets/img/tabbys-star-kic-8462852-dimming.svg",
+   "alt": "Illustrated cover art for Tabby's Star: The Star That Dimmed by 22 Percent",
+   "evidence": [
+    {
+     "label": "The deep dips",
+     "text": "Kepler saw drops of about 15 percent in 2011 and up to about 22 percent in 2013, lasting days to weeks with no regular pattern, far deeper than a planet transit."
+    },
+    {
+     "label": "Found by volunteers",
+     "text": "Planet Hunters volunteers flagged the light curve, and Boyajian's team confirmed the dips were real, not an instrument fault."
+    },
+    {
+     "label": "No infrared excess",
+     "text": "Follow-up observations found no significant infrared glow, limiting warm dust near the star and giving no support to waste heat from artificial structures."
+    },
+    {
+     "label": "The colour of the dimming",
+     "text": "Meng and colleagues found stronger dimming in ultraviolet than infrared light in 2016 data, the signature of fine dust rather than a solid object."
+    },
+    {
+     "label": "The 2017 dips",
+     "text": "When the star dimmed again in 2017, Boyajian's monitoring campaign found dips deeper in blue than red light, again matching dust and not an opaque structure."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Uneven dust clouds",
+     "assessment": "Scientific Explanation and current leading account. It matches the wavelength-dependent dimming measured in 2016 and 2017, though the dust source is not settled."
+    },
+    {
+     "title": "A swarm of comet fragments",
+     "assessment": "Popular Theory among astronomers and compatible with the dust evidence, since comet fragments would shed dust, but no detailed model has reproduced every dip."
+    },
+    {
+     "title": "An alien megastructure",
+     "assessment": "Speculation, now strongly disfavoured. A solid structure would dim all wavelengths equally, and the measured dimming does not behave that way."
+    }
+   ],
+   "text": "Tabby's Star, catalogued as KIC 8462852 and also called Boyajian's Star, is an otherwise ordinary star whose light dropped by up to about 22 percent in deep, irregular dips. A large planet crossing a star blocks roughly one percent of its light, so these dips were far too deep, too uneven and too un"
+  },
+  {
+   "slug": "lycurgus-cup",
+   "title": "The Lycurgus Cup: Roman Glass That Changes Colour",
+   "dek": "A fourth-century Roman cup looks green in reflected light and red when lit from behind. Gold and silver nanoparticles explain the effect, but not how it was made.",
+   "category": "ancient-technology",
+   "categoryName": "Ancient Technology Mysteries",
+   "secondary": [
+    "archaeological-mysteries",
+    "scientific-phenomena"
+   ],
+   "country": "United Kingdom",
+   "year": 325,
+   "era": "Late Roman, 4th century AD",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "Lycurgus Cup",
+    "Roman glass",
+    "dichroic glass",
+    "ancient nanotechnology",
+    "British Museum",
+    "cage cup",
+    "gold nanoparticles"
+   ],
+   "published": "2026-12-30",
+   "reading": 6,
+   "url": "/articles/lycurgus-cup/",
+   "image": "/assets/img/lycurgus-cup.svg",
+   "alt": "Illustrated cover art for The Lycurgus Cup: Roman Glass That Changes Colour",
+   "evidence": [
+    {
+     "label": "Museum record",
+     "text": "The British Museum catalogues the cup as 1958,1202.1, late Roman, fourth century AD, glass with silver-gilt mounts, on display in Room 41."
+    },
+    {
+     "label": "Two colours",
+     "text": "In reflected light the glass is green. When light passes through it from behind, the glass appears red. This is dichroism, not a surface coating."
+    },
+    {
+     "label": "Nanoparticles seen",
+     "text": "Barber and Freestone used transmission electron microscopy in 1990 and found silver-gold alloy particles dispersed through the glass, typically tens of nanometres across."
+    },
+    {
+     "label": "Trace metals",
+     "text": "Chemical studies found only minute amounts of silver and gold, often estimated at about 330 and 40 parts per million respectively."
+    },
+    {
+     "label": "Cutter awareness",
+     "text": "Glass behind the figures was thinned and a colour variation was used around Lycurgus, suggesting the maker noticed and exploited the optical effect."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Deliberate Roman nanotechnology",
+     "assessment": "Partly supported. The effect is real and was probably recognised, but deliberate control at nanoparticle scale is not proven."
+    },
+    {
+     "title": "Fortunate accident, then skilled use",
+     "assessment": "Plausible and consistent with tiny concentrations and variation among surviving dichroic fragments."
+    },
+    {
+     "title": "Heat treatment formed the particles",
+     "assessment": "Strong as a mechanism. It explains how particles formed without requiring makers to add ready-made nanoparticles."
+    }
+   ],
+   "text": "The Lycurgus Cup changes colour because its glass contains tiny particles of a silver and gold alloy. Lit from the front, the fourth-century Roman vessel appears opaque jade green. Lit from behind, the same glass glows translucent red. The British Museum, which acquired the cup in 1958 and displays "
+  },
+  {
+   "slug": "uss-cyclops-disappearance",
+   "title": "USS Cyclops: The Navy Ship That Never Arrived",
+   "dek": "USS Cyclops left Barbados for Baltimore on 4 March 1918 with about 306 people and manganese ore. No distress call, wreckage or confirmed wreck has ever been found.",
+   "category": "ocean-mysteries",
+   "categoryName": "Ocean Mysteries",
+   "secondary": [
+    "unsolved-disappearances",
+    "historical-mysteries"
+   ],
+   "country": "United States",
+   "year": 1918,
+   "era": "First World War, 1918",
+   "trust": "Still Unexplained",
+   "tags": [
+    "USS Cyclops",
+    "ocean mysteries",
+    "missing ships",
+    "First World War",
+    "Bermuda Triangle claims",
+    "Proteus class",
+    "manganese ore"
+   ],
+   "published": "2026-12-30",
+   "reading": 6,
+   "url": "/articles/uss-cyclops-disappearance/",
+   "image": "/assets/img/uss-cyclops-disappearance.svg",
+   "alt": "Illustrated cover art for USS Cyclops: The Navy Ship That Never Arrived",
+   "evidence": [
+    {
+     "label": "Last confirmed departure",
+     "text": "Cyclops left Barbados for Baltimore on 4 March 1918 and was expected around 13 March. She never arrived."
+    },
+    {
+     "label": "Dense cargo",
+     "text": "She carried about 10,800 long tons of manganese ore, far denser than coal and at the limit described in ship summaries."
+    },
+    {
+     "label": "Damaged engine",
+     "text": "Before leaving Rio, Worley reported a cracked cylinder in the starboard engine, reducing available power for the voyage home."
+    },
+    {
+     "label": "No enemy evidence",
+     "text": "German denials, British intelligence checks and later German record reviews produced no evidence of a submarine or raider attack."
+    },
+    {
+     "label": "Sister ships lost",
+     "text": "Proteus and Nereus, two sister colliers sold into civilian service, vanished in late 1941 while carrying bauxite ore, strengthening concern about the class under dense loads."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Structural failure in heavy weather",
+     "assessment": "Most plausible on current evidence, supported indirectly by the 1941 sister-ship losses, but unproven without the wreck."
+    },
+    {
+     "title": "German submarine or raider",
+     "assessment": "Weak. No German claim or record supporting an attack has been found, and intelligence checks found no evidence."
+    },
+    {
+     "title": "Bermuda Triangle forces",
+     "assessment": "Unsupported. The label came decades later, the sinking position is unknown, and ordinary maritime hazards fit the record better."
+    }
+   ],
+   "text": "USS Cyclops left Barbados on 4 March 1918, bound for Baltimore with manganese ore and about 306 crew and passengers, and never arrived. No confirmed distress call was received, no wreckage was identified, and no wreck has been found. The United States Navy declared the collier lost with all hands on"
+  },
+  {
+   "slug": "derinkuyu-underground-city",
+   "title": "Derinkuyu Underground City: The Refuge Beneath Cappadocia",
+   "dek": "Beneath Cappadocia, Derinkuyu descends about 85 metres through rock-cut rooms, chapels and stone doors. Who dug it first, and why was it forgotten?",
+   "category": "archaeological-mysteries",
+   "categoryName": "Archaeological Mysteries",
+   "secondary": [
+    "mysterious-structures",
+    "strange-places"
+   ],
+   "country": "Turkey",
+   "year": -700,
+   "era": "Iron Age origins to Byzantine era",
+   "trust": "Historical Record",
+   "tags": [
+    "Derinkuyu",
+    "Cappadocia",
+    "underground city",
+    "Turkey",
+    "Byzantine refuge",
+    "archaeology"
+   ],
+   "published": "2026-12-30",
+   "reading": 6,
+   "url": "/articles/derinkuyu-underground-city/",
+   "image": "/assets/img/derinkuyu-underground-city.svg",
+   "alt": "Illustrated cover art for Derinkuyu Underground City: The Refuge Beneath Cappadocia",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The complex descends about 85 metres and contains rock-cut stables, cellars, storage rooms, refectories and chapels. Its scale and layout are observable today in the cleared visitor route."
+    },
+    {
+     "label": "Historical Record",
+     "text": "UNESCO names Derinkuyu as a subterranean town used as a refuge against Arab invasions, within the Cappadocia World Heritage property inscribed in 1985."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Rolling stone doors, ventilation shafts and a deep well shaft show deliberate defensive and life-support design, not accidental caverns."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Cappadocian Greek inhabitants still used underground chambers into the early twentieth century. After the 1923 population exchange between Greece and Turkey, those communities left and knowledge of the entrances faded."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Popular retellings add details such as a named discoverer or lost chickens leading to the entrance. Those details are not needed for the documented 1963 basement-wall rediscovery and should be treated as folklore unless sourced."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Phrygian beginnings, later expansion",
+     "assessment": "Plausible and widely repeated, but the first phase remains hard to prove because later cutting removed or altered earlier work."
+    },
+    {
+     "title": "Mainly Byzantine refuge city",
+     "assessment": "Best supported for the mature city. UNESCO and historical accounts agree on refuge use, even where they differ on origins."
+    },
+    {
+     "title": "Extraterrestrial or lost-civilisation builders",
+     "assessment": "Popular Theory with no supporting archaeological evidence. Soft tuff, hand tools, centuries of labour and known refuge needs explain the work without it."
+    }
+   ],
+   "text": "Derinkuyu is a real underground city in Cappadocia, Turkey, not a legend. Cut into soft volcanic tuff beneath the modern town of the same name, it descends about 85 metres, or 280 feet, through levels of rooms, stables, cellars, chapels and tunnels. HISTORY reports that it could house up to 20,000 p"
+  },
+  {
+   "slug": "kryptos-sculpture-code",
+   "title": "Kryptos: The CIA Sculpture Code Found but Not Solved",
+   "dek": "At CIA headquarters, Kryptos hid four coded messages in copper. Three were cracked in the 1990s. The fourth was found in an archive, yet remains unsolved.",
+   "category": "codes-secret-messages",
+   "categoryName": "Unsolved Codes & Secret Messages",
+   "secondary": [
+    "historical-documents"
+   ],
+   "country": "United States",
+   "year": 1990,
+   "era": "Contemporary, 1990 to present",
+   "trust": "Still Unexplained",
+   "tags": [
+    "Kryptos",
+    "K4",
+    "CIA",
+    "Jim Sanborn",
+    "unsolved cipher",
+    "cryptography"
+   ],
+   "published": "2026-12-30",
+   "reading": 6,
+   "url": "/articles/kryptos-sculpture-code/",
+   "image": "/assets/img/kryptos-sculpture-code.svg",
+   "alt": "Illustrated cover art for Kryptos: The CIA Sculpture Code Found but Not Solved",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The CIA records the dedication date as 3 November 1990, the copper screen at 1,735 letters, and K4 as a 97-character message that had not been broken by cryptanalysis."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Three passages were solved in the 1990s, first inside the CIA in 1998 and then publicly by Jim Gillogly in 1999."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Sanborn confirmed four K4 plaintext anchors between 2010 and 2020: EAST, NORTHEAST, BERLIN and CLOCK, at stated positions."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Scientific American reported in October 2025 that Kobek and Byrne found the K4 plaintext in Smithsonian archives, Sanborn confirmed it, and the files were sealed for 50 years at his request."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "RR Auction reported the complete Sanborn Kryptos archive sold for $962,500 on 20 November 2025, including handwritten K4 plaintext and the original coding system."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A deliberately hard final cipher",
+     "assessment": "Best supported. The CIA itself says K4 uses a more difficult cryptographic code, and no verified public method has appeared."
+    },
+    {
+     "title": "The plaintext alone ends the mystery",
+     "assessment": "Incorrect by cryptographic standards. Scientific American notes a solution must show how the text was decoded from the ciphertext. Knowing the words is not showing the method."
+    },
+    {
+     "title": "A fifth passage completes the work",
+     "assessment": "Documented as part of the sale, but its content is unpublished. Any claim about what K5 says is Unverified Report until released."
+    }
+   ],
+   "text": "Kryptos is an encrypted sculpture at CIA headquarters in Langley, Virginia, and its final passage, K4, is still not solved in the way cryptographers mean. Artist Jim Sanborn dedicated the work on 3 November 1990. Three of its four coded messages were cracked in the 1990s. The fourth, only 97 charact"
   }
  ]
 }
