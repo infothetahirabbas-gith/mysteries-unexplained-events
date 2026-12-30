@@ -529,7 +529,7 @@ def article_page(a, arts, counts):
        "datePublished":pub_of(a),"dateModified":pub_of(a),"mainEntityOfPage":BASE+f"/articles/{a['slug']}/",
        "articleSection":cat["name"],"keywords":", ".join(a["tags"])},
       {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":f["q"],"acceptedAnswer":{"@type":"Answer","text":f["a"]}} for f in a["faqs"]]}]}
-    title_tag = a["title"] if len(a["title"]) > 55 else f"{a['title']} | {SITE_PLAIN}"
+    title_tag = a["title"] if len(a["title"]) > 30 else f"{a['title']} | {SITE_PLAIN}"
     return page(title_tag, a["dek"], f"/articles/{a['slug']}/", body, counts,
                 schema=schema, og_image=f"/assets/img/{a['slug']}.svg", og_type="article")
 def articles_index(arts, counts):
