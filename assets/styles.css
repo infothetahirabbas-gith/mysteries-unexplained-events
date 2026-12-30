@@ -279,3 +279,10 @@ h2[id],.explain[id]{scroll-margin-top:96px}
 .toc-dropdown a:hover{color:var(--gold)}
 .toc-dropdown a:focus-visible,.toc-dropdown summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
 .toc-side{position:sticky;top:96px}
+
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+.faq-icon{flex:0 0 auto;font-size:1.3rem;line-height:1;color:var(--gold)}
+.faq-icon::before{content:"+"}
+.faq details[open] .faq-icon::before{content:"\2212"}

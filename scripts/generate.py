@@ -4,6 +4,7 @@ Reads data-src/pack*.json, writes the full site into the project root.
 SITE_BASE env sets canonical domain (updated after first Vercel deploy if needed).
 """
 import json, os, html, hashlib, math, shutil, glob, re
+from urllib.parse import quote_plus
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -184,7 +185,7 @@ def footer():
 <a class="btn small ghost" href="/cookie-policy/">Cookie policy</a></div></div>
 <button class="to-top" type="button" data-to-top aria-label="Back to top">&#8593;</button>
 <script src="/assets/app.js" defer></script>'''
-def page(title, desc, path, body, counts, schema=None, noindex=False, og_image="/assets/img/hero.svg"):
+def page(title, desc, path, body, counts, schema=None, noindex=False, og_image="/assets/img/hero.svg", og_type="website"):
     robots='<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow">'
     ld=""
     if schema:
@@ -198,7 +199,7 @@ def page(title, desc, path, body, counts, schema=None, noindex=False, og_image="
 <meta name="description" content="{esc(desc[:300])}">
 {robots}
 <link rel="canonical" href="{BASE}{path}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="{SITE_PLAIN}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc[:300])}">
@@ -235,7 +236,7 @@ def breadcrumb_schema(items):
 def card(a, more=False):
     cat=CAT[a["category"]]
     return f'''<article class="card reveal" {'data-more-item' if more else ''}>
-<a class="thumb" href="/articles/{a["slug"]}/"><img src="/assets/img/{a["slug"]}.svg" alt="Illustrated cover art for {esc(a["title"])}" loading="lazy" width="640" height="400"></a>
+<a class="thumb" href="/articles/{a["slug"]}/" aria-label="Read: {esc(a["title"])}"><img src="/assets/img/{a["slug"]}.svg" alt="Illustrated cover art for {esc(a["title"])}" loading="lazy" width="640" height="400"></a>
 <div class="pad"><div><span class="chip">{esc(cat["name"])}</span> <span class="chip trust">{esc(a["trust_label"])}</span></div>
 <h3><a href="/articles/{a["slug"]}/">{esc(a["title"])}</a></h3><p>{esc(a["dek"])}</p>
 <div class="foot"><span class="meta">{pub_h(a)} &middot; {reading(a)} min read &middot; {esc(a["era_label"])}</span>
@@ -243,7 +244,7 @@ def card(a, more=False):
 def list_row(a, rank=None):
     num=f'<div class="rank-num" aria-hidden="true">{rank}</div>' if rank else ""
     return f'''<div class="list-row reveal">{num}
-<a href="/articles/{a["slug"]}/"><img src="/assets/img/{a["slug"]}.svg" alt="Illustrated cover art for {esc(a["title"])}" loading="lazy" width="220" height="156"></a>
+<a href="/articles/{a["slug"]}/" aria-label="Read: {esc(a["title"])}"><img src="/assets/img/{a["slug"]}.svg" alt="Illustrated cover art for {esc(a["title"])}" loading="lazy" width="220" height="156"></a>
 <div><span class="chip">{esc(CAT[a["category"]]["name"])}</span> <span class="chip trust">{esc(a["trust_label"])}</span>
 <h3><a href="/articles/{a["slug"]}/">{esc(a["title"])}</a></h3><p>{esc(a["dek"])}</p>
 <p class="meta" style="margin-top:6px">{esc(a["country"])} &middot; {esc(a["era_label"])} &middot; {reading(a)} min read</p></div></div>'''
@@ -284,7 +285,7 @@ def homepage(arts, counts):
     ticker="".join(f'<span><b>{esc(CAT[s]["name"])}</b> {counts[s]} investigations</span>' for s,_,_,_,_ in CATEGORIES)
     cat_cards=""
     for slug,name,desc,motif,subs in CATEGORIES:
-        cat_cards+=f'''<a class="cat-card reveal" href="/mysteries/{slug}/">
+        cat_cards+=f'''<a class="cat-card reveal" href="/mysteries/{slug}/" aria-label="Explore {esc(name)}">
 <img src="/assets/img/category-{slug}.svg" alt="Illustrated cover art for {esc(name)}" loading="lazy" width="640" height="400">
 <span class="pad"><h3>{esc(name)}</h3><p>{esc(desc)}</p><span class="count">{counts[slug]} investigations &middot; Explore</span></span></a>'''
     body=f'''
@@ -412,7 +413,7 @@ def hub_page(slug, arts, counts):
 <div><div class="kicker">Editorial selection</div><h2>Popular in This Hub</h2>
 {"".join(list_row(a) for a in popular)}</div>
 <div class="faq"><div class="kicker">Questions</div><h2>Hub FAQ</h2>
-{"".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q,a in faqs)}
+{"".join(f'<details><summary><span>{esc(q)}</span><span class="faq-icon" aria-hidden="true"></span></summary><p>{esc(a)}</p></details>' for q,a in faqs)}
 <h3 style="margin-top:26px">Related hubs</h3>
 <p>{" &middot; ".join(f'<a href="/mysteries/{s}/" style="color:var(--gold)">{esc(n)}</a>' for s,n,d,m,sub in related)}</p>
 </div></div></section></div>
@@ -424,7 +425,7 @@ def hub_page(slug, arts, counts):
 def mysteries_index(arts, counts):
     cards=""
     for slug,name,desc,motif,subs in CATEGORIES:
-        cards+=f'''<a class="cat-card reveal" href="/mysteries/{slug}/">
+        cards+=f'''<a class="cat-card reveal" href="/mysteries/{slug}/" aria-label="Explore {esc(name)}">
 <img src="/assets/img/category-{slug}.svg" alt="Illustrated cover art for {esc(name)}" loading="lazy" width="640" height="400">
 <span class="pad"><h3>{esc(name)}</h3><p>{esc(desc)}</p><span class="count">{counts[slug]} investigations &middot; Explore</span></span></a>'''
     body=f'''<div class="wrap page-head">{crumbs([("Mysteries",None)])}
@@ -451,9 +452,9 @@ def article_page(a, arts, counts):
     evidence="".join(f'<li><span class="chip trust">{esc(e["label"])}</span> {esc(e["text"])}</li>' for e in a["evidence"])
     explains="".join(f'<div class="explain" id="{heading_id(e["title"])}"><h3>{esc(e["title"])}</h3><p>{esc(e["text"])}</p><p class="verdict">Our assessment: {esc(e["assessment"])}</p></div>' for e in a["explanations"])
     timeline="".join(f'<div><b>{esc(t["when"])}</b><p>{esc(t["what"])}</p></div>' for t in a["timeline"])
-    faqs="".join(f'<details><summary>{esc(f["q"])}</summary><p>{esc(f["a"])}</p></details>' for f in a["faqs"])
+    faqs="".join(f'<details><summary><span>{esc(f["q"])}</span><span class="faq-icon" aria-hidden="true"></span></summary><p>{esc(f["a"])}</p></details>' for f in a["faqs"])
     refs="".join((f'<li><a href="{esc(r["url"])}" rel="noopener" target="_blank" style="color:var(--gold)">{esc(r["name"])}</a></li>' if isinstance(r,dict) else f"<li>{esc(r)}</li>") for r in a["references"])
-    tags=" ".join(f'<a class="chip trust" href="/search/?q={esc(t)}">{esc(t)}</a>' for t in a["tags"])
+    tags=" ".join(f'<a class="chip trust" href="/search/?q={quote_plus(t)}">{esc(t)}</a>' for t in a["tags"])
     toc_items=""
     for i,t in toc:
         toc_items+=f'<li><a href="#{i}">{esc(t)}</a>'
@@ -477,8 +478,8 @@ def article_page(a, arts, counts):
 <button type="button" data-copy-link>Copy link</button>
 <a class="chip trust" href="/discover/" style="align-self:center">Evidence vs theory tool</a>
 </div>
-<figure class="featured-img"><img src="/assets/img/{a["slug"]}.svg" alt="Illustrated cover art for {esc(a["title"])}" width="1200" height="570" fetchpriority="high">
-<figcaption>Cover illustration created for {SITE}. Original artwork in gold on dark tones, not a photograph of the event. Trust label: {esc(a["trust_label"])}.</figcaption></figure>
+<figure class="featured-img"><img src="/assets/img/{a["slug"]}.svg" alt="Illustrated cover art for {esc(a["title"])}" width="1200" height="570" loading="eager" fetchpriority="high">
+<figcaption>Cover illustration: original artwork created for {SITE} by the Mysteries Editorial Desk, in gold on dark tones. Not a photograph of the event. Trust label: {esc(a["trust_label"])}.</figcaption></figure>
 <nav aria-label="Table of Contents"><details class="toc-dropdown">
 <summary><span>Table of Contents</span><span class="toc-arrow" aria-hidden="true">&#9662;</span></summary>
 <ol>{toc_items}</ol></details></nav>
@@ -528,8 +529,9 @@ def article_page(a, arts, counts):
        "datePublished":pub_of(a),"dateModified":pub_of(a),"mainEntityOfPage":BASE+f"/articles/{a['slug']}/",
        "articleSection":cat["name"],"keywords":", ".join(a["tags"])},
       {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":f["q"],"acceptedAnswer":{"@type":"Answer","text":f["a"]}} for f in a["faqs"]]}]}
-    return page(f"{a['title']} | {SITE_PLAIN}", a["dek"], f"/articles/{a['slug']}/", body, counts,
-                schema=schema, og_image=f"/assets/img/{a['slug']}.svg")
+    title_tag = a["title"] if len(a["title"]) > 55 else f"{a['title']} | {SITE_PLAIN}"
+    return page(title_tag, a["dek"], f"/articles/{a['slug']}/", body, counts,
+                schema=schema, og_image=f"/assets/img/{a['slug']}.svg", og_type="article")
 def articles_index(arts, counts):
     cat_opts='<option value="">All categories</option>'+"".join(f'<option value="{s}">{esc(n)}</option>' for s,n,d,m,sub in CATEGORIES)
     trust_opts='<option value="">All trust labels</option>'+"".join(f'<option>{t}</option>' for t in
