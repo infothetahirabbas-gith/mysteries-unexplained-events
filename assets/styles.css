@@ -286,3 +286,5 @@ h2[id],.explain[id]{scroll-margin-top:96px}
 .faq-icon{flex:0 0 auto;font-size:1.3rem;line-height:1;color:var(--gold)}
 .faq-icon::before{content:"+"}
 .faq details[open] .faq-icon::before{content:"\2212"}
+
+.table-wrap{overflow-x:auto;margin:18px 0}.table-wrap table{border-collapse:collapse;width:100%;min-width:560px}.table-wrap caption{text-align:left;font-weight:700;padding:8px 0}.table-wrap th,.table-wrap td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}.table-wrap thead th{background:rgba(201,162,39,.12)}

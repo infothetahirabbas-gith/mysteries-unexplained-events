@@ -450,6 +450,12 @@ def article_page(a, arts, counts):
          ("explanations","Leading explanations"),("timeline","Timeline"),("remains","What remains unexplained"),
          ("conclusion","Conclusion"),("faqs","FAQs"),("references","References")]
     evidence="".join(f'<li><span class="chip trust">{esc(e["label"])}</span> {esc(e["text"])}</li>' for e in a["evidence"])
+    tbl=a.get("table")
+    table_html=""
+    if tbl:
+        head="".join(f'<th scope="col">{esc(h)}</th>' for h in tbl["headers"])
+        rows="".join("<tr>"+"".join((f'<th scope="row">{esc(c)}</th>' if j==0 else f"<td>{esc(c)}</td>") for j,c in enumerate(r))+"</tr>" for r in tbl["rows"])
+        table_html=f'<div class="table-wrap"><table><caption>{esc(tbl["caption"])}</caption><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>' 
     explains="".join(f'<div class="explain" id="{heading_id(e["title"])}"><h3>{esc(e["title"])}</h3><p>{esc(e["text"])}</p><p class="verdict">Our assessment: {esc(e["assessment"])}</p></div>' for e in a["explanations"])
     timeline="".join(f'<div><b>{esc(t["when"])}</b><p>{esc(t["what"])}</p></div>' for t in a["timeline"])
     faqs="".join(f'<details><summary><span>{esc(f["q"])}</span><span class="faq-icon" aria-hidden="true"></span></summary><p>{esc(f["a"])}</p></details>' for f in a["faqs"])
@@ -493,6 +499,7 @@ def article_page(a, arts, counts):
 <h2 id="evidence">Evidence and Documented Facts</h2>
 <p>Each point below carries a trust label, so you can see exactly how strong the record is.</p>
 <div class="evidence-box"><ul>{evidence}</ul></div>
+{table_html}
 <h2 id="explanations">Leading Explanations</h2>
 <p>Explanations are weighed fairly, including established scientific and historical accounts where they exist.</p>
 <div class="explain-grid">{explains}</div>

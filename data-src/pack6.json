@@ -1230,6 +1230,36 @@
    "unsolved cipher",
    "cryptography"
   ],
-  "published": "2026-12-30"
+  "published": "2026-12-30",
+  "table": {
+   "caption": "Kryptos passages: what is solved, what is only recovered",
+   "headers": [
+    "Passage",
+    "Status",
+    "How we know"
+   ],
+   "rows": [
+    [
+     "K1 and K2",
+     "Solved in the 1990s",
+     "Keyed Vigenere ciphers, solved by NSA, CIA and public cryptanalysts"
+    ],
+    [
+     "K3",
+     "Solved in the 1990s",
+     "Transposition cipher, adapted from Howard Carter account of Tutankhamun tomb"
+    ],
+    [
+     "K4 (97 characters)",
+     "Plaintext recovered in 2025, cipher not broken",
+     "Found in artist papers at the Smithsonian Archives of American Art, confirmed by Jim Sanborn"
+    ],
+    [
+     "K5",
+     "Unpublished",
+     "Announced with the 2025 archive auction, not released to the public"
+    ]
+   ]
+  }
  }
 ]
