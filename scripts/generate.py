@@ -93,13 +93,35 @@ def motif_svg(motif,accent):
 def art_svg(seed, motif, title):
     h=int(hashlib.md5(seed.encode()).hexdigest()[:6],16)
     a,b,accent=PALETTES[h%len(PALETTES)]
+    clean=title.replace("Illustrated cover art for ","")
+    words=clean.split()
+    lines=[]; cur=""
+    for w in words:
+        if len(cur)+len(w)+1>34 and cur:
+            lines.append(cur); cur=w
+        else:
+            cur=(cur+" "+w).strip()
+    if cur: lines.append(cur)
+    lines=lines[:3]
+    if len(lines)==3 and len(" ".join(words))>sum(len(x) for x in lines)+2:
+        lines[2]=lines[2].rstrip(".")+"..."
+    title_svg="".join(f'<text x="72" y="{596+i*44}" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#F5F1E8">{esc(line)}</text>' for i,line in enumerate(lines))
+    hills="".join(f'<path d="M0 {700-i*46} Q {240+h%160} {640-i*52} 600 {692-i*44} T 1200 {676-i*48} V750 H0 Z" fill="#0B0C0F" opacity="{0.16+i*0.14}"/>' for i in range(3))
+    rings="".join(f'<circle cx="{930-(h%180)}" cy="215" r="{86+i*54}" fill="none" stroke="{accent}" stroke-width="1.6" opacity="{0.34-i*0.08}"/>' for i in range(3))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="{esc(title)}">
 <title>{esc(title)}</title>
 <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{b}"/><stop offset="1" stop-color="{a}"/></linearGradient>
-<radialGradient id="v" cx=".5" cy=".42" r=".85"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient></defs>
-<rect width="1200" height="750" fill="url(#g)"/>{stars(seed)}
+<radialGradient id="glow" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="{accent}" stop-opacity=".28"/><stop offset="1" stop-color="{accent}" stop-opacity="0"/></radialGradient>
+<radialGradient id="v" cx=".5" cy=".42" r=".85"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient>
+<linearGradient id="band" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#g)"/>{stars(seed,46)}
 <circle cx="{180+h%840}" cy="150" r="52" fill="#F5F1E8" opacity=".9"/><circle cx="{205+h%840}" cy="138" r="46" fill="{b}" opacity=".55"/>
-{motif_svg(motif,accent)}<rect width="1200" height="750" fill="url(#v)"/>
+{rings}<rect width="1200" height="750" fill="url(#glow)"/>
+{motif_svg(motif,accent)}{hills}<rect width="1200" height="750" fill="url(#v)"/>
+<rect x="0" y="500" width="1200" height="250" fill="url(#band)"/>
+<rect x="72" y="540" width="64" height="4" fill="{accent}"/>
+<text x="72" y="532" font-family="Verdana, sans-serif" font-size="17" letter-spacing="4" fill="{accent}">EVIDENCE FIRST INVESTIGATION</text>
+{title_svg}
 <rect x="26" y="26" width="1148" height="698" fill="none" stroke="{accent}" stroke-width="2" opacity=".35"/></svg>'''
 def hero_svg():
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Moonlit mountains, sea and signal rings illustration">
@@ -446,16 +468,39 @@ def article_page(a, arts, counts):
     related=[x for x in arts if x["slug"]!=a["slug"] and (x["category"]==a["category"] or a["category"] in x.get("secondary",[]) or x["category"] in a.get("secondary",[]))][:3]
     if len(related)<3:
         related+= [x for x in arts if x not in related and x["slug"]!=a["slug"]][:3-len(related)]
-    toc=[("background","Background"),("what-happened","What happened"),("evidence","Evidence and documented facts"),
-         ("explanations","Leading explanations"),("timeline","Timeline"),("remains","What remains unexplained"),
-         ("conclusion","Conclusion"),("faqs","FAQs"),("references","References")]
+    _h=int(hashlib.md5(a["slug"].encode()).hexdigest()[:6],16)
+    _short=a["title"].split(":")[0].strip()
+    _place=a.get("country","")
+    _era=a.get("era_label","")
+    _bg=[f"Setting the scene: {_place}, {_era}",f"The world behind {_short}","Background: place, period and people",f"Before the mystery: {_place} in context"][_h%4]
+    _wh=[f"What the record says happened","The events, in order",f"{_short}: what happened",f"Reconstructing the {_era} events"][(_h//4)%4]
+    _ev=["Evidence, labelled by strength","What is documented, and how firmly","The evidence file","Facts first: the documented record"][(_h//16)%4]
+    _ex=["Leading explanations, weighed","Theories against the evidence","How investigators explain it","Explanations and their weak points"][(_h//64)%4]
+    _tl=[f"Timeline: {_short}","Key dates in the record","Chronology of the case","From first report to today"][(_h//256)%4]
+    _rm=["What remains unexplained","The open questions","What nobody has settled yet","Still unanswered"][(_h//1024)%4]
+    _cc=["Our conclusion","The bottom line","Verdict on the evidence","Where the record leaves us"][(_h//4096)%4]
+    _heads={"background":_bg,"what-happened":_wh,"evidence":_ev,"explanations":_ex,"timeline":_tl,"remains":_rm,"conclusion":_cc,"faqs":"Frequently Asked Questions","references":"References and Further Reading"}
+    _order=["background","what-happened","evidence","explanations","timeline","remains","conclusion","faqs","references"]
+    if _h%3==0:
+        _order=["background","what-happened","timeline","evidence","explanations","remains","conclusion","faqs","references"]
+    elif _h%3==1:
+        _order=["what-happened","background","evidence","timeline","explanations","remains","conclusion","faqs","references"]
+    toc=[(i,_heads[i]) for i in _order]
     evidence="".join(f'<li><span class="chip trust">{esc(e["label"])}</span> {esc(e["text"])}</li>' for e in a["evidence"])
     tbl=a.get("table")
     table_html=""
     if tbl:
         head="".join(f'<th scope="col">{esc(h)}</th>' for h in tbl["headers"])
         rows="".join("<tr>"+"".join((f'<th scope="row">{esc(c)}</th>' if j==0 else f"<td>{esc(c)}</td>") for j,c in enumerate(r))+"</tr>" for r in tbl["rows"])
-        table_html=f'<div class="table-wrap"><table><caption>{esc(tbl["caption"])}</caption><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>' 
+        table_html=f'<div class="table-wrap"><table><caption>{esc(tbl["caption"])}</caption><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+    _labels={}
+    for e in a["evidence"]:
+        _labels[e["label"]]=_labels.get(e["label"],0)+1
+    _glance=[("Category",cat["name"]),("Locality",a.get("country","")),("Era",a.get("era_label","")),("Trust label",a.get("trust_label","")),("Published",pub_h(a))]
+    _grow="".join(f'<tr><th scope="row">{esc(k)}</th><td>{esc(v)}</td></tr>' for k,v in _glance if v)
+    _erow="".join(f'<tr><th scope="row">{esc(k)}</th><td>{v} point{"s" if v!=1 else ""}</td></tr>' for k,v in sorted(_labels.items()))
+    table_html+=f'<div class="table-wrap"><table><caption>{esc(_short)} at a glance</caption><thead><tr><th scope="col">Detail</th><th scope="col">Record</th></tr></thead><tbody>{_grow}</tbody></table></div>'
+    table_html+=f'<div class="table-wrap"><table><caption>Evidence in this investigation, by trust label</caption><thead><tr><th scope="col">Trust label</th><th scope="col">Count</th></tr></thead><tbody>{_erow}</tbody></table></div><p>Trust labels show how firm each point is. Documented facts and historical records carry more weight than unverified reports or popular theories.</p>'
     explains="".join(f'<div class="explain" id="{heading_id(e["title"])}"><h3>{esc(e["title"])}</h3><p>{esc(e["text"])}</p><p class="verdict">Our assessment: {esc(e["assessment"])}</p></div>' for e in a["explanations"])
     timeline="".join(f'<div><b>{esc(t["when"])}</b><p>{esc(t["what"])}</p></div>' for t in a["timeline"])
     faqs="".join(f'<details><summary><span>{esc(f["q"])}</span><span class="faq-icon" aria-hidden="true"></span></summary><p>{esc(f["a"])}</p></details>' for f in a["faqs"])
@@ -467,6 +512,16 @@ def article_page(a, arts, counts):
         if i=="explanations" and a["explanations"]:
             toc_items+="<ul>"+"".join(f'<li><a href="#{heading_id(e["title"])}">{esc(e["title"])}</a></li>' for e in a["explanations"])+"</ul>"
         toc_items+="</li>"
+    _sec={
+      "background":f'<h2 id="background">{esc(_heads["background"])}</h2><p>{esc(a["background"])}</p>',
+      "what-happened":f'<h2 id="what-happened">{esc(_heads["what-happened"])}</h2><p>{esc(a["what_happened"])}</p>',
+      "evidence":f'<h2 id="evidence">{esc(_heads["evidence"])}</h2><p>Each point below carries a trust label, so you can see exactly how strong the record is.</p><div class="evidence-box"><ul>{evidence}</ul></div>{table_html}',
+      "explanations":f'<h2 id="explanations">{esc(_heads["explanations"])}</h2><p>Explanations are weighed fairly, including established scientific and historical accounts where they exist.</p><div class="explain-grid">{explains}</div>',
+      "timeline":f'<h2 id="timeline">{esc(_heads["timeline"])}</h2><div class="timeline">{timeline}</div>',
+      "remains":f'<h2 id="remains">{esc(_heads["remains"])}</h2><p>{esc(a["remains"])}</p>',
+      "conclusion":f'<h2 id="conclusion">{esc(_heads["conclusion"])}</h2><p>{esc(a["conclusion"])}</p>',
+    }
+    _sections_html="".join(_sec[i] for i in _order if i in _sec)
     pn=""
     if prev_a: pn+=f'<a href="/articles/{prev_a["slug"]}/"><small>Previous investigation</small><h3>{esc(prev_a["title"])}</h3></a>'
     if next_a: pn+=f'<a href="/articles/{next_a["slug"]}/"><small>Next investigation</small><h3>{esc(next_a["title"])}</h3></a>'
@@ -494,18 +549,7 @@ def article_page(a, arts, counts):
 <article class="article-body">
 <p class="intro">{esc(a["intro"])}</p>
 {ad_slot()}
-<h2 id="background">Background</h2><p>{esc(a["background"])}</p>
-<h2 id="what-happened">What Happened</h2><p>{esc(a["what_happened"])}</p>
-<h2 id="evidence">Evidence and Documented Facts</h2>
-<p>Each point below carries a trust label, so you can see exactly how strong the record is.</p>
-<div class="evidence-box"><ul>{evidence}</ul></div>
-{table_html}
-<h2 id="explanations">Leading Explanations</h2>
-<p>Explanations are weighed fairly, including established scientific and historical accounts where they exist.</p>
-<div class="explain-grid">{explains}</div>
-<h2 id="timeline">Timeline</h2><div class="timeline">{timeline}</div>
-<h2 id="remains">What Remains Unexplained</h2><p>{esc(a["remains"])}</p>
-<h2 id="conclusion">Conclusion</h2><p>{esc(a["conclusion"])}</p>
+{_sections_html}
 <div class="feedback" data-feedback="{a["slug"]}"><strong>Was this investigation helpful?</strong>
 <button type="button" data-value="helpful">Helpful</button>
 <button type="button" data-value="not-helpful">Not helpful</button>
