@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "categories": [
   {
    "slug": "historical-mysteries",
    "name": "Historical Mysteries",
    "description": "Lost colonies, vanished expeditions and events the record never fully closed.",
-   "count": 15
+   "count": 18
   },
   {
    "slug": "unsolved-disappearances",
    "name": "Unsolved Disappearances",
    "description": "People, ships and aircraft that vanished, examined through records and evidence.",
-   "count": 8
+   "count": 9
   },
   {
    "slug": "paranormal-ghost-mysteries",
    "name": "Paranormal & Ghost Mysteries",
    "description": "Hauntings and poltergeist claims, with personal accounts separated from verified evidence.",
-   "count": 7
+   "count": 9
   },
   {
    "slug": "ufo-alien-mysteries",
@@ -35,7 +35,7 @@
    "slug": "scientific-phenomena",
    "name": "Unexplained Scientific Phenomena",
    "description": "Natural events science is still measuring, from ball lightning to glowing valleys.",
-   "count": 12
+   "count": 16
   },
   {
    "slug": "ancient-technology",
@@ -47,79 +47,79 @@
    "slug": "ocean-mysteries",
    "name": "Ocean Mysteries",
    "description": "Ghost ships, deep sounds and disappearances in the world's oceans.",
-   "count": 9
+   "count": 10
   },
   {
    "slug": "archaeological-mysteries",
    "name": "Archaeological Mysteries",
    "description": "Sites and artefacts that changed what we thought ancient people could do.",
-   "count": 12
+   "count": 14
   },
   {
    "slug": "codes-secret-messages",
    "name": "Unsolved Codes & Secret Messages",
    "description": "Ciphers, manuscripts and messages that resisted codebreakers for decades.",
-   "count": 5
+   "count": 7
   },
   {
    "slug": "mysterious-deaths",
    "name": "Mysterious Deaths & Unsolved Cases",
    "description": "Deaths that remain contested, covered respectfully and without gore.",
-   "count": 4
+   "count": 5
   },
   {
    "slug": "time-anomalies",
    "name": "Time Travel & Time Anomalies",
    "description": "Time slip reports, calendar puzzles and what physics actually allows.",
-   "count": 4
+   "count": 5
   },
   {
    "slug": "mysterious-creatures",
    "name": "Mysterious Creatures",
    "description": "Legendary animals beside real species once thought extinct or imaginary.",
-   "count": 3
+   "count": 4
   },
   {
    "slug": "secret-societies",
    "name": "Secret Societies & Hidden History",
    "description": "Real societies, their documented history, and the myths built around them.",
-   "count": 2
+   "count": 3
   },
   {
    "slug": "mysterious-structures",
    "name": "Mysterious Buildings & Structures",
    "description": "Pyramids, stone circles and megaliths, and how builders really raised them.",
-   "count": 8
+   "count": 9
   },
   {
    "slug": "human-phenomena",
    "name": "Strange Human Phenomena",
    "description": "Memory, perception and behaviour that feel impossible until studied.",
-   "count": 4
+   "count": 6
   },
   {
    "slug": "lost-treasures",
    "name": "Lost Treasures & Hidden Discoveries",
    "description": "Stolen rooms, buried hoards and searches that continue today.",
-   "count": 2
+   "count": 4
   },
   {
    "slug": "nature-mysteries",
    "name": "Mysterious Events in Nature",
    "description": "Red waterfalls, desert patterns and natural events with surprising causes.",
-   "count": 5
+   "count": 6
   },
   {
    "slug": "historical-documents",
    "name": "Mysterious Historical Documents",
    "description": "Maps, scrolls and manuscripts whose meaning is still argued over.",
-   "count": 8
+   "count": 9
   },
   {
    "slug": "modern-unexplained-events",
    "name": "Modern-Day Unexplained Events",
    "description": "Recent cases with sensors, records and unanswered questions.",
-   "count": 7
+   "count": 9
   }
  ],
  "articles": [
@@ -4008,6 +4008,704 @@
     }
    ],
    "text": "The Kryptos code is carved into an encrypted sculpture at CIA headquarters in Langley, Virginia, and its final passage, K4, is still not solved in the way cryptographers mean. Artist Jim Sanborn dedicated the work on 3 November 1990. Three of its four coded messages were cracked in the 1990s. The fo"
+  },
+  {
+   "slug": "isdal-woman-norway-1970",
+   "title": "The Isdal Woman: Norway's Unidentified Woman of 1970",
+   "dek": "Found in Bergen, Norway, in 1970, the Isdal Woman used eight aliases. Her identity is still unknown more than five decades later.",
+   "category": "mysterious-deaths",
+   "categoryName": "Mysterious Deaths & Unsolved Cases",
+   "secondary": [
+    "unsolved-disappearances",
+    "codes-secret-messages"
+   ],
+   "country": "Norway",
+   "year": 1970,
+   "era": "1970 to present",
+   "trust": "Still Unexplained",
+   "tags": [
+    "isdal woman",
+    "bergen norway",
+    "unidentified woman",
+    "cold case",
+    "eight aliases",
+    "isotope analysis"
+   ],
+   "published": "2026-12-31",
+   "reading": 7,
+   "url": "/articles/isdal-woman-norway-1970/",
+   "image": "/assets/img/isdal-woman-norway-1970.svg",
+   "alt": "Illustrated cover art for The Isdal Woman: Norway's Unidentified Woman of 1970",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "She was found in Isdalen, Bergen, Norway, on 29 November 1970. Her body was burned. The date, place and condition come from the police record. Those facts anchor every later claim about the case. Any theory that conflicts with them should be treated with caution."
+    },
+    {
+     "label": "Historical Record",
+     "text": "She had used eight aliases. Hotel and travel records showed different names at different stops. Aliases prove deliberate concealment of identity. They do not prove espionage, crime or any single motive. People hide names for many reasons, including fear, debt, shame or danger."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Labels had been removed from her belongings. This step blocked simple tracing through makers and sellers. It also fits the alias pattern. Together, the removed labels and false names show a planned effort to stay unidentified. The reason for that effort remains unknown."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Suitcases traced to Bergen station held coded notes. The notes listed dates and places in shortened form. They helped police rebuild her movements. They did not name contacts or explain her purpose. Calling them spy codes goes beyond what the notes themselves prove."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Isotope analysis suggested a childhood near the France-Germany border, possibly around Nuremberg. Tooth enamel preserves early-life chemical signals. The method gives a region, not a biography. It is a genuine scientific clue. It still needs records or relatives to become an identification."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "She took her own life, for reasons unknown",
+     "assessment": "Strongest explanation for the death itself. Weak on identity and motive."
+    },
+    {
+     "title": "She was a spy or courier",
+     "assessment": "Popular Theory. Possible in outline, unproven in every specific detail."
+    },
+    {
+     "title": "She was fleeing someone or something",
+     "assessment": "Unverified Report territory. It fits the behaviour, yet nothing confirms it."
+    },
+    {
+     "title": "She was killed by another person",
+     "assessment": "Still Unexplained only in part. The death is explained better than the identity."
+    }
+   ],
+   "text": "The Isdal Woman was found dead in Isdalen, near Bergen in Norway, on 29 November 1970. More than five decades later, nobody knows her real name. That is the short answer, and it is also the whole problem. Police found a woman who had travelled under eight different aliases. Labels had been removed f"
+  },
+  {
+   "slug": "hafele-keating-atomic-clocks-time-dilation",
+   "title": "Hafele-Keating: Atomic Clocks That Measured Time Dilation",
+   "dek": "In 1971, atomic clocks flown around the world from Washington, DC, came home disagreeing with the clock that stayed. Relativity predicted it.",
+   "category": "time-anomalies",
+   "categoryName": "Time Travel & Time Anomalies",
+   "secondary": [
+    "scientific-phenomena",
+    "historical-mysteries"
+   ],
+   "country": "United States",
+   "year": 1971,
+   "era": "1971 to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "hafele keating",
+    "atomic clocks",
+    "time dilation",
+    "relativity",
+    "washington dc",
+    "nanoseconds"
+   ],
+   "published": "2026-12-31",
+   "reading": 6,
+   "url": "/articles/hafele-keating-atomic-clocks-time-dilation/",
+   "image": "/assets/img/hafele-keating-atomic-clocks-time-dilation.svg",
+   "alt": "Illustrated cover art for Hafele-Keating: Atomic Clocks That Measured Time Dilation",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Four caesium atomic clocks flew eastward and westward around the world in 1971. They were compared with the United States Naval Observatory clock in Washington, DC. Using four clocks reduced the risk from one faulty instrument. Averaging is standard practice in precision measurement."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Eastward, the predicted offset was minus 40 nanoseconds, plus or minus 23. The measured offset was minus 59, plus or minus 10. The sign matched. The size fell within the predicted uncertainty. A loss of time was expected, and a loss was found."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Westward, the predicted offset was plus 275 nanoseconds, plus or minus 21. The measured offset was plus 273, plus or minus 7. The difference from prediction was only 2 nanoseconds. That close match made the result hard to dismiss as noise."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Two effects combined. Gravity added about plus 144 nanoseconds eastward and plus 179 westward. Motion added about minus 184 eastward and plus 96 westward. The sums give the two predictions. Height sped the clocks up. Motion and Earth rotation split the directions."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The work cost about 8,000 US dollars from the Office of Naval Research. Results appeared in Science in 1972. The low cost and clear design helped the experiment enter textbooks. Later tests improved precision. They did not overturn the finding."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Relativity predicted both shifts",
+     "assessment": "Scientific Explanation. Supported by the measured numbers in both directions."
+    },
+    {
+     "title": "Clock drift or handling error",
+     "assessment": "A fair caution in 1971. It does not explain the directional pattern."
+    },
+    {
+     "title": "The clocks travelled in time",
+     "assessment": "Popular Theory wording. The measurement is real, the label is not."
+    },
+    {
+     "title": "GPS proves the same point daily",
+     "assessment": "Documented Fact for GPS practice. It supports, but does not replace, the 1971 evidence."
+    }
+   ],
+   "text": "In October 1971, four caesium atomic clocks flew around the world. They flew eastward and westward. They came back disagreeing with a reference clock in Washington, DC, in the United States. That disagreement was the point. Joseph Hafele and Richard Keating tested a bold claim from relativity. Movin"
+  },
+  {
+   "slug": "mothman-point-pleasant-west-virginia",
+   "title": "Mothman of Point Pleasant: What Witnesses Saw in 1966",
+   "dek": "In Point Pleasant, West Virginia, witnesses reported a winged figure with red eyes in 1966. No physical evidence has ever confirmed what they saw.",
+   "category": "mysterious-creatures",
+   "categoryName": "Mysterious Creatures",
+   "secondary": [
+    "modern-unexplained-events",
+    "paranormal-ghost-mysteries"
+   ],
+   "country": "United States (Point Pleasant, West Virginia)",
+   "year": 1966,
+   "era": "1966 to 1967",
+   "trust": "Unverified Report",
+   "tags": [
+    "mothman",
+    "point pleasant",
+    "west virginia",
+    "silver bridge",
+    "tnt area",
+    "red eyes",
+    "sandhill crane",
+    "john keel"
+   ],
+   "published": "2026-12-31",
+   "reading": 9,
+   "url": "/articles/mothman-point-pleasant-west-virginia/",
+   "image": "/assets/img/mothman-point-pleasant-west-virginia.svg",
+   "alt": "Illustrated cover art for Mothman of Point Pleasant: What Witnesses Saw in 1966",
+   "evidence": [
+    {
+     "label": "Unverified Report",
+     "text": "The Scarberry and Mallette account of 15 November 1966 is the anchor report. It gives a place, a date and named witnesses. It describes a figure six to seven feet tall. It describes red eyes and a claimed ten foot wingspan. The account is testimony, not physical proof. Night conditions limit how far its measurements can be trusted."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Further reports followed in Point Pleasant during 1966 and 1967. Local papers and later researchers collected them. The total count varies between sources. That variation reflects different rules for including reports. It is safer to say reports continued for months. It is not safe to present one total as settled fact."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The Silver Bridge collapsed on 15 December 1967. Forty six people died. The National Transportation Safety Board investigated the failure. It identified a fractured eyebar as the cause. Corrosion and stress helped the crack grow. This is an engineering record, not a creature claim."
+    },
+    {
+     "label": "Historical Record",
+     "text": "John Keel published The Mothman Prophecies in 1975. The book linked the sightings with wider strange events. It also strengthened the bridge connection in public memory. That link was made years after both events. It should be labelled as later interpretation. It is not a finding from 1966 or 1967."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "No verified physical evidence of Mothman has been produced. There is no confirmed body or specimen. There is no clear photograph accepted by scientists. There are no tested feathers, tracks or tissue samples. Absence of evidence does not prove nothing was seen. It does keep the creature claim unverified."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A sandhill crane or other large bird",
+     "assessment": "Plausible for some sightings, not proven for all."
+    },
+    {
+     "title": "An owl seen close up",
+     "assessment": "Possible for brief sightings, weak for the anchor report."
+    },
+    {
+     "title": "Fear, suggestion and retelling",
+     "assessment": "Strong for the legend's growth, incomplete alone."
+    },
+    {
+     "title": "An unknown creature or omen",
+     "assessment": "Unverified. No physical evidence supports it."
+    }
+   ],
+   "text": "The short answer is this. People in Point Pleasant, West Virginia, in the United States, reported a large winged figure in 1966 and 1967. They described glowing red eyes and a huge wingspan. No body, photograph, feather, track or other physical evidence has ever confirmed the creature. That gap is t"
+  },
+  {
+   "slug": "knights-templar-history-and-myths",
+   "title": "Knights Templar: Real History Behind the Myths",
+   "dek": "The Knights Templar were real monk soldiers and bankers. Their fall in France was documented. Treasure and Grail claims have no solid evidence.",
+   "category": "secret-societies",
+   "categoryName": "Secret Societies & Hidden History",
+   "secondary": [
+    "historical-mysteries",
+    "lost-treasures"
+   ],
+   "country": "France and the Holy Land (labelled separately)",
+   "year": 1119,
+   "era": "c. 1119 to 1314",
+   "trust": "Historical Record",
+   "tags": [
+    "knights templar",
+    "hugh de payns",
+    "jacques de molay",
+    "philip iv",
+    "holy land",
+    "france",
+    "acre 1291",
+    "templar treasure myth"
+   ],
+   "published": "2026-12-31",
+   "reading": 8,
+   "url": "/articles/knights-templar-history-and-myths/",
+   "image": "/assets/img/knights-templar-history-and-myths.svg",
+   "alt": "Illustrated cover art for Knights Templar: Real History Behind the Myths",
+   "evidence": [
+    {
+     "label": "Historical Record",
+     "text": "The order was founded around 1119 in Jerusalem. Hugh de Payns led the first brothers. Their stated task was protecting pilgrims in the Holy Land. They combined monastic vows with military service. Charters and chronicles support this outline. The exact founding day is not recorded."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Approval came in stages. The Council of Troyes recognised the rule in 1129. A papal bull in 1139 granted major privileges. Those privileges helped the order grow across Europe. They also placed it under papal protection. That protection later proved weaker than royal pressure."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Templar finance is well documented. Houses accepted deposits and transferred funds. Pilgrims, kings and nobles used the network. Land, rents and donations funded the system. This was real institutional power. It does not prove a secret hoard survived suppression."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Acre fell in 1291, ending the main crusader presence. France arrested Templars on 13 October 1307. Torture produced confessions that many later retracted. The order was suppressed in 1312. Jacques de Molay was burned in Paris in 1314. These dates anchor the fall."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Most Templar property was transferred after suppression. The Hospitallers received much of it by papal decision. Inventories and transfers were recorded in many places. That record cuts against a vanished fortune claim. No verified Templar treasure hoard has been found. No Grail custody record exists either."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A real order destroyed by politics and debt",
+     "assessment": "Best supported by the documentary record."
+    },
+    {
+     "title": "A hidden Templar treasure still waits",
+     "assessment": "Popular Theory. No verified hoard has been found."
+    },
+    {
+     "title": "Guardians of the Holy Grail",
+     "assessment": "Literary myth, not historical evidence."
+    },
+    {
+     "title": "Friday the 13th and secret survival",
+     "assessment": "Date documented. Origin and survival claims unproven."
+    }
+   ],
+   "text": "The short answer is clear. The Knights Templar were a real medieval order. They began in the Holy Land around 1119. They later held land and money across Europe, including France. Their history is documented in charters, trials and papal records. The famous treasure, Grail and secret survival claims"
+  },
+  {
+   "slug": "yonaguni-monument-japan",
+   "title": "Yonaguni Monument in Japan: Ruin or Natural Rock?",
+   "dek": "Off Yonaguni in Okinawa, Japan, stepped underwater rock looks carved. Geology says bedding and joints made it. Here is the evidence, claim by claim.",
+   "category": "mysterious-structures",
+   "categoryName": "Mysterious Buildings & Structures",
+   "secondary": [
+    "ocean-mysteries",
+    "archaeological-mysteries"
+   ],
+   "country": "Japan (Yonaguni, Okinawa)",
+   "year": 1986,
+   "era": "Popularised in 1986",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "Yonaguni Monument",
+    "Japan",
+    "Okinawa",
+    "underwater rock formation",
+    "Masaaki Kimura",
+    "sandstone geology"
+   ],
+   "published": "2026-12-31",
+   "reading": 8,
+   "url": "/articles/yonaguni-monument-japan/",
+   "image": "/assets/img/yonaguni-monument-japan.svg",
+   "alt": "Illustrated cover art for Yonaguni Monument in Japan: Ruin or Natural Rock?",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The formation is sandstone and mudstone of the Yaeyama Group, deposited about 20 million years ago. Most of its rock remains connected to the underlying rock mass. It is not assembled from freestanding blocks, which is what a conventional built structure would show."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The site sits off Arakawabana, the southern tip of Yonaguni in Okinawa, Japan. Its upper parts lie about 5 metres below the surface. Its base reaches about 25 metres down, in water swept by strong currents."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Kimura claims the formation measures about 270 by 120 by 26 metres and was shaped by people about 10,000 years ago. Those dimensions and that date are his interpretation. They have not become the accepted archaeological record for the site."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Geologist Robert Schoch dived the site repeatedly and concluded it is most likely natural. He noted that the sandstone breaks along bedding planes and joints. Yonaguni also lies in an earthquake-prone region, and earthquakes fracture rock in regular patterns."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Wolf Wichmann studied the formation in 1999 and 2001 and concluded natural processes could form it. In 2019, Takayuki Ogata and colleagues used a digital elevation model and fieldwork. They found weathering and erosion acting on bedding and linear joints in the sandstone."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Natural bedding, joints and erosion",
+     "assessment": "Best supported. It explains the steps, the angles and the continuous bedrock with known processes."
+    },
+    {
+     "title": "A carved monument from about 10,000 years ago",
+     "assessment": "Unproven. It is a serious claim by one researcher, but the supporting archaeology is missing."
+    },
+    {
+     "title": "Natural rock, lightly modified by people",
+     "assessment": "Possible in principle, undemonstrated in practice. It should not be presented as a compromise fact."
+    },
+    {
+     "title": "A lost city or advanced civilisation",
+     "assessment": "Not supported. This is speculation layered on top of an already unproven claim."
+    }
+   ],
+   "text": "Quick answer for readers in Japan and worldwide: the Yonaguni Monument, off Yonaguni Island in Okinawa, Japan, is best explained as natural rock, not a proven ruin. The stepped formation sits below the sea near the southern tip of the island. Its flat terraces and straight edges look artificial in p"
+  },
+  {
+   "slug": "sleep-paralysis-science-explained",
+   "title": "Sleep Paralysis Explained: Why You Wake Up Frozen",
+   "dek": "Sleep paralysis is REM muscle atonia lasting into waking. It feels frightening, yet the NHS calls it harmless. Causes, rates and triggers explained.",
+   "category": "human-phenomena",
+   "categoryName": "Strange Human Phenomena",
+   "secondary": [
+    "scientific-phenomena",
+    "paranormal-ghost-mysteries"
+   ],
+   "country": "Global (UK NHS guidance labelled)",
+   "year": 2011,
+   "era": "Modern sleep research",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "sleep paralysis",
+    "REM sleep",
+    "atonia",
+    "sleep science",
+    "hallucinations",
+    "NHS guidance"
+   ],
+   "published": "2026-12-31",
+   "reading": 8,
+   "url": "/articles/sleep-paralysis-science-explained/",
+   "image": "/assets/img/sleep-paralysis-science-explained.svg",
+   "alt": "Illustrated cover art for Sleep Paralysis Explained: Why You Wake Up Frozen",
+   "evidence": [
+    {
+     "label": "Scientific Explanation",
+     "text": "Sleep paralysis is REM atonia persisting into wakefulness. The muscles stay switched off after awareness returns. Eyes and breathing are exempt from that paralysis, so sight and breathing continue during the episode."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Sharpless and Barber, in Sleep Medicine Reviews in 2011, pooled 35 studies and 36,533 people. At least one lifetime episode was reported by 7.6 percent of the general population and 28.3 percent of students."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The same 2011 review found 31.9 percent lifetime prevalence among psychiatric patients. Higher rates in student and clinical groups do not prove one single cause. Sleep loss, stress and anxiety cluster in those groups."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Intruder and chest-pressure hallucinations fit the mixed state. Dream imagery remains active while the room is visible. The brain tries to explain paralysis and pressure, and a threatening presence is a common interpretation."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "UK NHS guidance describes being awake but unable to move, speak or open the eyes. It lists a sensed presence, a pushing-down feeling and fear. The NHS calls sleep paralysis harmless, while still taking distress seriously."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "REM atonia arriving early or leaving late",
+     "assessment": "Established mechanism. It explains the paralysis, the timing and the hallucinations together."
+    },
+    {
+     "title": "Broken, short or irregular sleep",
+     "assessment": "Strongly supported trigger. It is also one of the easiest factors to change."
+    },
+    {
+     "title": "Sleeping position, stress and anxiety",
+     "assessment": "Well-supported associations. Position is changeable, stress needs broader care."
+    },
+    {
+     "title": "A visiting entity or supernatural attack",
+     "assessment": "Not supported. The feeling is real, the visitor interpretation is not evidenced."
+    }
+   ],
+   "text": "Quick answer, for readers everywhere: sleep paralysis happens when REM sleep muscle atonia persists into waking. Your mind wakes up. Your body stays switched off for seconds to a few minutes. You cannot move or speak, though breathing continues. Many people sense an intruder in the room. Others feel"
+  },
+  {
+   "slug": "forrest-fenn-treasure-found-wyoming",
+   "title": "Forrest Fenn Treasure Found in Wyoming: What We Know",
+   "dek": "Forrest Fenn hid a chest of gold in the Rockies in 2010. It was found in Wyoming in 2020. Here is what is documented, and what stays secret.",
+   "category": "lost-treasures",
+   "categoryName": "Lost Treasures & Hidden Discoveries",
+   "secondary": [
+    "historical-mysteries"
+   ],
+   "country": "United States (Wyoming and New Mexico)",
+   "year": 2020,
+   "era": "2010 to 2020",
+   "trust": "Documented Fact",
+   "tags": [
+    "forrest fenn",
+    "fenn treasure",
+    "wyoming",
+    "santa fe",
+    "treasure hunt",
+    "jack stuef",
+    "thrill of the chase",
+    "rocky mountains"
+   ],
+   "published": "2026-12-31",
+   "reading": 8,
+   "url": "/articles/forrest-fenn-treasure-found-wyoming/",
+   "image": "/assets/img/forrest-fenn-treasure-found-wyoming.svg",
+   "alt": "Illustrated cover art for Forrest Fenn Treasure Found in Wyoming: What We Know",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Fenn published The Thrill of the Chase in 2010. The book contained a 24-line poem. Fenn stated that the poem held nine clues. Those clues were meant to lead to the chest. The poem is the primary source for the hunt. Every serious search began with its wording."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The chest weighed about 42 pounds with its contents. That equals about 19.1 kilograms. It contained 265 gold coins. Gold nuggets and other valuable objects were also inside. Photographs released after the find showed the contents. They matched Fenn's long-standing description."
+    },
+    {
+     "label": "Historical Record",
+     "text": "An estimated 350,000 people joined the search. This is a reported estimate, not an official count. No register of searchers ever existed. The figure shows the scale of public interest. It should not be quoted as an exact total."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Jack Stuef found the chest in Wyoming on 6 June 2020. Fenn confirmed the find in public statements. Smithsonian Magazine reported the discovery in June 2020. The state, Wyoming, is documented. The exact hiding place is not."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Most of the contents were auctioned in December 2022. The reported sale total was 1,307,946 US dollars. Fenn had died in September 2020, aged 90. The auction closed the public story of the chest. It did not reveal where the chest had lain."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "The poem was a fair, solvable puzzle",
+     "assessment": "Best supported. The find itself is documented fact."
+    },
+    {
+     "title": "The hunt was mainly a publicity device",
+     "assessment": "Partly true on attention. Weak as a full explanation."
+    },
+    {
+     "title": "The exact spot should now be published",
+     "assessment": "Understandable wish. Privacy and land care argue against it."
+    },
+    {
+     "title": "The deaths prove the hunt should have ended sooner",
+     "assessment": "A serious ethical debate. Not a factual dispute about the find."
+    }
+   ],
+   "text": "The Forrest Fenn treasure was found in Wyoming, in the United States, on 6 June 2020. That single sentence ends a decade of searching. It does not end every question. The exact hiding place has never been made public. The finder, Jack Stuef, has kept that spot private. Forrest Fenn, the Santa Fe art"
+  },
+  {
+   "slug": "catatumbo-lightning-lake-maracaibo-venezuela",
+   "title": "Catatumbo Lightning: Why Lake Maracaibo Flashes So Often",
+   "dek": "Catatumbo lightning flashes over Lake Maracaibo in Venezuela on most nights. NASA satellite data explains where, how often, and why it pauses.",
+   "category": "nature-mysteries",
+   "categoryName": "Mysterious Events in Nature",
+   "secondary": [
+    "scientific-phenomena"
+   ],
+   "country": "Venezuela (Lake Maracaibo, Zulia)",
+   "year": 2016,
+   "era": "Measured 1998 to 2013",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "catatumbo lightning",
+    "lake maracaibo",
+    "venezuela",
+    "nasa trmm",
+    "lightning",
+    "zulia",
+    "andes",
+    "maracaibo beacon"
+   ],
+   "published": "2026-12-31",
+   "reading": 8,
+   "url": "/articles/catatumbo-lightning-lake-maracaibo-venezuela/",
+   "image": "/assets/img/catatumbo-lightning-lake-maracaibo-venezuela.svg",
+   "alt": "Illustrated cover art for Catatumbo Lightning: Why Lake Maracaibo Flashes So Often",
+   "evidence": [
+    {
+     "label": "Scientific Explanation",
+     "text": "NASA's TRMM satellite measured lightning from 1998 to 2013. Albrecht and colleagues published the analysis in 2016. The Lake Maracaibo hotspot averaged 233 flashes per square kilometre per year. That was the highest density found on Earth."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Storms occur on about 297 days per year on average. Activity peaks around September. It falls to its lowest in January and February. The pattern is seasonal, not nonstop. Night is the main time for the displays."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Lake Maracaibo covers about 13,200 square kilometres. Its surface water stays near 28 to 31 degrees Celsius. Warm water supplies moist rising air. The Catatumbo River mouth anchors the storm zone."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Night winds drain down from the Andes and nearby ranges. They meet warm, moist air over the lake. The collision forces air upward. Tall storm clouds form, and lightning follows. Geography concentrates this cycle in one basin."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Around 2010, drought conditions weakened the storms. Reports at the time said the lightning had paused. The displays returned with wetter weather. The pause fits the moisture based explanation. It argues against any permanent, fixed cause."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Warm lake, mountain winds, moist air",
+     "assessment": "Best supported. It predicts the season and the pause."
+    },
+    {
+     "title": "Methane from the lake fuels the storms",
+     "assessment": "Popular in older accounts. Not supported as the main cause."
+    },
+    {
+     "title": "The lightning never stops",
+     "assessment": "A myth of wording. The measured record corrects it."
+    },
+    {
+     "title": "It is a supernatural beacon",
+     "assessment": "Cultural history, yes. Physical explanation, no."
+    }
+   ],
+   "text": "Catatumbo lightning is the most frequent lightning on Earth, and it strikes over Lake Maracaibo in northwestern Venezuela. That is the short answer. The storms gather near the mouth of the Catatumbo River. They flash on most nights of the year. NASA satellite data measured the hotspot from 1998 to 2"
+  },
+  {
+   "slug": "phaistos-disc-crete-undeciphered",
+   "title": "The Phaistos Disc: Crete's Unread Spiral of Signs",
+   "dek": "Found at Phaistos in southern Crete, Greece, this fired clay disc carries 45 sign types in a spiral. Nobody has read it in over a century.",
+   "category": "historical-documents",
+   "categoryName": "Mysterious Historical Documents",
+   "secondary": [
+    "codes-secret-messages",
+    "archaeological-mysteries"
+   ],
+   "country": "Greece",
+   "year": -1700,
+   "era": "Middle Bronze Age, Minoan Crete",
+   "trust": "Still Unexplained",
+   "tags": [
+    "Phaistos Disc",
+    "Crete",
+    "Greece",
+    "Minoans",
+    "Linear A",
+    "undeciphered script",
+    "Bronze Age"
+   ],
+   "published": "2026-12-31",
+   "reading": 6,
+   "url": "/articles/phaistos-disc-crete-undeciphered/",
+   "image": "/assets/img/phaistos-disc-crete-undeciphered.svg",
+   "alt": "Illustrated cover art for The Phaistos Disc: Crete's Unread Spiral of Signs",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Luigi Pernier's team found the disc on 3 July 1908 at Phaistos in southern Crete. It lay in a palace deposit with pottery, ash and a Linear A tablet. That context anchors its authenticity and date."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The disc is fired clay, about 16 centimetres wide. Its 45 sign types were stamped into wet clay with reusable punches. Total impressions are counted as 241 or 242, depending on the source."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The Heraklion Archaeological Museum dates the disc to about 1700 to 1650 BCE. Broader published ranges run from about 1800 to 1600 BCE. The date comes from the deposit, not from reading the text."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The signs form 61 groups, 31 on one face and 30 on the other. Groups hold two to seven signs. A repeated group of signs appears several times, much like a repeated word or phrase."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "No proposed decipherment has gained scholarly acceptance. The underlying language is unknown. With one short text and no bilingual key, claims cannot be verified or falsified with confidence."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A hymn, prayer or ritual text",
+     "assessment": "Popular Theory. Plausible setting, no testable reading behind it."
+    },
+    {
+     "title": "A calendar or astronomical record",
+     "assessment": "Popular Theory. Numerology risk is high without a second text."
+    },
+    {
+     "title": "A board game or gaming piece",
+     "assessment": "Popular Theory. The shape fits, the sign structure fits less well."
+    },
+    {
+     "title": "A syllabic script in an unknown language",
+     "assessment": "Scientific Explanation for the structure. The content stays unread."
+    }
+   ],
+   "text": "The Phaistos Disc is a real Bronze Age object from Phaistos in southern Crete, Greece. It is a disc of fired clay about 16 centimetres across, roughly 6.3 inches. Both faces carry stamped picture-like signs. The signs run in a spiral. They are divided into groups by short lines. More than a century "
+  },
+  {
+   "slug": "havana-syndrome-anomalous-health-incidents",
+   "title": "Havana Syndrome: Real Symptoms, No Settled Cause",
+   "dek": "First reported in Havana, Cuba in 2016, anomalous health incidents caused real symptoms. A decade of studies has found no single settled cause.",
+   "category": "modern-unexplained-events",
+   "categoryName": "Modern-Day Unexplained Events",
+   "secondary": [
+    "scientific-phenomena",
+    "human-phenomena"
+   ],
+   "country": "Cuba",
+   "year": 2016,
+   "era": "2016 to present",
+   "trust": "Still Unexplained",
+   "tags": [
+    "Havana syndrome",
+    "anomalous health incidents",
+    "Cuba",
+    "NIH",
+    "JAMA",
+    "National Academies",
+    "pulsed radiofrequency"
+   ],
+   "published": "2026-12-31",
+   "reading": 7,
+   "url": "/articles/havana-syndrome-anomalous-health-incidents/",
+   "image": "/assets/img/havana-syndrome-anomalous-health-incidents.svg",
+   "alt": "Illustrated cover art for Havana Syndrome: Real Symptoms, No Settled Cause",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Cases were first reported in Havana, Cuba, in 2016 among United States personnel. Reported features included sound or pressure sensations, headache, dizziness and cognitive difficulty. Later reports came from other countries."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "The National Academies reported in 2020 that directed, pulsed radiofrequency energy was a plausible mechanism for the early cases. The committee noted incomplete data and could not rule out other explanations."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "In 2019, researchers matched a sound recorded by an affected person in Havana to the call of the Indies short-tailed cricket. This explained that recording, not necessarily every reported sound."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "National Institutes of Health studies in JAMA in March 2024 compared 81 affected people with 48 controls on brain imaging. They found no significant differences. A clinical study of 86 people found no consistent injury pattern."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "United States intelligence judged in March 2023 that a foreign adversary was very unlikely to be responsible, per most agencies. A January 2025 update saw two agencies move to roughly even chance for a subset of cases."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Directed pulsed radiofrequency energy",
+     "assessment": "Scientific Explanation as a mechanism. Unproven as the cause of these cases."
+    },
+    {
+     "title": "Environmental sounds and stress responses",
+     "assessment": "Scientific Explanation for some features. Unlikely to cover every case alone."
+    },
+    {
+     "title": "A foreign adversary campaign",
+     "assessment": "Unverified Report in public terms. Official views remain split."
+    },
+    {
+     "title": "Mixed causes, no single explanation",
+     "assessment": "Scientific Explanation, best supported overall. It leaves a residue of open cases."
+    }
+   ],
+   "text": "Havana syndrome is the popular name for anomalous health incidents. The first cases were reported in Havana, Cuba, in 2016. Affected people were United States diplomatic and intelligence personnel. Many reported a strange sound or a sense of pressure. Headache, dizziness, nausea and trouble concentr"
   }
  ]
 }
