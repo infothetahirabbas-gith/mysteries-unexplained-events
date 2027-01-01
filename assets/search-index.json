@@ -1,41 +1,41 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "categories": [
   {
    "slug": "historical-mysteries",
    "name": "Historical Mysteries",
    "description": "Lost colonies, vanished expeditions and events the record never fully closed.",
-   "count": 18
+   "count": 24
   },
   {
    "slug": "unsolved-disappearances",
    "name": "Unsolved Disappearances",
    "description": "People, ships and aircraft that vanished, examined through records and evidence.",
-   "count": 9
+   "count": 10
   },
   {
    "slug": "paranormal-ghost-mysteries",
    "name": "Paranormal & Ghost Mysteries",
    "description": "Hauntings and poltergeist claims, with personal accounts separated from verified evidence.",
-   "count": 9
+   "count": 10
   },
   {
    "slug": "ufo-alien-mysteries",
    "name": "UFO & Alien Mysteries",
    "description": "Sightings, signals and official reports, checked against sensors, records and science.",
-   "count": 8
+   "count": 9
   },
   {
    "slug": "strange-places",
    "name": "Strange Places Around the World",
    "description": "Locations with unusual histories, from secret bases to houses built like puzzles.",
-   "count": 10
+   "count": 11
   },
   {
    "slug": "scientific-phenomena",
    "name": "Unexplained Scientific Phenomena",
    "description": "Natural events science is still measuring, from ball lightning to glowing valleys.",
-   "count": 16
+   "count": 19
   },
   {
    "slug": "ancient-technology",
@@ -47,31 +47,31 @@
    "slug": "ocean-mysteries",
    "name": "Ocean Mysteries",
    "description": "Ghost ships, deep sounds and disappearances in the world's oceans.",
-   "count": 10
+   "count": 11
   },
   {
    "slug": "archaeological-mysteries",
    "name": "Archaeological Mysteries",
    "description": "Sites and artefacts that changed what we thought ancient people could do.",
-   "count": 14
+   "count": 15
   },
   {
    "slug": "codes-secret-messages",
    "name": "Unsolved Codes & Secret Messages",
    "description": "Ciphers, manuscripts and messages that resisted codebreakers for decades.",
-   "count": 7
+   "count": 8
   },
   {
    "slug": "mysterious-deaths",
    "name": "Mysterious Deaths & Unsolved Cases",
    "description": "Deaths that remain contested, covered respectfully and without gore.",
-   "count": 5
+   "count": 6
   },
   {
    "slug": "time-anomalies",
    "name": "Time Travel & Time Anomalies",
    "description": "Time slip reports, calendar puzzles and what physics actually allows.",
-   "count": 5
+   "count": 6
   },
   {
    "slug": "mysterious-creatures",
@@ -83,7 +83,7 @@
    "slug": "secret-societies",
    "name": "Secret Societies & Hidden History",
    "description": "Real societies, their documented history, and the myths built around them.",
-   "count": 3
+   "count": 4
   },
   {
    "slug": "mysterious-structures",
@@ -101,25 +101,25 @@
    "slug": "lost-treasures",
    "name": "Lost Treasures & Hidden Discoveries",
    "description": "Stolen rooms, buried hoards and searches that continue today.",
-   "count": 4
+   "count": 6
   },
   {
    "slug": "nature-mysteries",
    "name": "Mysterious Events in Nature",
    "description": "Red waterfalls, desert patterns and natural events with surprising causes.",
-   "count": 6
+   "count": 7
   },
   {
    "slug": "historical-documents",
    "name": "Mysterious Historical Documents",
    "description": "Maps, scrolls and manuscripts whose meaning is still argued over.",
-   "count": 9
+   "count": 11
   },
   {
    "slug": "modern-unexplained-events",
    "name": "Modern-Day Unexplained Events",
    "description": "Recent cases with sensors, records and unanswered questions.",
-   "count": 9
+   "count": 11
   }
  ],
  "articles": [
@@ -4706,6 +4706,683 @@
     }
    ],
    "text": "Havana syndrome is the popular name for anomalous health incidents. The first cases were reported in Havana, Cuba, in 2016. Affected people were United States diplomatic and intelligence personnel. Many reported a strange sound or a sense of pressure. Headache, dizziness, nausea and trouble concentr"
+  },
+  {
+   "slug": "roswell-incident-1947-project-mogul",
+   "title": "The Roswell Incident: Balloon Debris or a Crashed Craft?",
+   "dek": "In July 1947 the US Army first said it had a flying disc near Roswell, New Mexico, then said it was a weather balloon. The Air Force later named Project Mogul.",
+   "category": "ufo-alien-mysteries",
+   "categoryName": "UFO & Alien Mysteries",
+   "secondary": [
+    "modern-unexplained-events",
+    "historical-mysteries"
+   ],
+   "country": "United States (New Mexico)",
+   "year": 1947,
+   "era": "1947 to present",
+   "trust": "Documented Fact",
+   "tags": [
+    "roswell incident",
+    "project mogul",
+    "new mexico 1947",
+    "ufo history",
+    "jesse marcel",
+    "weather balloon cover story"
+   ],
+   "published": "2027-01-01",
+   "reading": 6,
+   "url": "/articles/roswell-incident-1947-project-mogul/",
+   "image": "/assets/img/roswell-incident-1947-project-mogul.svg",
+   "alt": "Illustrated cover art for The Roswell Incident: Balloon Debris or a Crashed Craft?",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The Roswell base announced a recovered disc on 8 July 1947, then the Army said weather balloon the same day. Both statements are in the contemporary record. The reversal, not just the debris, created the mystery."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The 1994 Air Force report admitted the weather balloon account was a cover story for Project Mogul, a classified balloon programme built to monitor Soviet nuclear tests."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The 1995 Air Force volume narrowed the debris to a specific Mogul train launched on 4 June 1947 and lost near the ranch. The report itself used careful language: most likely, not certain beyond doubt."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The 1997 report, The Roswell Report: Case Closed, argued that later body stories matched anthropomorphic test dummies dropped in later balloon research, plus separate aircraft and balloon accidents from the 1950s."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Claims of alien bodies, a second crash site and recovered craft rest on late witness accounts. No verified artefact, photograph or contemporary document has confirmed them in public evidence."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Project Mogul balloon debris",
+     "assessment": "Strongest explanation. It accounts for the debris, the secrecy and the false first cover story."
+    },
+    {
+     "title": "A crashed extraterrestrial craft",
+     "assessment": "Popular Theory. Widely believed, not supported by verified physical evidence."
+    },
+    {
+     "title": "A secret aircraft or weapons test",
+     "assessment": "Unverified Report territory. Possible to imagine, unsupported in the record."
+    },
+    {
+     "title": "Memory mixing across years",
+     "assessment": "Scientific Explanation for parts of the later lore. It does not erase the 1947 cover story."
+    }
+   ],
+   "text": "Quick answer: the debris recovered near Roswell, New Mexico, in July 1947 most likely came from a top secret Project Mogul balloon train. That is the conclusion of the US Air Force reports of 1994 and 1997, checked against the source below on 1 January 2027. The case still matters because the Army f"
+  },
+  {
+   "slug": "hinterkaifeck-murders-1922-bavaria",
+   "title": "The Hinterkaifeck Murders: Bavaria's Unsolved Farm Killings",
+   "dek": "On 31 March 1922 six people were killed at an isolated Bavarian farm. Someone then stayed, ate and fed the animals. No one was ever charged.",
+   "category": "mysterious-deaths",
+   "categoryName": "Mysterious Deaths & Unsolved Cases",
+   "secondary": [
+    "historical-mysteries"
+   ],
+   "country": "Germany (Bavaria)",
+   "year": 1922,
+   "era": "1922 to present",
+   "trust": "Still Unexplained",
+   "tags": [
+    "hinterkaifeck murders",
+    "bavaria 1922",
+    "gruber family",
+    "unsolved murders germany",
+    "cold case"
+   ],
+   "published": "2027-01-01",
+   "reading": 6,
+   "url": "/articles/hinterkaifeck-murders-1922-bavaria/",
+   "image": "/assets/img/hinterkaifeck-murders-1922-bavaria.svg",
+   "alt": "Illustrated cover art for The Hinterkaifeck Murders: Bavaria's Unsolved Farm Killings",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Six people were killed at Hinterkaifeck on 31 March 1922: Andreas and Cäzilia Gruber, Viktoria Gabriel, her children Cäzilia and Josef, and maid Maria Baumgartner."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The bodies were found on 4 April 1922. Four victims were in the barn and two in the house. The weapon, a farm mattock, was recovered during demolition in 1923."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Money was left in the house, and animals had been fed after the murders. Investigators read this as evidence against simple robbery and for someone staying on the farm."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Footprints in snow with none returning, attic noises and a strange newspaper were reported through neighbours after the event. They may be true. They are not proven physical evidence."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The investigation closed in 1955 without a conviction, and later reviews named no one publicly. The case is still officially unsolved."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Someone known to the family",
+     "assessment": "Plausible outline. No individual can be named on the surviving evidence."
+    },
+    {
+     "title": "A stranger hiding on the farm",
+     "assessment": "Popular Theory. It fits the eerie details better than the hard record."
+    },
+    {
+     "title": "Robbery gone wrong",
+     "assessment": "Weak. The untouched money is the central problem."
+    },
+    {
+     "title": "A motive inside family tensions",
+     "assessment": "Unverified Report territory. Background, not evidence of the act."
+    }
+   ],
+   "text": "Quick answer: six people were murdered at the Hinterkaifeck farm in Bavaria, Germany, on the evening of 31 March 1922, and the case remains unsolved. That is the settled core, checked against the sources below on 1 January 2027. The bodies were not found until 4 April. In between, someone apparently"
+  },
+  {
+   "slug": "shroud-of-turin-radiocarbon-dating",
+   "title": "The Shroud of Turin: What the 1988 Carbon Dating Found",
+   "dek": "Three laboratories dated the Shroud of Turin linen to AD 1260 to 1390 in 1988. The result is strong, debated at the edges, and often misquoted.",
+   "category": "historical-documents",
+   "categoryName": "Mysterious Historical Documents",
+   "secondary": [
+    "archaeological-mysteries",
+    "scientific-phenomena"
+   ],
+   "country": "Italy (Turin)",
+   "year": 1988,
+   "era": "Medieval cloth claim, tested 1988",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "shroud of turin",
+    "radiocarbon dating 1988",
+    "turin italy",
+    "nature 1989",
+    "medieval linen"
+   ],
+   "published": "2027-01-01",
+   "reading": 5,
+   "url": "/articles/shroud-of-turin-radiocarbon-dating/",
+   "image": "/assets/img/shroud-of-turin-radiocarbon-dating.svg",
+   "alt": "Illustrated cover art for The Shroud of Turin: What the 1988 Carbon Dating Found",
+   "evidence": [
+    {
+     "label": "Scientific Explanation",
+     "text": "Three AMS laboratories dated the linen to AD 1260 to 1390 at 95 percent confidence. The result was published in Nature in 1989 and the control samples dated correctly."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Sampling took place on 21 April 1988 in Turin Cathedral. One strip from one corner supplied all three laboratories. That single site choice is the main design limit."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The cloth appears in clear records in 14th century France. A medieval date fits that first appearance without needing lost centuries of silence."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The 1989 paper itself reported scatter between laboratories beyond simple error bars, and widened its uncertainty in response. Later reanalyses pressed this point further."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Claims that fire, bacteria or repairs shifted the date by thirteen centuries have no demonstrated mechanism at the required size. They remain arguments, not measurements."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "The linen is medieval",
+     "assessment": "Strongest explanation for the age of the cloth."
+    },
+    {
+     "title": "The sample was a repair",
+     "assessment": "Possible in outline. Not proven, and it must explain away three labs."
+    },
+    {
+     "title": "Contamination shifted the date",
+     "assessment": "Weak. Real effect, wrong size for the claim."
+    },
+    {
+     "title": "The statistics hide a different age",
+     "assessment": "Fair on precision. It does not change the medieval conclusion."
+    }
+   ],
+   "text": "Quick answer: in 1988, laboratories at Oxford, Arizona and Zurich radiocarbon dated samples of the Shroud of Turin linen to AD 1260 to 1390, with at least 95 percent confidence. The paper in Nature in 1989 called this conclusive evidence that the linen is medieval. That result, checked against the s"
+  },
+  {
+   "slug": "beale-ciphers-virginia-treasure",
+   "title": "The Beale Ciphers: A Solved Code and a Missing Treasure",
+   "dek": "One Beale cipher decodes with the Declaration of Independence and lists buried gold in Virginia. The other two have never been read. A hoax is likely.",
+   "category": "codes-secret-messages",
+   "categoryName": "Unsolved Codes & Secret Messages",
+   "secondary": [
+    "lost-treasures",
+    "historical-documents"
+   ],
+   "country": "United States (Virginia)",
+   "year": 1885,
+   "era": "1885 pamphlet, claimed 1820s burial",
+   "trust": "Popular Theory",
+   "tags": [
+    "beale ciphers",
+    "bedford county virginia",
+    "book cipher",
+    "declaration of independence key",
+    "buried treasure hoax"
+   ],
+   "published": "2027-01-01",
+   "reading": 5,
+   "url": "/articles/beale-ciphers-virginia-treasure/",
+   "image": "/assets/img/beale-ciphers-virginia-treasure.svg",
+   "alt": "Illustrated cover art for The Beale Ciphers: A Solved Code and a Missing Treasure",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The Beale Papers pamphlet was published in Lynchburg, Virginia, in 1885. It is the only source for the entire story. Everything earlier is claim, not record."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Cipher two decodes as a book cipher using the Declaration of Independence. It describes a deposit of gold, silver and jewels about four miles from Buford's tavern."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Ciphers one and three have no accepted decipherment after more than 140 years of attempts, including computer assisted attacks."
+    },
+    {
+     "label": "Historical Record",
+     "text": "No verified treasure find has ever been reported in Bedford County matching the pamphlet. Searches have dug the area for generations without a confirmed vault."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Hoax indicators include alphabetical strings in cipher one, anachronistic wording and the absence of Beale from period records. Several researchers conclude the ciphers were manufactured."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A real treasure with lost keys",
+     "assessment": "Possible in outline. Weak against the full record."
+    },
+    {
+     "title": "An 1885 hoax to sell pamphlets",
+     "assessment": "Strongest explanation on current evidence."
+    },
+    {
+     "title": "A literary puzzle by a known writer",
+     "assessment": "Popular Theory. Interesting, not settled."
+    },
+    {
+     "title": "Real ciphers, wrong key texts",
+     "assessment": "Cannot be ruled out. It does not rescue the treasure claim."
+    }
+   ],
+   "text": "Quick answer: the Beale ciphers are three number codes published in Lynchburg, Virginia, in 1885. The second cipher decodes with the Declaration of Independence as a book cipher key. It describes gold, silver and jewels buried in Bedford County, Virginia. The first and third ciphers have never been "
+  },
+  {
+   "slug": "lost-dutchman-gold-mine-arizona",
+   "title": "The Lost Dutchman's Mine: Arizona's Famous Lost Gold Legend",
+   "dek": "Jacob Waltz died in Phoenix in 1891 with rich gold ore and a story. The Superstition Mountains mine he described has never been found. Geology doubts it.",
+   "category": "lost-treasures",
+   "categoryName": "Lost Treasures & Hidden Discoveries",
+   "secondary": [
+    "historical-mysteries"
+   ],
+   "country": "United States (Arizona)",
+   "year": 1891,
+   "era": "1891 to present",
+   "trust": "Popular Theory",
+   "tags": [
+    "lost dutchman mine",
+    "jacob waltz",
+    "superstition mountains arizona",
+    "lost gold mine legend",
+    "weavers needle"
+   ],
+   "published": "2027-01-01",
+   "reading": 5,
+   "url": "/articles/lost-dutchman-gold-mine-arizona/",
+   "image": "/assets/img/lost-dutchman-gold-mine-arizona.svg",
+   "alt": "Illustrated cover art for The Lost Dutchman's Mine: Arizona's Famous Lost Gold Legend",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Jacob Waltz, a German born prospector, died in Phoenix, Arizona, on 25 October 1891. Julia Thomas cared for him at the end of his life."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Thomas searched the Superstition Mountains in 1892 and found no mine. She sold maps from Waltz's supposed description. A January 1895 article spread the legend."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "No verified Lost Dutchman mine has ever been located, despite searches since 1892 and thousands of searchers over the decades."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "A 1983 US Geological Survey assessment found the Superstitions' geology unpromising for rich gold ore and judged the mine likely folklore."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "The Peralta massacre, deathbed directions in their detailed forms and carved stone maps lack contemporary documentation. They are legend layers, not record."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Waltz had a real secret mine",
+     "assessment": "Possible. Unproven after more than 130 years of searching."
+    },
+    {
+     "title": "The ore came from high grading",
+     "assessment": "Plausible. It fits the ore and the failed searches."
+    },
+    {
+     "title": "A folklore composite",
+     "assessment": "Strongest explanation for the story as told today."
+    },
+    {
+     "title": "A mine outside the Superstitions",
+     "assessment": "Possible for fragments. It does not verify the famous version."
+    }
+   ],
+   "text": "Quick answer: the Lost Dutchman's Gold Mine is a legend, not a located mine. German born prospector Jacob Waltz died in Phoenix, Arizona, in October 1891. Stories after his death said he had worked a rich mine in the Superstition Mountains and described its location. Searches since 1892 have found n"
+  },
+  {
+   "slug": "marfa-lights-texas-explained",
+   "title": "The Marfa Lights: Texas Desert Lights, Tested at Last",
+   "dek": "Lights over Mitchell Flat near Marfa, Texas, look impossible. In 2004 students matched them to car headlights on Highway 67, bent by desert air.",
+   "category": "paranormal-ghost-mysteries",
+   "categoryName": "Paranormal & Ghost Mysteries",
+   "secondary": [
+    "scientific-phenomena",
+    "strange-places"
+   ],
+   "country": "United States (Texas)",
+   "year": 1883,
+   "era": "1883 claim to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "marfa lights",
+    "marfa texas",
+    "mitchell flat",
+    "highway 67 headlights",
+    "atmospheric refraction"
+   ],
+   "published": "2027-01-01",
+   "reading": 5,
+   "url": "/articles/marfa-lights-texas-explained/",
+   "image": "/assets/img/marfa-lights-texas-explained.svg",
+   "alt": "Illustrated cover art for The Marfa Lights: Texas Desert Lights, Tested at Last",
+   "evidence": [
+    {
+     "label": "Scientific Explanation",
+     "text": "In May 2004, University of Texas at Dallas students matched Marfa lights to Highway 67 traffic in real time over four nights, including a controlled headlight flash test."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "A 2008 Texas State spectroscopy study over twenty nights found the lights consistent with distant headlights, plus occasional small fires. No unexplained light met its criteria."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The famous 1883 Ellison sighting was recorded much later from family memory. It is tradition, not a contemporary document."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The viewing area sits on US Highway 90 east of Marfa, Texas. Highway 67 crosses the view roughly 30 kilometres away across Mitchell Flat."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "A small residue of reports, including Bunnell's instrumented claims, is said not to match traffic. Independent confirmation is lacking."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Refracted car headlights",
+     "assessment": "Strongest explanation. Established for the bulk of sightings."
+    },
+    {
+     "title": "Ghost lights or spirits",
+     "assessment": "Popular Theory. It adds a story, not evidence."
+    },
+    {
+     "title": "Natural gas or electrical discharge",
+     "assessment": "Weak at this site. The traffic match is the problem."
+    },
+    {
+     "title": "A small unexplained residue",
+     "assessment": "Open in a narrow sense. Not a rival explanation for most lights."
+    }
+   ],
+   "text": "Quick answer: most Marfa lights seen from the official viewing area near Marfa, Texas, are distant car headlights on US Highway 67, distorted by layers of desert air. Physics students proved the match in May 2004 by watching the road and the lights at the same time. A 2008 spectroscopy study reached"
+  },
+  {
+   "slug": "philadelphia-experiment-uss-eldridge",
+   "title": "The Philadelphia Experiment: The Ship That Never Vanished",
+   "dek": "A story says the Navy made USS Eldridge invisible in Philadelphia in 1943. Navy records place the ship elsewhere. The tale starts in 1955 letters.",
+   "category": "time-anomalies",
+   "categoryName": "Time Travel & Time Anomalies",
+   "secondary": [
+    "historical-mysteries",
+    "modern-unexplained-events"
+   ],
+   "country": "United States (Pennsylvania)",
+   "year": 1943,
+   "era": "Claimed 1943, story from 1955",
+   "trust": "Unverified Report",
+   "tags": [
+    "philadelphia experiment",
+    "uss eldridge",
+    "carl allen",
+    "office of naval research",
+    "degaussing"
+   ],
+   "published": "2027-01-01",
+   "reading": 5,
+   "url": "/articles/philadelphia-experiment-uss-eldridge/",
+   "image": "/assets/img/philadelphia-experiment-uss-eldridge.svg",
+   "alt": "Illustrated cover art for The Philadelphia Experiment: The Ship That Never Vanished",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "USS Eldridge was commissioned in New York on 27 August 1943. Her war diary shows Bermuda, New York, Norfolk and Casablanca movements, with no Philadelphia visit in 1943."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The Office of Naval Research was established in 1946. It could not have run a 1943 experiment, and it states it never investigated invisibility."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The story first appears in 1955 and 1956, in an annotated book and Carl Allen's letters to Morris K. Jessup. No 1943 document supports it."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The master of SS Andrew Furuseth, the ship Allen claimed to watch from, denied in writing that he or his crew saw any unusual event."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Invisibility, teleportation and crew harm claims rest on Allen's letters and later retellings. No contemporary witness, order or log confirms them."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "A hoax or tall tale by Carl Allen",
+     "assessment": "Strongest explanation."
+    },
+    {
+     "title": "Degaussing misunderstood",
+     "assessment": "Plausible seed. It cannot carry the full claim."
+    },
+    {
+     "title": "A secret experiment, records destroyed",
+     "assessment": "Popular Theory. It survives by avoiding tests."
+    },
+    {
+     "title": "Physics allows it somehow",
+     "assessment": "Not supported. The claimed mechanism does not exist in physics."
+    }
+   ],
+   "text": "Quick answer: there is no evidence the Philadelphia Experiment happened. The claim says the US Navy made the destroyer escort USS Eldridge invisible and teleported her from Philadelphia to Norfolk in October 1943. The ship's war diary places her elsewhere, never in Philadelphia in that period. The s"
+  },
+  {
+   "slug": "lake-nyos-disaster-1986-cameroon",
+   "title": "Lake Nyos: The Night a Lake Released Its Gas",
+   "dek": "On 21 August 1986 Lake Nyos in Cameroon released a carbon dioxide cloud that killed 1,746 people. Science explained it. Pipes now vent the gas safely.",
+   "category": "nature-mysteries",
+   "categoryName": "Mysterious Events in Nature",
+   "secondary": [
+    "scientific-phenomena"
+   ],
+   "country": "Cameroon",
+   "year": 1986,
+   "era": "1986 to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "lake nyos",
+    "cameroon 1986",
+    "limnic eruption",
+    "carbon dioxide lake",
+    "degassing pipes"
+   ],
+   "published": "2027-01-01",
+   "reading": 5,
+   "url": "/articles/lake-nyos-disaster-1986-cameroon/",
+   "image": "/assets/img/lake-nyos-disaster-1986-cameroon.svg",
+   "alt": "Illustrated cover art for Lake Nyos: The Night a Lake Released Its Gas",
+   "evidence": [
+    {
+     "label": "Scientific Explanation",
+     "text": "The disaster was a limnic eruption: dissolved carbon dioxide burst from deep lake water and flowed downhill as a dense, oxygen displacing cloud."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The date was 21 August 1986. The settled death toll is 1,746 people in northwestern Cameroon, with thousands of livestock also killed."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The 1987 USGS report found deep water supersaturated with gas, 98 to 99 percent carbon dioxide, of magmatic origin, with no direct volcanic activity involved."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "The exact trigger that night is unknown. A landslide is the leading suspect. A small eruption on the lake bed has also been proposed. Neither is proven."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Degassing pipes installed from 2001 lift deep water in a controlled fountain, venting gas slowly and reducing the hazard."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Limnic eruption of stored carbon dioxide",
+     "assessment": "Established scientific explanation."
+    },
+    {
+     "title": "A volcanic eruption",
+     "assessment": "Ruled out as the direct cause by the USGS team."
+    },
+    {
+     "title": "A chemical or military release",
+     "assessment": "Unverified Report. No supporting evidence."
+    },
+    {
+     "title": "A landslide trigger",
+     "assessment": "Leading trigger suspect. Unproven."
+    }
+   ],
+   "text": "Quick answer: on the night of 21 August 1986, Lake Nyos in northwestern Cameroon suddenly released a huge cloud of carbon dioxide that had been dissolved in its deep water. The gas flowed downhill into villages and killed 1,746 people. Scientists call this a limnic eruption. The cause is established"
+  },
+  {
+   "slug": "skull-and-bones-yale-society",
+   "title": "Skull and Bones: Yale's Documented Secret Society",
+   "dek": "Skull and Bones at Yale is real, founded in 1832, and taps fifteen juniors a year. Three US presidents belonged. World control claims are unproven.",
+   "category": "secret-societies",
+   "categoryName": "Secret Societies & Hidden History",
+   "secondary": [
+    "historical-mysteries"
+   ],
+   "country": "United States (Connecticut)",
+   "year": 1832,
+   "era": "1832 to present",
+   "trust": "Documented Fact",
+   "tags": [
+    "skull and bones",
+    "yale university",
+    "new haven connecticut",
+    "senior society",
+    "the tomb yale"
+   ],
+   "published": "2027-01-01",
+   "reading": 5,
+   "url": "/articles/skull-and-bones-yale-society/",
+   "image": "/assets/img/skull-and-bones-yale-society.svg",
+   "alt": "Illustrated cover art for Skull and Bones: Yale's Documented Secret Society",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Skull and Bones was founded at Yale in December 1832 by William Huntington Russell and Alphonso Taft, after a debating society dispute over Phi Beta Kappa awards."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "It taps fifteen juniors each year for senior year membership, continuing for life. Its hall at 64 High Street, New Haven, is held by the Russell Trust Association."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Three US presidents were members: William Howard Taft, George H. W. Bush and George W. Bush. Both 2004 nominees were also members."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The society admitted its first Black member in 1965 and women from the class of 1992. Early recruitment was narrow and elite, which is part of its documented history."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Claims of world control, stolen skulls as policy tools and ritual direction of governments lack documentary proof. Privacy and famous alumni are not evidence of command."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "An elite alumni network",
+     "assessment": "Strongest explanation. Documented and sufficient."
+    },
+    {
+     "title": "A secret government in waiting",
+     "assessment": "Popular Theory. Unproven in every specific claim."
+    },
+    {
+     "title": "A student club with theatrical rituals",
+     "assessment": "Plausible. It fits the founding record."
+    },
+    {
+     "title": "A front for older orders",
+     "assessment": "Unverified Report. Symbol matching is not evidence."
+    }
+   ],
+   "text": "Quick answer: Skull and Bones is a real undergraduate senior society at Yale University in New Haven, Connecticut, founded in December 1832. It selects fifteen juniors each year, meets privately in a building called the Tomb and counts three US presidents among its alumni. Those facts are documented"
+  },
+  {
+   "slug": "flannan-isles-lighthouse-keepers-1900",
+   "title": "The Flannan Isles Keepers: Three Men Gone From the Rock",
+   "dek": "On 26 December 1900 a relief keeper found the Flannan Isles lighthouse empty. Three keepers were gone, no bodies found. A wave is the official inference.",
+   "category": "unsolved-disappearances",
+   "categoryName": "Unsolved Disappearances",
+   "secondary": [
+    "ocean-mysteries",
+    "historical-mysteries"
+   ],
+   "country": "Scotland (Outer Hebrides)",
+   "year": 1900,
+   "era": "1900 to present",
+   "trust": "Still Unexplained",
+   "tags": [
+    "flannan isles",
+    "lighthouse keepers 1900",
+    "eilean mor scotland",
+    "outer hebrides",
+    "northern lighthouse board"
+   ],
+   "published": "2027-01-01",
+   "reading": 5,
+   "url": "/articles/flannan-isles-lighthouse-keepers-1900/",
+   "image": "/assets/img/flannan-isles-lighthouse-keepers-1900.svg",
+   "alt": "Illustrated cover art for The Flannan Isles Keepers: Three Men Gone From the Rock",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "The Flannan light was first lit on 7 December 1899. On 15 December 1900 the steamer Archtor recorded it dark. Relief reached Eilean Mor on 26 December."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Joseph Moore found the station shut, lamp ready, clocks stopped and the three keepers, Ducat, Marshall and McArthur, gone. No bodies were ever found."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Muirhead's report of 8 January 1901 recorded storm damage high at the west landing and missing oilskins. His wave conclusion was an inference from that damage."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Later tales of a half eaten meal, a chair overturned in panic and eerie final log entries come from poems and retellings, not the official record."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "No witness saw the men die. The exact sequence on 15 December 1900 cannot be recovered from the surviving evidence."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Swept away by a great wave",
+     "assessment": "Strongest explanation. Inference, not witnessed fact."
+    },
+    {
+     "title": "Blown over the cliffs",
+     "assessment": "Possible contributor. Wave evidence is stronger."
+    },
+    {
+     "title": "Foul play among the keepers",
+     "assessment": "Unverified Report. No supporting evidence."
+    },
+    {
+     "title": "Supernatural removal",
+     "assessment": "Popular Theory. Folklore, not record."
+    }
+   ],
+   "text": "Quick answer: three lighthouse keepers vanished from Eilean Mor in the Flannan Isles, Scotland, in December 1900, and their bodies were never found. The Northern Lighthouse Board's investigator concluded they were probably swept away at the west landing. That is an inference, not a witnessed fact. T"
   }
  ]
 }
