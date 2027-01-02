@@ -412,4 +412,44 @@ if(savedRoot){
       '<div class="empty-state"><h3>No bookmarks yet</h3><p>Use the Bookmark button on any investigation and it will appear here, saved on this device.</p><p><a class="btn small" href="/articles/">Browse investigations</a></p></div>';
   });
 }
+
+/* World-class upgrade 2027-01-03: Ctrl/Cmd+K command search + recently visited (local only) */
+(function(){
+  var path=window.location.pathname;
+  var recent=store.get("mysteries-recent",[]);
+  if(path!=="/"&&path.indexOf("/admin")!==0&&path.indexOf("/search")!==0){
+    recent=[{path:path,title:document.title.split("|")[0].trim()}].concat(recent.filter(function(r){return r.path!==path})).slice(0,6);
+    store.set("mysteries-recent",recent);
+  }
+  var overlay=document.createElement("div");
+  overlay.className="cmdk";overlay.hidden=true;
+  overlay.setAttribute("role","dialog");overlay.setAttribute("aria-modal","true");overlay.setAttribute("aria-label","Command search");
+  overlay.innerHTML='<div class="cmdk-box"><label class="sr-only" for="cmdk-input">Search investigations</label>'+
+    '<input id="cmdk-input" type="search" placeholder="Search investigations, places, topics..." autocomplete="off">'+
+    '<div data-cmdk-results></div><p class="cmdk-note">Esc to close. Recently visited is stored only in your browser.</p></div>';
+  document.body.appendChild(overlay);
+  var input=overlay.querySelector("input"),out=overlay.querySelector("[data-cmdk-results]"),index=null;
+  function renderRecent(){
+    out.innerHTML=recent.length?recent.map(function(r){return '<a href="'+esc(r.path)+'"><b>'+esc(r.title)+'</b><span>Recently visited</span></a>'}).join(""):"";
+  }
+  function open(){overlay.hidden=false;input.value="";renderRecent();input.focus();
+    if(!index)loadIndex().then(function(d){index=d});}
+  function close(){overlay.hidden=true}
+  overlay.addEventListener("click",function(e){if(e.target===overlay)close()});
+  document.addEventListener("keydown",function(e){
+    if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();overlay.hidden?open():close()}
+    if(e.key==="Escape")close();
+  });
+  input.addEventListener("input",function(){
+    var q=input.value.trim().toLowerCase();
+    if(q.length<2){renderRecent();return}
+    if(!index){out.innerHTML='<p class="cmdk-note">Loading search index...</p>';return}
+    var hits=index.articles.filter(function(a){
+      return (a.title+" "+a.dek+" "+a.categoryName+" "+(a.tags||[]).join(" ")).toLowerCase().indexOf(q)>-1;
+    }).slice(0,8);
+    out.innerHTML=hits.length?hits.map(function(a){
+      return '<a href="'+esc(a.url)+'"><b>'+esc(a.title)+'</b><span>'+esc(a.categoryName)+" · "+esc(a.dek.slice(0,110))+"</span></a>";
+    }).join(""):'<p class="cmdk-note">No matches. Try a shorter term, or open the <a href="/search/" style="display:inline;padding:0;border:0;color:var(--gold);text-decoration:underline">full search page</a>.</p>';
+  });
+})();
 })();

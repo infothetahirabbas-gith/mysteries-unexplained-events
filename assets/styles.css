@@ -288,3 +288,22 @@ h2[id],.explain[id]{scroll-margin-top:96px}
 .faq details[open] .faq-icon::before{content:"\2212"}
 
 .table-wrap{overflow-x:auto;margin:18px 0}.table-wrap table{border-collapse:collapse;width:100%;min-width:560px}.table-wrap caption{text-align:left;font-weight:700;padding:8px 0}.table-wrap th,.table-wrap td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}.table-wrap thead th{background:rgba(201,162,39,.12)}
+
+/* World-class upgrade 2027-01-03: tablet grids, mega clamp, overflow guard */
+body{overflow-x:hidden}
+.mega{max-width:calc(100vw - 32px)}
+@media(max-width:1080px) and (min-width:761px){
+  .g4,.cat-grid{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .mega{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+.cmdk{position:fixed;inset:0;z-index:300;background:rgba(6,6,9,.72);backdrop-filter:blur(6px);display:flex;justify-content:center;align-items:flex-start;padding:10vh 16px 16px}
+.cmdk[hidden]{display:none}
+.cmdk-box{width:min(640px,100%);background:var(--bg2);color:var(--text);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.cmdk-box input{width:100%;box-sizing:border-box;padding:18px;font-size:1.05rem;background:transparent;border:0;outline:none;color:var(--text);font-family:var(--sans)}
+.cmdk-box a{display:block;padding:12px 18px;border-top:1px solid var(--border)}
+.cmdk-box a:hover{background:var(--card);color:var(--gold)}
+.cmdk-box a b{display:block;font-size:.95rem}
+.cmdk-box a span{display:block;font-size:.82rem;color:var(--muted);margin-top:2px}
+.cmdk-note{margin:0;padding:10px 18px;font-size:.78rem;color:var(--muted);border-top:1px solid var(--border)}
