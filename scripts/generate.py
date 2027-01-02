@@ -51,6 +51,13 @@ def pub_h(a):
     import datetime
     try: return datetime.date.fromisoformat(pub_of(a)).strftime("%d %B %Y").lstrip("0")
     except Exception: return PUB_H
+def upd_of(a): return a.get("updated", pub_of(a))
+def upd_h(a):
+    import datetime
+    try: return datetime.date.fromisoformat(upd_of(a)).strftime("%d %B %Y").lstrip("0")
+    except Exception: return pub_h(a)
+def paras(text):
+    return "".join(f"<p>{esc(x.strip())}</p>" for x in str(text).split("\n\n") if x.strip())
 def latest_sort(arts): return sorted(arts, key=lambda a:(pub_of(a), a["slug"]), reverse=True)
 
 # ---------- SVG cover art (original illustrations, no stock photos) ----------
@@ -513,13 +520,13 @@ def article_page(a, arts, counts):
             toc_items+="<ul>"+"".join(f'<li><a href="#{heading_id(e["title"])}">{esc(e["title"])}</a></li>' for e in a["explanations"])+"</ul>"
         toc_items+="</li>"
     _sec={
-      "background":f'<h2 id="background">{esc(_heads["background"])}</h2><p>{esc(a["background"])}</p>',
-      "what-happened":f'<h2 id="what-happened">{esc(_heads["what-happened"])}</h2><p>{esc(a["what_happened"])}</p>',
+      "background":f'<h2 id="background">{esc(_heads["background"])}</h2>{paras(a["background"])}',
+      "what-happened":f'<h2 id="what-happened">{esc(_heads["what-happened"])}</h2>{paras(a["what_happened"])}',
       "evidence":f'<h2 id="evidence">{esc(_heads["evidence"])}</h2><p>Each point below carries a trust label, so you can see exactly how strong the record is.</p><div class="evidence-box"><ul>{evidence}</ul></div>{table_html}',
       "explanations":f'<h2 id="explanations">{esc(_heads["explanations"])}</h2><p>Explanations are weighed fairly, including established scientific and historical accounts where they exist.</p><div class="explain-grid">{explains}</div>',
       "timeline":f'<h2 id="timeline">{esc(_heads["timeline"])}</h2><div class="timeline">{timeline}</div>',
-      "remains":f'<h2 id="remains">{esc(_heads["remains"])}</h2><p>{esc(a["remains"])}</p>',
-      "conclusion":f'<h2 id="conclusion">{esc(_heads["conclusion"])}</h2><p>{esc(a["conclusion"])}</p>',
+      "remains":f'<h2 id="remains">{esc(_heads["remains"])}</h2>{paras(a["remains"])}',
+      "conclusion":f'<h2 id="conclusion">{esc(_heads["conclusion"])}</h2>{paras(a["conclusion"])}',
     }
     _sections_html="".join(_sec[i] for i in _order if i in _sec)
     pn=""
@@ -531,7 +538,7 @@ def article_page(a, arts, counts):
 <h1 style="margin-top:16px">{esc(a["title"])}</h1>
 <p class="lede">{esc(a["dek"])}</p>
 <p class="meta"><span>By <a href="/authors/" style="color:var(--gold)">Mysteries Editorial Desk</a></span>
-<span>Published {pub_h(a)}</span><span>Updated {pub_h(a)}</span><span>{reading(a)} min read</span>
+<span>Published {pub_h(a)}</span><span>Updated {upd_h(a)}</span><span>{reading(a)} min read</span>
 <span>{esc(a["country"])} &middot; {esc(a["era_label"])}</span></p>
 <div class="article-tools">
 <button type="button" data-bookmark="{a["slug"]}" aria-pressed="false">Bookmark</button>
@@ -577,7 +584,7 @@ def article_page(a, arts, counts):
        "image":{"@type":"ImageObject","url":BASE+f"/assets/img/{a['slug']}.svg","caption":"Original cover illustration, not a photograph."},
        "author":{"@type":"Organization","name":"Mysteries Editorial Desk","url":BASE+"/authors/"},
        "publisher":{"@type":"Organization","name":SITE_PLAIN,"logo":{"@type":"ImageObject","url":BASE+"/assets/img/logo.svg"}},
-       "datePublished":pub_of(a),"dateModified":pub_of(a),"mainEntityOfPage":BASE+f"/articles/{a['slug']}/",
+       "datePublished":pub_of(a),"dateModified":upd_of(a),"mainEntityOfPage":BASE+f"/articles/{a['slug']}/",
        "articleSection":cat["name"],"keywords":", ".join(a["tags"])},
       {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":f["q"],"acceptedAnswer":{"@type":"Answer","text":f["a"]}} for f in a["faqs"]]}]}
     title_tag = a["title"] if len(a["title"]) > 30 else f"{a['title']} | {SITE_PLAIN}"
@@ -835,7 +842,7 @@ def main():
     write("data/articles.json", json.dumps(arts, ensure_ascii=False, indent=1))
     # sitemap + robots
     sm=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    art_pub={f"/articles/{a['slug']}/":pub_of(a) for a in arts}
+    art_pub={f"/articles/{a['slug']}/":upd_of(a) for a in arts}
     newest=max(pub_of(a) for a in arts)
     for u in urls:
         pr="1.0" if u=="/" else ("0.8" if u.count("/")<=2 else "0.7")

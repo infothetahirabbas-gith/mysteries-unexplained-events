@@ -34,3 +34,10 @@ Source pack: data-src/pack9.json. Research: research-sheets-2027-01-02.md. Quali
 10. Amityville Haunting - https://mysteries-unexplained-events.vercel.app/articles/amityville-haunting-claims/
 
 Totals after publish: 95 articles, sitemap 129 URLs (verify plain after deploy).
+
+## 2027-01-03 (PKT) min-3000 expansion batch 1: 3 articles
+Order: Tahir 3 Jan 2027, every existing and future article minimum 3000 words. Expanded newest 3 to 3100-3400 main-content words, updated date 2027-01-03, published date unchanged.
+1. SS Waratah - 1890 to 3393 local main-content words
+2. Skinwalker Ranch - 1692 to 3337 local main-content words
+3. Delhi Iron Pillar - 1654 to 3336 local main-content words
+Em dash 0, TOC anchors valid. Plain live verification after deploy recorded in min3000 ledger.

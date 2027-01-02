@@ -5407,7 +5407,7 @@
     "maritime disappearance"
    ],
    "published": "2027-01-02",
-   "reading": 5,
+   "reading": 10,
    "url": "/articles/ss-waratah-disappearance-1909/",
    "image": "/assets/img/ss-waratah-disappearance-1909.svg",
    "alt": "Illustrated cover art for SS Waratah: The Liner That Vanished Off South Africa",
@@ -5431,6 +5431,22 @@
     {
      "label": "Documented Fact",
      "text": "A 1999 sonar target announced as Waratah was identified in 2001 as Nailsea Meadow, sunk in 1943. The false find is a warning about sonar optimism."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "The inquiry found Waratah properly supplied with boats and life-saving appliances, manned considerably above Board of Trade requirements, with cargo properly stowed and sufficient stability as laden, as reported in February 1911."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The court dismissed the theory that loss was due to an explosion of bunker coal, and suggested experts should set minimum stability requirements for different ship types."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "State Library of South Australia manifest research puts final-voyage cargo at about 10,000 to 10,987 tons, contradicting later claims that she sailed nearly empty or lightly loaded."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Gold theft, curse and Bermuda Triangle style claims have no supporting evidence in the inquiry record and explain none of the documented timeline."
     }
    ],
    "explanations": [
@@ -5445,9 +5461,21 @@
     {
      "title": "Fire, explosion or cargo shift",
      "assessment": "Popular Theory, weak direct evidence."
+    },
+    {
+     "title": "Hatch stove in by a tremendous wave",
+     "assessment": "Physically coherent, unproven."
+    },
+    {
+     "title": "Loss of steering or power in the gale",
+     "assessment": "Possible contributing failure, weak direct evidence."
+    },
+    {
+     "title": "Drifted away and survived",
+     "assessment": "Rejected by the inquiry and by silence since 1909."
     }
    ],
-   "text": "Quick answer: SS Waratah most likely capsized or foundered in a severe gale off South Africa in late July 1909, but the exact cause remains unproven because no wreck has been confirmed. This article separates documented fact from popular theory, checked against the sources below on 2 January 2027. T"
+   "text": "Quick answer: SS Waratah most likely capsized or foundered in a severe gale off South Africa in late July 1909, but the exact cause remains unproven because no wreck has been confirmed. This article separates documented fact from popular theory, checked against the sources below on 3 January 2027. T"
   },
   {
    "slug": "skinwalker-ranch-utah-evidence",
@@ -5472,7 +5500,7 @@
     "paranormal claims"
    ],
    "published": "2027-01-02",
-   "reading": 4,
+   "reading": 10,
    "url": "/articles/skinwalker-ranch-utah-evidence/",
    "image": "/assets/img/skinwalker-ranch-utah-evidence.svg",
    "alt": "Illustrated cover art for Skinwalker Ranch: What Was Actually Recorded in Utah?",
@@ -5496,6 +5524,22 @@
     {
      "label": "Historical Record",
      "text": "Sceptics note earlier long-term owners reported nothing supernatural, weakening claims that the land itself is uniquely active."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "AARO Historical Record Report, February 2024: DIA did not seek or specifically authorize AAWSAP paranormal ranch work, and no verifiable evidence confirms extraterrestrial technology."
+    },
+    {
+     "label": "Historical Record",
+     "text": "NIDS wound down in October 2004 without a peer-reviewed demonstration; its 2005 book catalogued close to 100 reported incidents."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The 1979 to 1980 New Mexico Operation Animal Mutilation study and the FBI inquiry of that era found common predators and scavengers, not UFOs, in the cases examined."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Television-era sensor spikes, lights and creature claims remain edited media and owner-team accounts until raw data with metadata are published for independent review."
     }
    ],
    "explanations": [
@@ -5510,9 +5554,21 @@
     {
      "title": "Paranormal or extraterrestrial hotspot",
      "assessment": "Popular Theory, not established."
+    },
+    {
+     "title": "Cattle deaths by predators, scavengers and decay",
+     "assessment": "Strong for the general pattern, case by case unproven."
+    },
+    {
+     "title": "Lights, aircraft, satellites and misperception",
+     "assessment": "Explains many sightings, not every private report."
+    },
+    {
+     "title": "Trespass, hoax and media amplification",
+     "assessment": "Real contributing factor, not a total explanation."
     }
    ],
-   "text": "Quick answer: Skinwalker Ranch in Utah has a documented history of owners, investigations and media fame, but no publicly verified evidence of paranormal phenomena. This article separates documented fact from popular theory, checked on 2 January 2027. The Sherman family claims, Robert Bigelow purcha"
+   "text": "Quick answer: Skinwalker Ranch in Utah has a documented history of owners, investigations and media fame, but no publicly verified evidence of paranormal phenomena. This article separates documented fact from popular theory, checked on 3 January 2027. The Sherman family claims, Robert Bigelow purcha"
   },
   {
    "slug": "delhi-iron-pillar-rust-resistance",
@@ -5537,7 +5593,7 @@
     "india"
    ],
    "published": "2027-01-02",
-   "reading": 4,
+   "reading": 10,
    "url": "/articles/delhi-iron-pillar-rust-resistance/",
    "image": "/assets/img/delhi-iron-pillar-rust-resistance.svg",
    "alt": "Illustrated cover art for Delhi Iron Pillar: Why 1,600-Year-Old Iron Barely Rusts",
@@ -5561,6 +5617,22 @@
     {
      "label": "Popular Theory",
      "text": "Alien metal or lost secret alloy claims ignore measured composition: wrought iron with slag inclusions, carbon and phosphorus."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "UNESCO, inscribed 1993, gives 7.02 metres length with 0.93 metres below ground and hundreds of welded wrought-iron blooms; other studies give about 7.21 metres and about six tonnes."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Wranglen average composition is about 0.25 percent phosphorus and 0.15 percent carbon, with Hadfield 1912 at 0.114 percent and Ghosh 1963 at 0.28 percent phosphorus."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "ASI excavation in 1961 found buried rust from a few millimetres to about 15 millimetres, with pits, beneath a nineteenth-century lead coating."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Balasubramaniam argued for Udayagiri as the original location; exact original site and medieval move date remain debated."
     }
    ],
    "explanations": [
@@ -5575,9 +5647,21 @@
     {
      "title": "Supernatural or extraterrestrial metal",
      "assessment": "Popular Theory, rejected."
+    },
+    {
+     "title": "Pure iron alone",
+     "assessment": "Incomplete, misleading if stated alone."
+    },
+    {
+     "title": "Weathering steel style patina",
+     "assessment": "Good analogy, not the same mechanism."
+    },
+    {
+     "title": "Ancient surface coating or ritual treatment",
+     "assessment": "Possible minor factor, not the main cause."
     }
    ],
-   "text": "Quick answer: the Delhi Iron Pillar resists rust because high-phosphorus bloomery iron and Delhi wet-dry cycles form a thin protective phosphate and oxyhydroxide film. This article separates documented fact from popular theory, checked on 2 January 2027. The pillar does corrode slowly, and its burie"
+   "text": "Quick answer: the Delhi Iron Pillar resists rust because high-phosphorus bloomery iron and Delhi wet-dry cycles form a thin protective phosphate and oxyhydroxide film. This article separates documented fact from popular theory, checked on 3 January 2027. The pillar does corrode slowly, and its burie"
   },
   {
    "slug": "cicada-3301-puzzle-liber-primus",
