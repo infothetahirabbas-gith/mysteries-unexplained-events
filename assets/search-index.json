@@ -1,107 +1,107 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "categories": [
   {
    "slug": "historical-mysteries",
    "name": "Historical Mysteries",
    "description": "Lost colonies, vanished expeditions and events the record never fully closed.",
-   "count": 24
+   "count": 28
   },
   {
    "slug": "unsolved-disappearances",
    "name": "Unsolved Disappearances",
    "description": "People, ships and aircraft that vanished, examined through records and evidence.",
-   "count": 10
+   "count": 11
   },
   {
    "slug": "paranormal-ghost-mysteries",
    "name": "Paranormal & Ghost Mysteries",
    "description": "Hauntings and poltergeist claims, with personal accounts separated from verified evidence.",
-   "count": 10
+   "count": 14
   },
   {
    "slug": "ufo-alien-mysteries",
    "name": "UFO & Alien Mysteries",
    "description": "Sightings, signals and official reports, checked against sensors, records and science.",
-   "count": 9
+   "count": 10
   },
   {
    "slug": "strange-places",
    "name": "Strange Places Around the World",
    "description": "Locations with unusual histories, from secret bases to houses built like puzzles.",
-   "count": 11
+   "count": 14
   },
   {
    "slug": "scientific-phenomena",
    "name": "Unexplained Scientific Phenomena",
    "description": "Natural events science is still measuring, from ball lightning to glowing valleys.",
-   "count": 19
+   "count": 20
   },
   {
    "slug": "ancient-technology",
    "name": "Ancient Technology Mysteries",
    "description": "Devices and materials from the ancient world that still surprise engineers.",
-   "count": 8
+   "count": 9
   },
   {
    "slug": "ocean-mysteries",
    "name": "Ocean Mysteries",
    "description": "Ghost ships, deep sounds and disappearances in the world's oceans.",
-   "count": 11
+   "count": 12
   },
   {
    "slug": "archaeological-mysteries",
    "name": "Archaeological Mysteries",
    "description": "Sites and artefacts that changed what we thought ancient people could do.",
-   "count": 15
+   "count": 18
   },
   {
    "slug": "codes-secret-messages",
    "name": "Unsolved Codes & Secret Messages",
    "description": "Ciphers, manuscripts and messages that resisted codebreakers for decades.",
-   "count": 8
+   "count": 9
   },
   {
    "slug": "mysterious-deaths",
    "name": "Mysterious Deaths & Unsolved Cases",
    "description": "Deaths that remain contested, covered respectfully and without gore.",
-   "count": 6
+   "count": 7
   },
   {
    "slug": "time-anomalies",
    "name": "Time Travel & Time Anomalies",
    "description": "Time slip reports, calendar puzzles and what physics actually allows.",
-   "count": 6
+   "count": 7
   },
   {
    "slug": "mysterious-creatures",
    "name": "Mysterious Creatures",
    "description": "Legendary animals beside real species once thought extinct or imaginary.",
-   "count": 4
+   "count": 5
   },
   {
    "slug": "secret-societies",
    "name": "Secret Societies & Hidden History",
    "description": "Real societies, their documented history, and the myths built around them.",
-   "count": 4
+   "count": 5
   },
   {
    "slug": "mysterious-structures",
    "name": "Mysterious Buildings & Structures",
    "description": "Pyramids, stone circles and megaliths, and how builders really raised them.",
-   "count": 9
+   "count": 10
   },
   {
    "slug": "human-phenomena",
    "name": "Strange Human Phenomena",
    "description": "Memory, perception and behaviour that feel impossible until studied.",
-   "count": 6
+   "count": 7
   },
   {
    "slug": "lost-treasures",
    "name": "Lost Treasures & Hidden Discoveries",
    "description": "Stolen rooms, buried hoards and searches that continue today.",
-   "count": 6
+   "count": 7
   },
   {
    "slug": "nature-mysteries",
@@ -113,13 +113,13 @@
    "slug": "historical-documents",
    "name": "Mysterious Historical Documents",
    "description": "Maps, scrolls and manuscripts whose meaning is still argued over.",
-   "count": 11
+   "count": 13
   },
   {
    "slug": "modern-unexplained-events",
    "name": "Modern-Day Unexplained Events",
    "description": "Recent cases with sensors, records and unanswered questions.",
-   "count": 11
+   "count": 12
   }
  ],
  "articles": [
@@ -5383,6 +5383,656 @@
     }
    ],
    "text": "Quick answer: three lighthouse keepers vanished from Eilean Mor in the Flannan Isles, Scotland, in December 1900, and their bodies were never found. The Northern Lighthouse Board's investigator concluded they were probably swept away at the west landing. That is an inference, not a witnessed fact. T"
+  },
+  {
+   "slug": "ss-waratah-disappearance-1909",
+   "title": "SS Waratah: The Liner That Vanished Off South Africa",
+   "dek": "The Blue Anchor liner Waratah left Durban on 26 July 1909 with 211 people aboard and was never seen again. No confirmed wreck, lifeboat or body has been found.",
+   "category": "ocean-mysteries",
+   "categoryName": "Ocean Mysteries",
+   "secondary": [
+    "unsolved-disappearances",
+    "historical-mysteries"
+   ],
+   "country": "South Africa (Eastern Cape coast)",
+   "year": 1909,
+   "era": "1909 to present",
+   "trust": "Still Unexplained",
+   "tags": [
+    "ss waratah",
+    "south africa 1909",
+    "blue anchor line",
+    "lost liner",
+    "agulhas current",
+    "maritime disappearance"
+   ],
+   "published": "2027-01-02",
+   "reading": 5,
+   "url": "/articles/ss-waratah-disappearance-1909/",
+   "image": "/assets/img/ss-waratah-disappearance-1909.svg",
+   "alt": "Illustrated cover art for SS Waratah: The Liner That Vanished Off South Africa",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Departure from Durban on 26 July 1909, 211 aboard, and the Clan MacIntyre lamp exchange early on 27 July are in the inquiry and library record."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "No confirmed wreck, lifeboat or body from Waratah has ever been recovered, despite extensive contemporary and modern searches."
+    },
+    {
+     "label": "Historical Record",
+     "text": "The 1911 inquiry leaned to capsize in the 28 July gale, the first great storm she had met, without proving the mechanism."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Later sightings, flashes at sea and floating bodies were reported but never confirmed as Waratah by the inquiry."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "A 1999 sonar target announced as Waratah was identified in 2001 as Nailsea Meadow, sunk in 1943. The false find is a warning about sonar optimism."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Capsize in exceptional gale",
+     "assessment": "Strongest explanation, still unproven in detail."
+    },
+    {
+     "title": "Rogue wave on the Agulhas shelf",
+     "assessment": "Plausible mechanism, not documented event."
+    },
+    {
+     "title": "Fire, explosion or cargo shift",
+     "assessment": "Popular Theory, weak direct evidence."
+    }
+   ],
+   "text": "Quick answer: SS Waratah most likely capsized or foundered in a severe gale off South Africa in late July 1909, but the exact cause remains unproven because no wreck has been confirmed. This article separates documented fact from popular theory, checked against the sources below on 2 January 2027. T"
+  },
+  {
+   "slug": "skinwalker-ranch-utah-evidence",
+   "title": "Skinwalker Ranch: What Was Actually Recorded in Utah?",
+   "dek": "A Utah ranch became famous for lights, cattle deaths and creature claims. Billionaire and Pentagon-linked programmes studied it. Verifiable evidence remains thin.",
+   "category": "strange-places",
+   "categoryName": "Strange Places Around the World",
+   "secondary": [
+    "paranormal-ghost-mysteries",
+    "ufo-alien-mysteries"
+   ],
+   "country": "United States (Utah)",
+   "year": 1996,
+   "era": "1994 to present",
+   "trust": "Unverified Report",
+   "tags": [
+    "skinwalker ranch",
+    "utah",
+    "nids",
+    "aawsap",
+    "uintah basin",
+    "paranormal claims"
+   ],
+   "published": "2027-01-02",
+   "reading": 4,
+   "url": "/articles/skinwalker-ranch-utah-evidence/",
+   "image": "/assets/img/skinwalker-ranch-utah-evidence.svg",
+   "alt": "Illustrated cover art for Skinwalker Ranch: What Was Actually Recorded in Utah?",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Ownership chain Sherman to Bigelow in 1996, later sale in 2016, and television era from 2020 are public record."
+    },
+    {
+     "label": "Historical Record",
+     "text": "NIDS monitored the ranch for years and reported incidents, but produced no peer-reviewed proof of paranormal events."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "AAWSAP existed, was DIA administered, and contracted Bigelow company for about 22 million dollars. Programme existence does not validate claims studied."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Orbs, portals, invisible predators and bullet-resistant creatures rest on witness accounts and edited media, not public instrument data."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Sceptics note earlier long-term owners reported nothing supernatural, weakening claims that the land itself is uniquely active."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Ordinary causes plus story amplification",
+     "assessment": "Strongest evidence-based explanation."
+    },
+    {
+     "title": "Classified or mundane aerospace activity",
+     "assessment": "Possible for some sightings, unproven."
+    },
+    {
+     "title": "Paranormal or extraterrestrial hotspot",
+     "assessment": "Popular Theory, not established."
+    }
+   ],
+   "text": "Quick answer: Skinwalker Ranch in Utah has a documented history of owners, investigations and media fame, but no publicly verified evidence of paranormal phenomena. This article separates documented fact from popular theory, checked on 2 January 2027. The Sherman family claims, Robert Bigelow purcha"
+  },
+  {
+   "slug": "delhi-iron-pillar-rust-resistance",
+   "title": "Delhi Iron Pillar: Why 1,600-Year-Old Iron Barely Rusts",
+   "dek": "The Iron Pillar of Delhi has stood outdoors for about 1,600 years with remarkably little rust. Metallurgy, not magic, explains the protective film.",
+   "category": "ancient-technology",
+   "categoryName": "Ancient Technology Mysteries",
+   "secondary": [
+    "archaeological-mysteries",
+    "scientific-phenomena"
+   ],
+   "country": "India (Delhi)",
+   "year": 400,
+   "era": "Gupta era to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "delhi iron pillar",
+    "qutb complex",
+    "gupta metallurgy",
+    "phosphorus iron",
+    "rust resistance",
+    "india"
+   ],
+   "published": "2027-01-02",
+   "reading": 4,
+   "url": "/articles/delhi-iron-pillar-rust-resistance/",
+   "image": "/assets/img/delhi-iron-pillar-rust-resistance.svg",
+   "alt": "Illustrated cover art for Delhi Iron Pillar: Why 1,600-Year-Old Iron Barely Rusts",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Pillar height about 7.2 metres, Gupta-era inscription, Qutb complex location and roughly six tonne mass are recorded by ASI and studies."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Phosphorus content about 0.114 to 0.28 percent in analyses helps form protective iron hydrogen phosphate hydrate film."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Buried section excavated in 1961 showed substantial rust and pitting, disproving total rust immunity."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Original location and date of move to Delhi are debated among scholars; inscription identity Chandra as Chandragupta II is widely accepted."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Alien metal or lost secret alloy claims ignore measured composition: wrought iron with slag inclusions, carbon and phosphorus."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "High-phosphorus iron plus climate",
+     "assessment": "Strongest explanation."
+    },
+    {
+     "title": "Delhi dry air alone",
+     "assessment": "Partial factor only."
+    },
+    {
+     "title": "Supernatural or extraterrestrial metal",
+     "assessment": "Popular Theory, rejected."
+    }
+   ],
+   "text": "Quick answer: the Delhi Iron Pillar resists rust because high-phosphorus bloomery iron and Delhi wet-dry cycles form a thin protective phosphate and oxyhydroxide film. This article separates documented fact from popular theory, checked on 2 January 2027. The pillar does corrode slowly, and its burie"
+  },
+  {
+   "slug": "cicada-3301-puzzle-liber-primus",
+   "title": "Cicada 3301: The Puzzle That Recruited by Cipher",
+   "dek": "Three January puzzle rounds in 2012, 2013 and 2014 chained ciphers, steganography, posters and Tor. The Liber Primus remains largely unsolved.",
+   "category": "codes-secret-messages",
+   "categoryName": "Unsolved Codes & Secret Messages",
+   "secondary": [
+    "modern-unexplained-events",
+    "historical-documents"
+   ],
+   "country": "Internet (global, posters in multiple countries)",
+   "year": 2012,
+   "era": "2012 to present",
+   "trust": "Still Unexplained",
+   "tags": [
+    "cicada 3301",
+    "liber primus",
+    "cryptography puzzle",
+    "gematria primus",
+    "pgp",
+    "internet mystery"
+   ],
+   "published": "2027-01-02",
+   "reading": 4,
+   "url": "/articles/cicada-3301-puzzle-liber-primus/",
+   "image": "/assets/img/cicada-3301-puzzle-liber-primus.svg",
+   "alt": "Illustrated cover art for Cicada 3301: The Puzzle That Recruited by Cipher",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Three rounds began each 4 January in 2012, 2013 and 2014, authenticated by PGP signatures in solver records."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Puzzle techniques included steganography, book ciphers, prime numbers, posters with coordinates and Tor hidden services."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Marcus Wanner publicly described solving 2013 and receiving screening questions. Employer identity was not established."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Liber Primus remains largely undeciphered in public solver archives; exact solved page counts vary by counting method."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Claims linking Cicada to intelligence agencies, cults or a named founder lack verified evidence."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Privacy movement recruitment",
+     "assessment": "Plausible, unproven."
+    },
+    {
+     "title": "Intelligence or corporate talent hunt",
+     "assessment": "Popular Theory."
+    },
+    {
+     "title": "Art project or elaborate game",
+     "assessment": "Possible, incomplete."
+    }
+   ],
+   "text": "Quick answer: Cicada 3301 was a real series of cryptographic puzzles posted in 2012, 2013 and 2014 by an unknown author or group using PGP signatures. This article separates documented fact from popular theory, checked on 2 January 2027. Recruitment purpose was stated in the puzzles. Identity, emplo"
+  },
+  {
+   "slug": "stone-spheres-costa-rica-diquis",
+   "title": "Stone Spheres of Costa Rica: Perfect Balls, Unknown Purpose",
+   "dek": "More than 300 stone spheres in Costa Rica Diquis Delta reach 2.57 metres across. UNESCO protects four sites. Their exact purpose remains debated.",
+   "category": "archaeological-mysteries",
+   "categoryName": "Archaeological Mysteries",
+   "secondary": [
+    "mysterious-structures",
+    "historical-mysteries"
+   ],
+   "country": "Costa Rica (Diquis Delta)",
+   "year": 1000,
+   "era": "500 to 1500 CE settlements",
+   "trust": "Still Unexplained",
+   "tags": [
+    "stone spheres costa rica",
+    "diquis",
+    "unesco 1453",
+    "palmar sur",
+    "gabbro spheres",
+    "archaeology"
+   ],
+   "published": "2027-01-02",
+   "reading": 4,
+   "url": "/articles/stone-spheres-costa-rica-diquis/",
+   "image": "/assets/img/stone-spheres-costa-rica-diquis.svg",
+   "alt": "Illustrated cover art for Stone Spheres of Costa Rica: Perfect Balls, Unknown Purpose",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "UNESCO inscribed four Diquis sphere sites in 2014 under criterion iii, settlements dated 500 to 1500 CE."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Over 300 spheres documented, mostly gabbro, up to 2.57 metres diameter in UNESCO nomination material."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "Pecking, grinding and sand polishing with stone tools explain manufacture; no casting or advanced machining evidence exists."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "Exact purpose remains debated: status, astronomy, territory, ritual and social identity hypotheses lack a single proof."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Alien or lost civilisation manufacture ignores Diquis settlements, burials, mounds and tool evidence at the same sites."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Status and chiefdom identity",
+     "assessment": "Strongest explanation."
+    },
+    {
+     "title": "Astronomical or calendrical markers",
+     "assessment": "Possible in part, unproven as whole."
+    },
+    {
+     "title": "Territory, burial or ritual objects",
+     "assessment": "Plausible, likely mixed."
+    }
+   ],
+   "text": "Quick answer: the stone spheres of Costa Rica were made by pre-Columbian Diquis chiefdom societies, mainly from gabbro boulders pecked and polished with stone tools. This article separates documented fact from popular theory, checked against UNESCO on 2 January 2027. Makers, material and sites are d"
+  },
+  {
+   "slug": "chupacabra-puerto-rico-1995",
+   "title": "Chupacabra: Puerto Rico Legend, Mangy Coyote Reality",
+   "dek": "Livestock deaths in Puerto Rico in 1995 created the chupacabra. Later specimens in Texas and elsewhere were dogs and coyotes with severe mange.",
+   "category": "mysterious-creatures",
+   "categoryName": "Mysterious Creatures",
+   "secondary": [
+    "human-phenomena",
+    "paranormal-ghost-mysteries"
+   ],
+   "country": "Puerto Rico and United States Southwest",
+   "year": 1995,
+   "era": "1995 to present",
+   "trust": "Scientific Explanation",
+   "tags": [
+    "chupacabra",
+    "puerto rico 1995",
+    "canovanas",
+    "mangy coyote",
+    "benjamin radford",
+    "cryptid"
+   ],
+   "published": "2027-01-02",
+   "reading": 4,
+   "url": "/articles/chupacabra-puerto-rico-1995/",
+   "image": "/assets/img/chupacabra-puerto-rico-1995.svg",
+   "alt": "Illustrated cover art for Chupacabra: Puerto Rico Legend, Mangy Coyote Reality",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "First widely publicised chupacabra reports and description date to Puerto Rico in 1995, including Canovanas sighting."
+    },
+    {
+     "label": "Scientific Explanation",
+     "text": "DNA tested specimens from northern Mexico and southern United States were canids or other common mammals, often with mange."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Blood-draining was not confirmed by necropsy; examined victims retained normal blood in reported studies."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Radford Species film match is a researched explanation for the original description, based on timing and interview."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Secret government experiment, alien pet and unknown species claims lack specimen, DNA or repeatable evidence."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Mangy predators plus folklore",
+     "assessment": "Strongest explanation."
+    },
+    {
+     "title": "Film-shaped eyewitness memory",
+     "assessment": "Strong for origin image."
+    },
+    {
+     "title": "Unknown blood-drinking species",
+     "assessment": "Popular Theory, rejected."
+    }
+   ],
+   "text": "Quick answer: no verified chupacabra animal exists. Puerto Rico reports in 1995 created a legend, and later dog-like specimens were identified by DNA as coyotes, dogs or other mammals with mange. This article separates documented fact from popular theory, checked on 2 January 2027. Livestock deaths "
+  },
+  {
+   "slug": "copper-scroll-treasure-list",
+   "title": "Copper Scroll: A Treasure List With No Treasure Found",
+   "dek": "The Copper Scroll lists 64 hiding places for gold and silver. It is real, engraved on copper, and none of the treasure has been found.",
+   "category": "historical-documents",
+   "categoryName": "Mysterious Historical Documents",
+   "secondary": [
+    "lost-treasures",
+    "archaeological-mysteries"
+   ],
+   "country": "Qumran, Dead Sea region and Jordan Museum, Amman",
+   "year": 1952,
+   "era": "First century CE text, found 1952",
+   "trust": "Still Unexplained",
+   "tags": [
+    "copper scroll",
+    "3q15",
+    "qumran cave 3",
+    "dead sea scrolls",
+    "treasure list",
+    "jordan museum"
+   ],
+   "published": "2027-01-02",
+   "reading": 4,
+   "url": "/articles/copper-scroll-treasure-list/",
+   "image": "/assets/img/copper-scroll-treasure-list.svg",
+   "alt": "Illustrated cover art for Copper Scroll: A Treasure List With No Treasure Found",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Found in Cave 3 at Qumran in March 1952, catalogue 3Q15, two copper rolls cut into 23 strips in Manchester."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Text lists 64 hiding places, mostly gold, silver, vessels, with depths and directions in Mishnaic Hebrew."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Dating by letter forms commonly places composition in first century CE ranges, with scholarly disagreement."
+    },
+    {
+     "label": "Still Unexplained",
+     "text": "No listed cache has been recovered, and place identifications remain disputed."
+    },
+    {
+     "label": "Popular Theory",
+     "text": "Temple treasure, Essene wealth, Zealot hoard and pure folklore are all argued; none is proven by a found deposit."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Real Temple or community treasure",
+     "assessment": "Possible, unproven."
+    },
+    {
+     "title": "Folklore or exaggerated inventory",
+     "assessment": "Plausible."
+    },
+    {
+     "title": "Mixed record with real places",
+     "assessment": "Cautious middle position."
+    }
+   ],
+   "text": "Quick answer: the Copper Scroll, catalogued 3Q15, is a genuine Dead Sea Scroll engraved on copper listing 64 caches of precious metal and vessels. This article separates documented fact from popular theory, checked on 2 January 2027. The object and text are documented. Whether treasure existed, whos"
+  },
+  {
+   "slug": "bohemian-grove-california",
+   "title": "Bohemian Grove: Elite Retreat, Owl Shrine and Myth",
+   "dek": "Bohemian Grove is a private 2,700-acre redwood retreat where powerful men stage the Cremation of Care. Theatre is documented; sacrifice claims are not.",
+   "category": "secret-societies",
+   "categoryName": "Secret Societies & Hidden History",
+   "secondary": [
+    "strange-places",
+    "historical-mysteries"
+   ],
+   "country": "United States (Monte Rio, California)",
+   "year": 1878,
+   "era": "1872 club, 1878 encampment to present",
+   "trust": "Documented Fact",
+   "tags": [
+    "bohemian grove",
+    "bohemian club",
+    "cremation of care",
+    "monte rio california",
+    "owl shrine",
+    "secret societies"
+   ],
+   "published": "2027-01-02",
+   "reading": 4,
+   "url": "/articles/bohemian-grove-california/",
+   "image": "/assets/img/bohemian-grove-california.svg",
+   "alt": "Illustrated cover art for Bohemian Grove: Elite Retreat, Owl Shrine and Myth",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Bohemian Club founded 1872, encampments from 1878, Monte Rio grove bought 1899, about 2,700 acres."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Cremation of Care is a scripted effigy-burning pageant before the Owl Shrine, symbolising banishing worldly cares."
+    },
+    {
+     "label": "Historical Record",
+     "text": "1942 Grove meeting linked to atomic planning figures is documented; it does not prove ongoing secret government."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "2000 hidden-camera footage shows ceremony theatre, not a human sacrifice."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Occult sacrifice, child abuse and world-control claims circulate without verified evidence from investigations or footage."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Elite networking retreat with theatre",
+     "assessment": "Strongest explanation."
+    },
+    {
+     "title": "Occult ritual centre",
+     "assessment": "Popular Theory, rejected."
+    },
+    {
+     "title": "Policy conspiracy hub",
+     "assessment": "Overclaim from real access."
+    }
+   ],
+   "text": "Quick answer: Bohemian Grove is the private California encampment of the Bohemian Club, founded in San Francisco in 1872, famous for elite guests and a theatrical Cremation of Care before a giant owl. This article separates documented fact from popular theory, checked on 2 January 2027. Exclusion, i"
+  },
+  {
+   "slug": "moberly-jourdain-versailles-1901",
+   "title": "Moberly-Jourdain Incident: Versailles Time Slip or Memory?",
+   "dek": "Two Oxford academics said Versailles gardens slipped to Marie Antoinette era in 1901. Their book An Adventure made the case famous. Proof never followed.",
+   "category": "time-anomalies",
+   "categoryName": "Time Travel & Time Anomalies",
+   "secondary": [
+    "paranormal-ghost-mysteries",
+    "historical-mysteries"
+   ],
+   "country": "France (Versailles)",
+   "year": 1901,
+   "era": "1901 account, 1911 book",
+   "trust": "Unverified Report",
+   "tags": [
+    "moberly jourdain",
+    "versailles time slip",
+    "petit trianon",
+    "an adventure 1911",
+    "marie antoinette",
+    "france"
+   ],
+   "published": "2027-01-02",
+   "reading": 4,
+   "url": "/articles/moberly-jourdain-versailles-1901/",
+   "image": "/assets/img/moberly-jourdain-versailles-1901.svg",
+   "alt": "Illustrated cover art for Moberly-Jourdain Incident: Versailles Time Slip or Memory?",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Moberly and Jourdain identities, Oxford roles, 10 August 1901 Versailles visit claim and 1911 An Adventure publication are historical record."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Old-fashioned figures, sketching lady as Marie Antoinette and time slip rest on the women accounts written after the event."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Accounts differ: Moberly saw sketching lady Jourdain did not; Jourdain saw cottage pair Moberly did not."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Society for Psychical Research reviewer favoured memory error; later costumed-party theory remains speculative."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Old map matches claimed in research were disputed and do not prove eighteenth-century landscape survival."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Memory, expectation and misidentification",
+     "assessment": "Strongest explanation."
+    },
+    {
+     "title": "Costumed party or rehearsal",
+     "assessment": "Possible, unproven."
+    },
+    {
+     "title": "Genuine time slip or haunting",
+     "assessment": "Popular Theory, not established."
+    }
+   ],
+   "text": "Quick answer: Charlotte Moberly and Eleanor Jourdain reported an uncanny walk at Petit Trianon, Versailles, on 10 August 1901, later published as An Adventure in 1911. This article separates documented fact from popular theory, checked on 2 January 2027. The women, visit and book are documented. Tim"
+  },
+  {
+   "slug": "amityville-haunting-claims",
+   "title": "Amityville Haunting: Real Murders, Disputed Ghost Story",
+   "dek": "Six DeFeo murders in Amityville in 1974 are public record. The Lutz haunting that followed was disputed in court, print and by later owners.",
+   "category": "paranormal-ghost-mysteries",
+   "categoryName": "Paranormal & Ghost Mysteries",
+   "secondary": [
+    "mysterious-deaths",
+    "strange-places"
+   ],
+   "country": "United States (Amityville, New York)",
+   "year": 1975,
+   "era": "1974 murders, 1975 Lutz stay",
+   "trust": "Unverified Report",
+   "tags": [
+    "amityville",
+    "defeo murders",
+    "lutz family",
+    "long island new york",
+    "haunting claims",
+    "jay anson"
+   ],
+   "published": "2027-01-02",
+   "reading": 4,
+   "url": "/articles/amityville-haunting-claims/",
+   "image": "/assets/img/amityville-haunting-claims.svg",
+   "alt": "Illustrated cover art for Amityville Haunting: Real Murders, Disputed Ghost Story",
+   "evidence": [
+    {
+     "label": "Documented Fact",
+     "text": "Six DeFeo murders on 13 November 1974, conviction in 1975 and sentences are court record."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Lutz family bought house, moved in December 1975 and left about 28 days later."
+    },
+    {
+     "label": "Unverified Report",
+     "text": "Slime, Jodie, levitation, voices and hoofprints rest on Lutz and Anson accounts without independent corroboration."
+    },
+    {
+     "label": "Historical Record",
+     "text": "Weber hoax statements, judicial fiction remark and later-owner calm are part of the public dispute record."
+    },
+    {
+     "label": "Documented Fact",
+     "text": "Book and film success created a franchise; commercial success is not evidence of haunting."
+    }
+   ],
+   "explanations": [
+    {
+     "title": "Fabricated or heavily embellished story",
+     "assessment": "Strongest explanation for published haunting."
+    },
+    {
+     "title": "Stress, suggestion and family conflict",
+     "assessment": "Plausible partial factor."
+    },
+    {
+     "title": "Demonic haunting",
+     "assessment": "Popular Theory, rejected as fact."
+    }
+   ],
+   "text": "Quick answer: the Amityville murders are documented fact; the famous haunting is unverified and widely disputed. This article separates documented fact from popular theory, checked on 2 January 2027, and treats victims with respect. Ronald DeFeo Jr. killed six family members in November 1974. George"
   }
  ]
 }
